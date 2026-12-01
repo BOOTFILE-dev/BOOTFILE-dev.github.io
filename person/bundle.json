@@ -1,0 +1,22 @@
+{
+ "files": [
+  "MANIFEST.json",
+  "DESKTOP.json",
+  "ROLES.json",
+  "HERO.GESTALT.json",
+  "ABOUT.GESTALT.json",
+  "MARP.GESTALT.json",
+  "BITNAUGHTS.GESTALT.json",
+  "MTG.GESTALT.json",
+  "WORK.GESTALT.json",
+  "EDUCATION.GESTALT.json",
+  "PROJECTS.GESTALT.json",
+  "HACKATHONS.GESTALT.json",
+  "GAMES.GESTALT.json",
+  "FOOTER.GESTALT.json",
+  "OPENSOURCE.GESTALT.json",
+  "PORTFOLIO.GESTALT.json",
+  "CARDS.GESTALT.json",
+  "BIOGRAPHY.GESTALT.json"
+ ]
+}

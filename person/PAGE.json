@@ -1,0 +1,15 @@
+{
+ "schema": "shell-page/1",
+ "title": "🐧 Brian Hungerman",
+ "allowed": {},
+ "beside": {
+  "brian.png": "png/brian.png",
+  "brian2.png": "png/brian2.png",
+  "beers-with-the-viers.png": "png/beers-with-the-viers.png",
+  "graduation.png": "png/graduation.png",
+  "game-banner.png": "png/game-banner.png",
+  "game-banner-lan.png": "png/game-banner-lan.png",
+  "marp.png": "png/marp.png",
+  "favicon.ico": "png/favicon.ico"
+ }
+}

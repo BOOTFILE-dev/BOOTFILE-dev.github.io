@@ -1,0 +1,24 @@
+{
+ "schema": "site-engine/1",
+ "_doc": "The engine this page is built with: SITE's, pinned by release, each artifact by URL and sha256, so the Action runs exactly these bytes and refuses any other (.github/pages.py). `site.wasm` is the module the page runs; `shell-site.wasm` assembles the page from person/ (SHELL's web host, `shell_web::site::assemble`), run by the pinned `runner`, so the whole engine is platform-neutral (a native `shell-site` for the runner's platform builds the same page, and pages.py takes it where no `shell-site.wasm` is pinned). A placeholder until SITE publishes the release: `release` null, and the Action fails at its first step saying so. The engine updates by moving this pin.",
+ "release": null,
+ "artifacts": [
+  {
+   "name": "site.wasm",
+   "url": null,
+   "sha256": null
+  },
+  {
+   "name": "shell-site.wasm",
+   "url": null,
+   "sha256": null
+  }
+ ],
+ "runner": {
+  "name": "wasmtime",
+  "version": "51.0.0",
+  "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-linux.tar.xz",
+  "sha256": "a18020674fac4107f329bc9ed720ea9c88e4b30a61e8a527787bcce051123d32",
+  "path": "wasmtime-v51.0.0-x86_64-linux/wasmtime"
+ }
+}

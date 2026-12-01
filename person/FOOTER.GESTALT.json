@@ -1,0 +1,67 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "footer",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "🍻 Cheers"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Mutilar",
+   "ref": "https://github.com/Mutilar/mutilar.github.io"
+  },
+  {
+   "type": "text",
+   "body": "👀 Interested?"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "Let's build something."
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ LinkedIn",
+   "ref": "https://www.linkedin.com/in/brian-hungerman/"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ GitHub",
+   "ref": "https://github.com/Mutilar"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Twitter",
+   "ref": "https://twitter.com/BrianHungerman"
+  },
+  {
+   "type": "pair",
+   "key": "EMAIL",
+   "values": [
+    "brianhungerman@gmail.com"
+   ]
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Blog",
+   "ref": "https://codefied.substack.com/"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Spotify",
+   "ref": "https://open.spotify.com/user/12143746238"
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

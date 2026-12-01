@@ -1,0 +1,122 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "opensource",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "🏗️ Open Source"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Mutilar.github.io",
+   "ref": "https://github.com/Mutilar/mutilar.github.io"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "🖼 Brian Hungerman",
+   "ref": "https://mutilar.github.io/png/brian-ghibli.png"
+  },
+  {
+   "type": "text",
+   "body": "From a **Coprime parallax orb engine** working away in the background... ...to **Glassmorphic tiles** floating in the foreground... ...to **CSV-driven data** powering it all;"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Coprime",
+   "ref": "https://en.wikipedia.org/wiki/Coprime_integers"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Glassmorphic",
+   "ref": "https://aesthetics.fandom.com/wiki/Glassmorphism"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ CSV-driven",
+   "ref": "https://www.papaparse.com/"
+  },
+  {
+   "type": "text",
+   "body": "**Mutilar.github.io** is yet another one of my 45 **open-source** projects on display here!"
+  },
+  {
+   "type": "pair",
+   "key": "CSV-Driven Data",
+   "values": [
+    "Content lives in editable *.csv files parsed at runtime by PapaParse"
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "Glass Morphism",
+   "values": [
+    "Frosted glass tiles & bands via backdrop-filter & subtle borders"
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "Integrated Radio",
+   "values": [
+    "Open-sourced music with EQ visualizer & volume controls"
+   ]
+  },
+  {
+   "type": "code",
+   "language": "mermaid",
+   "body": "---\ntitle: 🤖 MARP WIRING\n---\ngraph TD\n    USER[\"👤 User\"]\n\n    subgraph IC[\"Intelligent Cloud\"]\n        direction LR\n        VA[\"🎙️ Voice Agent\"]\n        LLM[\"LLM(s)\"]\n        VA <-->|\"orchestrate\"| LLM\n    end\n\n    USER <-->|\"speech\"| VA\n\n    subgraph ICD[\"Internet-Connected Devices\"]\n        direction LR\n        PHONE[\"📱 Phone\"]\n        TABLET[\"💻 Tablet\"]\n        LAPTOP[\"🖥️ Laptop\"]\n    end\n\n    IC <--> ICD\n\n    subgraph CD[\"Companion Devices\"]\n        direction LR\n        GLASSES[\"👓 Glasses\"]\n        RING[\"💍 Ring\"]\n        WAND[\"🪄 Wand\"]\n    end\n\n    ICD <--> CD\n\n    IC -.-|\"Run local execution env\\n(Agentic Harness)\"| ICD\n    ICD -.-|\"Device-aware agentic feedback\\n(Gen UX)\"| CD\n\n    classDef cloud fill:#e8f0fe,stroke:#4285f4\n    classDef devices fill:#fef7e0,stroke:#f9ab00\n    classDef companion fill:#e6f4ea,stroke:#34a853\n    class IC cloud\n    class ICD devices\n    class CD companion"
+  },
+  {
+   "type": "pair",
+   "key": "File Structure",
+   "values": [
+    "INDEX.html · css/ · js/ · PORTFOLIO.json · CARDS.json · png/ · games/"
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "JS Modules",
+   "values": [
+    "PARALLAX.JS · SCROLL.JS · MODALS.JS · DATA.JS · RADIO.JS"
+   ]
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "🖼 🧜 Mermaid",
+   "ref": "https://mutilar.github.io/png/mutilar-architecture-preview.png"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ ⏻ Bootfile",
+   "ref": "https://bootfile.dev"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Time.is",
+   "ref": "https://time.is/"
+  },
+  {
+   "type": "GESTALT",
+   "VERB": "show",
+   "NOUN": "BIOGRAPHY.GESTALT.json"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ brianhungerman.com",
+   "ref": "https://brianhungerman.com"
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

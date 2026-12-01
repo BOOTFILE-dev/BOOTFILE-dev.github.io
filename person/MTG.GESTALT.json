@@ -1,0 +1,171 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "mtg",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "🔮 Magic: The Gathering"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Archidekt",
+   "ref": "https://archidekt.com/u/Mutilar"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "🖼 MTG",
+   "ref": "https://mutilar.github.io/png/mtg.png"
+  },
+  {
+   "type": "text",
+   "body": "Two primordial gods: **Order** & **Chaos**, and three factions emerge: **Faithful**, **Greedy** & **Defiant**... ...except **Faith** does not **Save**, **Wealth** does not **Protect** & **Rebellion** does not **Free**... ...what culminates is wry **Mythopoeia** that **subverts tired clichés**;"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Mythopoeia",
+   "ref": "https://en.wikipedia.org/wiki/Mythopoeia"
+  },
+  {
+   "type": "text",
+   "body": "**Dusk Rose Codex** transforms **Magic: The Gathering** into satirical **Vorthos** scripture, bound by hand in crimson thread!"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Magic: The Gathering",
+   "ref": "https://en.wikipedia.org/wiki/Magic:_The_Gathering"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Vorthos",
+   "ref": "https://mtg.fandom.com/wiki/Vorthos"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ 🎥 Dusk Rose Codex (3:26)",
+   "ref": "https://www.youtube.com/watch?v=0_k_snZ1DYk"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "🖼 📖 Dusk Rose Codex",
+   "ref": "https://mutilar.github.io/png/bible.png"
+  },
+  {
+   "type": "GESTALT",
+   "id": "the-nobles",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "👑 The Nobles"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "🧛 Edgar Markov"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DECK",
+     "values": [
+      "the-nobles"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎮"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Edgar's archetypal death-of-the-king warps holy matrimony into massacre"
+    },
+    {
+     "type": "text",
+     "body": "**Mardu Vampires:** Edgar's eminence summons waves of vampires.\n**Anthem:** Lieutenant, Captain, Cordial, Drana, Heir, Patchwork & Vanquisher Banner, March.\n**Tokens:** Procession, Ojer Taq, Charmed Groom, Mavren Fein, Announcement.\n**Scaling:** Throne, Bloodletter, Conqueror, Exquisite Blood.\n**Ramp:** Ring, Signet, Horn, Tile, Seal, Vessel, Tithe, Connections.\n**Tutors:** Demonic, Enlightened, Vampiric, Seal, Forerunner.\n**Protection:** Akroma's Will, Unmaking, Doom, Damn, Ultimatum, Rebirth, Reclamation.\n**Drain:** Artist, Seeker, Vito, Thorn & Fanatic, Kamber, Anje.\n**Draw:** Champion, Florian, Bertram, Tarrian's Journal, Mirror."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ Lieutenant"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://archidekt.com/decks/15093247/the_nobles"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "the-demons",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "👹 The Demons"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "🧛 Clavileño"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DECK",
+     "values": [
+      "the-demons"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎮"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Clavileño's descent invokes katabasis: Erebos standing where Aclazotz lies"
+    },
+    {
+     "type": "text",
+     "body": "**Orzhov Aristocrats:** Clavileño's blessing weaponizes death itself.\n**Sacrifice:** Throne, Tower, Pyre, Aristocrat, Heart, Dictate, Butcher, Master.\n**Denial:** Contamination, Anowon, Erebos, Thoughtseize.\n**Recurral:** Helm, Lifeline, Whip, Broodmoth, Bishop, Reanimate, Victimize, Rebirth, Awakening.\n**Ramp:** Ring, Signet, Jet & Pearl Medallion, Ritual, Thought Vessel, Citadel, City, Nykthos.\n**Tutors:** Demonic, Enlightened, Grim, Vampiric Tutors, Seal, Entomb.\n**Protection:** Unmaking, Damn, Fell, Flare, Shadowspear, Greed, Lawbringer.\n**Drain:** Seeker, Vito, Carmen, Prophet.\n**Draw:** Bertram, Archive, Prophet, Preacher."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ Throne"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://archidekt.com/decks/15094042/the_demons"
+    }
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

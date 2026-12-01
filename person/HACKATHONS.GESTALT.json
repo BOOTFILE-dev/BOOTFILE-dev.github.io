@@ -1,0 +1,672 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "hackathons",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "⛏️ Hacks"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Plebeiathon",
+   "ref": "https://github.com/plebeiathon"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ DevPost",
+   "ref": "https://devpost.com/BrianHungerman"
+  },
+  {
+   "type": "image",
+   "src": "game-banner-lan.png",
+   "alt": "Hackathons"
+  },
+  {
+   "type": "text",
+   "body": "From AR to visualize the **missing link** from **farm to table**... ...to a semi-autonomous **robotic tank** called **SRIRACHA**... ...to OCR on **nutrition labels** as a **FitBit for your stomach**;"
+  },
+  {
+   "type": "text",
+   "body": "I've traveled all of **California** competing in hackathons, collaborating with colleagues & building teams of passionate engineers!"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ California",
+   "ref": "https://en.wikipedia.org/wiki/California"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ 🎥 Blindsight Demo (1:44)",
+   "ref": "https://www.youtube.com/watch?v=PapgFHyC6_k"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "🖼 🦿 SRIRACHA",
+   "ref": "https://mutilar.github.io/png/sriracha-people.png"
+  },
+  {
+   "type": "GESTALT",
+   "id": "motorskills",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥇 MotorSkills"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "SLO Hacks"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Feb 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "San Luis Obispo, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Best Use of GCP"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "💚📶☁️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "ML-driven Intelligence for Industrial IoT"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nInspired by many a destroyed DC motor. A broken motor on an assembly line costs thousands in downtime and repairs. MotorSkills monitors industrial motors with ML: automated diagnostics, malfunction corrections, and push notifications before failures cascade.\nHow It Works\nWe read amperage and RPM data from motors and feed it into Google AutoML. Time-series sensor readings are converted into miniature images and run through an image classifier to detect anomalies like stalls and load spikes. Results are displayed in a front-end UI and trigger push notifications for critical issues. The back-end runs on Node.JS with serverless function calls and parallel clustering to handle Bluetooth sensor comms alongside AutoML.\nThe Grind\nWe generated our own training data by physically stalling, overloading, and abusing DC motors with custom hardware to learn what good training data actually looks like. Wiring together most of the GCP suite into one hardware app earned us Best Use of GCP."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/motorskills"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "gasleek",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🏆 GasLeek"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "ValleyHacks"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Jan 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Modesto, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "First Place"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "📈🧠🗺️⚛️🔶🐍"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Applying linear regression to gas prices to help save money at the pump"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\n3.5 million truckers refuel 130+ times a year; even a few cents per gallon adds up to billions. GasLeek forecasts gas price trends with machine learning so drivers can time their fill-ups. The acronym: Gas LinEar rEgression Kode.\nHow It Works\nAn LSTM neural network trained on historical weekly gas price data, converting time-series readings into supervised learning problems with differencing and MinMax scaling. The model outputs persistence forecasts and projected savings, visualized on a React dashboard (Chart.js) with weekly, monthly, and annual price views, a MapBox gas station map, and a volatility-based savings calculator.\nThe Grind\nThe full pipeline runs from raw CSV parsing in Python through a Keras LSTM model to a live React front-end pulling data via Axios; two separate stacks wired into one product. We dealt with TensorFlow setup, DeckGL map layers, and real-time CSV parsing, and took First Place."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/gasLEEK"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "chemistry",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🧪 ChemisTRY"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "CruzHacks"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Dec 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Santa Cruz, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "📱💚🗣️🟠🦕"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "AR project-based learning for chemistry"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nPhysical project-based learning kits are expensive and single-use; most schools can't afford them. We built a digital alternative: AR lesson plans covering the same standards-aligned chemistry curriculum at a fraction of the cost. Students interact with Amazon Alexa in a 3D chemistry sandbox to explore exothermic reactions and radioactivity from their classroom.\nHow It Works\nAR.JS handles the augmented reality layer on a Node.JS back-end wired into a full AWS stack: the AWS SDK, Lambda for serverless compute, DynamoDB for NoSQL storage, and the Alexa Developer Console for voice interaction. Point a classroom webcam at a marker, talk to Alexa, and the 3D chemistry scene loads in-browser.\nThe Grind\nMost of the time went into maintaining a secure connection between Alexa and a classroom webcam through AWS; getting that many AWS services to talk to each other took longer than building the AR itself. The end result is a working proof of concept that replaces static videos with interactive AR."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/ChemisTRY"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "sriracha",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥉 SRIRACHA"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "SDHacks"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "San Diego, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Third Place"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "💚🧚🔌📶⚡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Search & Rescue Informatic Robot Assistant Clearing Hazardous Areas"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nAfter Indonesia's earthquake, first responders were searching collapsed buildings with no structural information. SRIRACHA (Search and Rescue Informatic Robot Assisting in Charting Hazardous Areas) is an RC tank with an oscillating range-finder that enters first and constructs 3D point clouds of the structure in real time.\nHow It Works\nAn Arduino Mega drives the tank and its sweeping range-finder, streaming sensor data over Bluetooth (HC-06) to a Node.JS server via a custom serial communication protocol. JavaScript parses the incoming data and Pixi.JS renders it into a live 3D point cloud visualization: a map of the building as the robot explores it.\nThe Grind\nSerial communication was the main problem; we burned through multiple libraries before landing on SerialPort for low-level Bluetooth access and real-time data streaming. We wrote our own communication protocol from scratch, which meant learning networking fundamentals by debugging them. SD Hacks mentors helped with Node.JS file streaming and wireless strategy; we took Third Place."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/sriracha"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "smartank",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥇 SMARTank"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "HackFresno"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Apr 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Fresno, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Best Hardware Hack"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🔌"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "An autonomous soil moisture sensing robot, reducing the barrier of entry to IOT farming"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nUC Merced sits in California's agricultural heartland, so we built an IoT farming tool. Mapping soil moisture across a field normally requires thousands of sensors. SMARTank replaces them with one autonomous robot that roves the land and probes as it goes.\nHow It Works\nA retrofitted RC tank running on Arduino with upgraded control systems. It traverses farmland, probing soil at regular intervals to record moisture levels and build a data map that would otherwise take a grid of fixed sensors to produce.\nThe Grind\nPower management was the main issue; our components demanded more amperage than our supply could deliver, forcing constant trade-offs between capability and what the hardware could sustain. We got it working and took home Best Hardware Hack."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/SMARTank"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "blindsight",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥉 BlindSight"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "CitrusHack"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Mar 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Riverside, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Third Place"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🍓"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Giving the visually-impaired haptic sight"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nTwo teams with the same idea merged to build a wearable haptic system for the visually impaired. An ultrasonic sensor on a stepper motor scans the environment and translates distances into vibrations through an array of haptic modules, all mounted on a top hat.\nHow It Works\nBuilt on a Raspberry Pi with 3D-printed parts and a vibration motor array. The ultrasonic sensor sweeps on a stepper motor, mapping distances from the body and converting them into haptic feedback in real time. We traded sensor precision for responsiveness; the system was reactive enough to detect someone stepping into your path.\nThe Grind\nA Qualcomm board that refused to connect to WiFi, vague wiring bugs that ate hours, and constant trade-offs between precision and speed. We navigated a hallway eyes-closed using nothing but vibrations, which was enough to validate the concept. Third Place."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/blindsight"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "seerauber",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥈 SeeRäuber"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "SacHacks"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Winter 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Sacramento, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Second Place"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🎮🔺🎵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎮"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Polygonal pirates prowling the Pacific"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nSeeRäuber is a pirate strategy game where you write code to build ships, direct fleets, and govern an empire. A tarot system introduces randomness: each card draw can disrupt your plans, forcing you to adapt your code on the fly. The game sits between programming puzzle and reSOURCE management.\nHow It Works\nBuilt in Unity3D with C#. A custom visual programming language uses drag-and-drop code blocks with loops, conditionals, tasks, and variables to control your pirate crew's AI. Each pirate has simulated needs (hunger, thirst, sleep, sailing) and an interpreter evaluates your nested code blocks to generate task queues in real time. A state machine tracks day/night cycles, combat, and sailing conditions, with procedurally generated pirate names and Shakespearean insults.\nThe Grind\nWe built a code interpreter from scratch in 24 hours: a recursive block evaluator that parses nested conditionals, loops, and boolean expressions to drive pirate AI. The drag-and-drop UI, need system, and state machine all had to connect into one game loop in a single sprint. Second Place at SacHacks with a playable WebGL build."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/seerauber"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "gist",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥇 GISt"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "HackDavis"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Jan 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Davis, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Best Environment Hack"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🗺️👁️🎮🎵♨️⚡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "AR to fill in the missing link from farm-to-table"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nMost people have no idea where their produce comes from, which means they have no idea about its environmental impact either. GISt is a farm-to-table AR app: point your phone at produce and see where your food was grown, how it got to you, and what that journey cost the planet.\nHow It Works\nAR powered by Vuforia through Unity3D, with UX prototyped in Axure RP 8 and built in C#. Farm data, GIS layers, and maps are pulled live via the OSIsoft API, MapBox, JavaScript, and JSON, overlaid onto real-world products through the camera feed.\nThe Grind\nAndroid SDK and Java JDK errors ate most of the early hours on the mobile build. The working prototype had to juggle three separate APIs (AR, mapping, farm data) across different platforms and languages. Best Environment Hack."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/GISt"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "digestquest",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥇 DigestQuest"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "HackMerced"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Sep 2017"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Best in Design"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "💲💚🔍⚡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "OCR as a FitBit for your stomach"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nSnap a photo of a nutrition label and DigestQuest breaks down your diet calorie by calorie. No manual entry: point your phone camera at the label and the app reads it for you.\nHow It Works\nA web app built around Tesseract's JavaScript OCR API. Raw OCR output is messy, so we wrote a custom heuristic algorithm that applies representativeness matching to map garbled text to actual nutritional values. Parsed results feed into a back-end database and are visualized in a display designed to be readable at a glance.\nThe Grind\n36 hours of DNS battles and wrangling JQuery and Node.js into talking to Tesseract on a web platform. We walked in barely knowing JavaScript or image processing APIs and left with a working multi-language OCR pipeline and a Best in Design win."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/DigestQuest"
+    }
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

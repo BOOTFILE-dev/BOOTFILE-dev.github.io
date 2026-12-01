@@ -1,0 +1,752 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "work",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "💻 Work"
+  },
+  {
+   "type": "image",
+   "src": "beers-with-the-viers.png",
+   "alt": "Work"
+  },
+  {
+   "type": "text",
+   "body": "From building **platforms to fight cancer** with **machine learning** & **big data**... ...to teaching **game design**, **coding**, and **robotics** across the **socioeconomic spectrum**... ...to analysing **hydrologic & ecosystemic implications** of **Central Valley agriculture**;"
+  },
+  {
+   "type": "text",
+   "body": "I've had amazing opportunities to work at empowering companies, non-profits & innovative research labs!"
+  },
+  {
+   "type": "GESTALT",
+   "id": "microsoft",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🪟 Microsoft"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Senior SWE",
+      "SWE I & II",
+      "SWE Intern"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Summer 2019",
+      "Spring 2020 - Fall 2025",
+      "Winter 2025 - Present"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Bellevue, Washington"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🧱📨🔷⛅🔴📓📋🏎️🐹"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Empowering every person & every organization on the planet to achieve more"
+    },
+    {
+     "type": "text",
+     "body": "• Brought Azure Machine Learning Online Endpoints' data plane to general availability, now serving 8 billion real-time inferencing requests per day.\n• Volunteering as DRI Champ to spearhead engineering process improvements.\n• Deployed microservices across 30 regions on Azure Virtual Machine Scale Sets and set up telemetry flows in Azure Data Explorer and dashboards in PowerBI.\n• Created Envoy Proxy build pipeline with Bazel, and implemented C++ filters:\n• SHA-256 key-based authentication filter with CORS preflight support.\n• Azure Active Directory authentication filter with LRU decision cache.\n• Global rate limit access control filter with Go microservice, Redis cache.\n• Designed and built an agentless Jupyter notebook validation pipeline with Azure DevOps Pipelines, Azure ML SDK and Azure Functions to improve runner CI. Azure MLOps →"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "PROJECTS.GESTALT.json"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/microsoft"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "ventana",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🧬 Ventana"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "SWE Intern"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Summer 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Santa Clara, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🥞🧚🔥"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Improving the quality of life for all patients afflicted with cancer"
+    },
+    {
+     "type": "text",
+     "body": "• Pushed feature-adds and bug-fixes for MEAN stack digital pathology web app.\n• Prototyped OpenSeaDragon-esque image and annotation renderer in Pixi.Js.\n• Modernized Nagios server monitoring with Icinga, Graphite and Grafana."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "vicelab",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🛰️ VICE Lab"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Geospatial RA"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Winter 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🐙🌍🎵🐍📊"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🔬"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Focusing on pressing environmental problems facing California & the planet"
+    },
+    {
+     "type": "text",
+     "body": "• Led team to develop heuristic and ML scripts in Google Earth Engine to model and predict California's agricultural fallowing using observation satellite data.\n• Onboarded lab to GitHub and open-sourced scripts written in Python, C# and R.\n• Refurbished lab's website, now hosting on GitHub Pages: vicelab.net."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ vicelab.net",
+     "ref": "http://vicelab.net"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/vicelab"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "andeslab",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🏭 ANDES Lab"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Computational RA"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "⏱️🔥🐍"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🔬"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Providing solutions to grand challenge problems around building & deploying usable systems"
+    },
+    {
+     "type": "text",
+     "body": "• Visualized InfluxDB data for HVAC predictive control system in Python, Grafana."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "maces",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🚀 MACES"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Computational RA"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🧮"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🔬"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Innovating functional materials & future scientists to drive NASA missions & the globe"
+    },
+    {
+     "type": "text",
+     "body": "• Worked on Firmi to 3D-print Fermi surfaces via Marching cubes in Fortran90."
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "PROJECTS.GESTALT.json"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/Firmi-1"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "citris",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🏙️ CITRIS & Banatao Institute"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Event Organizer",
+      "Web Developer"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Summer 2017",
+      "Winter 2017"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "💧💲🐙"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Creating information technology solutions for society's most pressing challenges"
+    },
+    {
+     "type": "text",
+     "body": "• Developed GitOps content management system via jQuery and CSV files to replace Drupal stack, now hosting on GitHub Pages: citris.ucmerced.edu."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ citris.ucmerced.edu",
+     "ref": "https://citris.ucmerced.edu"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/citris-ucmerced"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hackmerced",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "💻 HackMerced"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Director"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Bringing technological innovation to the heart of the San Joaquin Valley since 2016"
+    },
+    {
+     "type": "text",
+     "body": "• Hosted MLH hackathon for 300 students, fundraising $20,000 from sponsors!"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/HackMerced"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "learnbeat",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🌱 LearnBEAT"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Instructor"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Oct 2017 - Dec 2017"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Increasing scientific literacy in the Central Valley through project-based learning"
+    },
+    {
+     "type": "text",
+     "body": "• Taught hands-on STEM workshops to underserved K–12 students in the Central Valley, increasing scientific literacy through interactive experiments and project-based learning."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "acm",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🤝 ACM"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Outreach Lead"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Summer 2017"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Advancing computing as a science & profession"
+    },
+    {
+     "type": "text",
+     "body": "• Organized outreach events and coding workshops to promote computing as a science and profession."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "alamorobotics",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🏫 Alamo Robotics"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Volunteer"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Summer 2015"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Alamo, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Using Lego Mindstorm as a platform to teach the next generation of engineers"
+    },
+    {
+     "type": "text",
+     "body": "• Mentored young students in programming and building robots with Lego Mindstorm, fostering problem-solving and engineering skills in the next generation."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "summerofgamedesign",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🏫 Summer of Game Design"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Instructor",
+      "Founder"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Summer 2015",
+      "Summer 2016"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Danville, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎮"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Using game design as an engaging medium to teach computer science"
+    },
+    {
+     "type": "text",
+     "body": "• Co-founded non-profit game programming summer camp, fundraising $25,000!\n• Created SpaceNinjas, a boilerplate 2D platformer used as a teaching aid."
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "GAMES.GESTALT.json"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/SpaceNinjas"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "redtierobotics",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🤖 Red Tie Robotics"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Treasurer",
+      "Electrical Lead",
+      "Electrician"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Winter 2014 - Spring 2015",
+      "Fall 2015 - Winter 2015",
+      "Spring 2016"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Danville, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "📏"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Inspiring STEM excellence in Danville & communities across the world"
+    },
+    {
+     "type": "text",
+     "body": "• Managed a team of four to design and implement systems to align with mechanical and programming teams' specifications.\n• Designed, modeled (AutoCAD) and integrated robotic electrical systems including a power distribution system, motor controllers, sensors, and central microprocessors under tight spatial and weight constraints.\n• Responsible for soldering, crimping, and general assembly of electrical systems, emphasizing quality of work to assure high reliability during competitions.\n• Contracted by AMAX to design and integrate circuitry to provide a haptic and visual feedback security measure for engineers assembling server components.\n• Fundraised, managed and allocated spending of $18,000 to fund each year's build season."
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "PROJECTS.GESTALT.json"
+    }
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "NOT YET PAINTED",
+   "values": [
+    "PDF: the résumé, which needs an app over FILES"
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

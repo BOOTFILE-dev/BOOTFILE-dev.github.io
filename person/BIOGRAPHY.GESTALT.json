@@ -1,0 +1,671 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "biography",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "🐧 Brian Hungerman"
+  },
+  {
+   "type": "GESTALT",
+   "id": "herald",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "📯 Herald"
+    },
+    {
+     "type": "text",
+     "body": "From thick shells, penguins hatch onto desolate tundras...\n...destined to waddle only upon ice & snow...\n...oh, to be so cute & and so naïve."
+    },
+    {
+     "type": "pair",
+     "key": "1ST ARTIFACT",
+     "values": [
+      "🧵 Quilt"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Quilting a penguin quilt",
+     "ref": "https://mutilar.github.io/png/quilting.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Every child is an artist. The problem is how to remain an artist once we grow up. · Pablo Picasso"
+    },
+    {
+     "type": "pair",
+     "key": "1ST ROBOT",
+     "values": [
+      "🤖 FRC"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 FRC 1458 robot",
+     "ref": "https://mutilar.github.io/png/redtie-learning.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "The secret of getting ahead is getting started. · Mark Twain"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "WORK.GESTALT.json"
+    },
+    {
+     "type": "pair",
+     "key": "1ST CONTRACT",
+     "values": [
+      "⚡ AMAX"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 AMAX ESD station",
+     "ref": "https://mutilar.github.io/png/amax-thumbnail.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Start where you are. Use what you have. Do what you can. · Arthur Ashe"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "PROJECTS.GESTALT.json"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "mentor",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🧭 Mentor"
+    },
+    {
+     "type": "text",
+     "body": "Huddling close to keep winter's chill at bay...\n...survival instincts keep each penguin alive...\n...radiant heat means the whole colony thrives."
+    },
+    {
+     "type": "pair",
+     "key": "LEADERSHIP",
+     "values": [
+      "🤝 5 Orgs"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 CITRIS",
+     "ref": "https://mutilar.github.io/png/citris-group.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "If I have seen further, it is by standing on the shoulders of giants. · Isaac Newton"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "WORK.GESTALT.json"
+    },
+    {
+     "type": "pair",
+     "key": "STUDENTS TAUGHT",
+     "values": [
+      "🏫 100+"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "game-banner.png",
+     "alt": "Summer of Game Design"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "不闻不若闻之，闻之不若见之，见之不若知之，知之不若行之。 (Tell me & I forget. Teach me & I remember. Involve me & I learn.) · 荀子 (Xúnzǐ)"
+    },
+    {
+     "type": "pair",
+     "key": "FUNDRAISED",
+     "values": [
+      "💰 $50K"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Iterate",
+     "ref": "https://mutilar.github.io/png/iterate_people.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "स्वयं को खोजने का सबसे अच्छा तरीका है कि आप दूसरों की सेवा में खो जाएँ। (The best way to find yourself is to lose yourself in the service of others.) · महात्मा गांधी (Mahatma Gandhi)"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "learn",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🎓 Learn"
+    },
+    {
+     "type": "text",
+     "body": "Kicked out of the nest, they venture to the sea...\n...blithe to the dangers lurking below...\n...oblivious to the waters' true depths."
+    },
+    {
+     "type": "pair",
+     "key": "COMP SCI & ENG",
+     "values": [
+      "🏛️ UCM"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 UC Merced",
+     "ref": "https://mutilar.github.io/png/merced.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Non scholae, sed vitae discimus. (We learn not for school, but for life.) · Lūcius Annaeus Seneca"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "WORK.GESTALT.json"
+    },
+    {
+     "type": "pair",
+     "key": "HACKERS HOSTED",
+     "values": [
+      "💻 300+"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 HackMerced",
+     "ref": "https://mutilar.github.io/png/game-banner-lan-res.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Umuntu ngumuntu ngabantu. (A person is a person through other people.) · Zulu Proverb"
+    },
+    {
+     "type": "pair",
+     "key": "GPA (MCL)",
+     "values": [
+      "🎓 3.74"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Graduation",
+     "ref": "https://mutilar.github.io/png/graduation-frame.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "The only way to do great work is to love what you do. · Steve Jobs"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "EDUCATION.GESTALT.json"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "study",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🕯️ Study"
+    },
+    {
+     "type": "text",
+     "body": "Diving 1,800 feet into pitch-black...\n...in one single breath they hunt...\n...surfacing only when their gizzard is full."
+    },
+    {
+     "type": "pair",
+     "key": "\"How it looks\"",
+     "values": [
+      "🎨 U.I."
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Home IoT",
+     "ref": "https://mutilar.github.io/png/bn-2.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Good design is as little design as possible. · Dieter Rams"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "HACKATHONS.GESTALT.json"
+    },
+    {
+     "type": "pair",
+     "key": "\"How it feels\"",
+     "values": [
+      "🧠 U.X."
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Blindsight",
+     "ref": "https://mutilar.github.io/png/home-iot.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "People ignore design that ignores people. · Frank Chimero"
+    },
+    {
+     "type": "pair",
+     "key": "\"How you use it\"",
+     "values": [
+      "🖐️ H.C.I."
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 SRIRACHA",
+     "ref": "https://mutilar.github.io/png/motleymoves.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Design is not just what it looks like & feels like. Design is how it works. · Steve Jobs"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "apply",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🎯 Apply"
+    },
+    {
+     "type": "text",
+     "body": "Wings adapted to flippers...\n...they never stopped being birds...\n...they just learned to fly underwater."
+    },
+    {
+     "type": "pair",
+     "key": "RELIABILITY",
+     "values": [
+      "🌐 6 9's"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Microsoft",
+     "ref": "https://mutilar.github.io/png/azuremlops-mission.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "First, solve the problem. Then, write the code. · John Johnson"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "WORK.GESTALT.json"
+    },
+    {
+     "type": "pair",
+     "key": "GLOBAL SCALE",
+     "values": [
+      "☁️ 50+ DCs"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 AzureML Ops",
+     "ref": "https://mutilar.github.io/png/azuremlops.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Make it work, make it right, make it fast. · Kent Beck"
+    },
+    {
+     "type": "pair",
+     "key": "LAUNCHED",
+     "values": [
+      "🚀 GA"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 AzureML sequence diagram",
+     "ref": "https://mutilar.github.io/png/azuremlops-sequence.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Real artists ship. · Steve Jobs"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "PROJECTS.GESTALT.json"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "sharing",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🕊️ Sharing"
+    },
+    {
+     "type": "text",
+     "body": "Penguins dutifully return to their colony...\n...bringing sustenance from the abyss...\n...regurgitating every hard-won catch."
+    },
+    {
+     "type": "pair",
+     "key": "OPEN SOURCE",
+     "values": [
+      "🏗️ 100+"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Microsoft E+D",
+     "ref": "https://mutilar.github.io/png/digestquest-people.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Sharing is good, & with digital technology, sharing is easy! · Richard Stallman"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "WORK.GESTALT.json"
+    },
+    {
+     "type": "pair",
+     "key": "HARDWARE",
+     "values": [
+      "🤖 5 Robots"
+     ]
+    },
+    {
+     "type": "image",
+     "src": "marp.png",
+     "alt": "Home robot"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "The best way to predict the future is to invent it. · Alan Kay"
+    },
+    {
+     "type": "pair",
+     "key": "SOFTWARE",
+     "values": [
+      "🎮 50+ Games"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Dusk Rose Codex",
+     "ref": "https://mutilar.github.io/png/spaceninjas-end.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "The game is not about the game. The game is about the player. · Raph Koster"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "philosophy",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🧠 Philosophy"
+    },
+    {
+     "type": "text",
+     "body": "Breadth satisfies at a glance...\n...depths reward the curious...\n...traversal reveals the path."
+    },
+    {
+     "type": "pair",
+     "key": "satisfies you",
+     "values": [
+      "👁️ Breadth"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Knowledge graph",
+     "ref": "https://mutilar.github.io/png/graph.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "τὸ ὅλον πρότερον τῶν μερῶν. (The whole is greater than the sum of its parts.) · Ἀριστοτέλης (Aristotle)"
+    },
+    {
+     "type": "pair",
+     "key": "rewards you",
+     "values": [
+      "🔍 Depth"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Timeline",
+     "ref": "https://mutilar.github.io/png/timeline.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "The details are not the details. They make the design. · Charles Eames"
+    },
+    {
+     "type": "pair",
+     "key": "guides you",
+     "values": [
+      "🔭 Traversal"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Knowledge traversal",
+     "ref": "https://mutilar.github.io/png/arch.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Design is intelligence made visible. · Alina Wheeler"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "philosophy",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "⚙️ Philosophy"
+    },
+    {
+     "type": "text",
+     "body": "From first-principles...\n...until everything harmonizes...\n...efficiency is ruthlessly pursued."
+    },
+    {
+     "type": "pair",
+     "key": "Page",
+     "values": [
+      "📄 1 *.html"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Site architecture",
+     "ref": "https://mutilar.github.io/png/mutilar-architecture.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Less is more. · Ludwig Mies van der Rohe"
+    },
+    {
+     "type": "pair",
+     "key": "Scripts",
+     "values": [
+      "⚙️ 12 *.js"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Site architecture",
+     "ref": "https://mutilar.github.io/png/marp-diagram.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Form follows function. · Louis Sullivan"
+    },
+    {
+     "type": "pair",
+     "key": "Dependencies",
+     "values": [
+      "📦 0 NPM"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "🖼 Site architecture",
+     "ref": "https://mutilar.github.io/png/map.png"
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "The best code is no code at all. · Jeff Atwood"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "interested",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "👀 Interested?"
+    },
+    {
+     "type": "text",
+     "body": "I welcome opportunities to connect...\n...learn from others...\n...and share my expertise!"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ LinkedIn",
+     "ref": "https://www.linkedin.com/in/brian-hungerman/"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ Twitter",
+     "ref": "https://twitter.com/BrianHungerman"
+    },
+    {
+     "type": "pair",
+     "key": "EMAIL",
+     "values": [
+      "brianhungerman@gmail.com"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ Blog",
+     "ref": "https://codefied.substack.com/"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ Spotify",
+     "ref": "https://open.spotify.com/user/12143746238"
+    }
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

@@ -1,0 +1,697 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "education",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "🎓 Education"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ University of California, Merced",
+   "ref": "https://www.ucmerced.edu/"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "2016 – 2019"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "Magna Cum Laude"
+  },
+  {
+   "type": "image",
+   "src": "graduation.png",
+   "alt": "Education"
+  },
+  {
+   "type": "text",
+   "body": "From **discrete mathematics** & **data structures** laying the groundwork... ...to **algorithms**, **networks** & **databases** building the toolkit... ...to **robotics**, **software engineering** & **computer organization** tying it all together;"
+  },
+  {
+   "type": "text",
+   "body": "I've compiled every lab, assignment & project from my journey through **UCM's Computer Science & Engineering** program!"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ UCM's Computer Science & Engineering",
+   "ref": "https://engineering.ucmerced.edu/academics/CSE/computer-science-engineering"
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse180",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🤖 CSE 180"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Robotics"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🏗️🤖🐧🏎️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Autonomous systems through statistics"
+    },
+    {
+     "type": "text",
+     "body": "• Programmed autonomous robot behaviors using C++ and ROS (Robot Operating System) on Linux, integrating sensor input with actuator control in real-time.\n• Developed CMake and Makefile build systems to compile and deploy robotics workspaces across multiple hardware configurations.\n• Completed homework assignments covering kinematics, sensor fusion, and motion planning for mobile robot platforms.\n• Collaborated with a partner to design, implement, and debug robotic control pipelines from perception to action."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE180"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse165",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "📦 CSE 165"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "OOP"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "⚙️🏎️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Abstraction, encapsulation & polymorphism"
+    },
+    {
+     "type": "text",
+     "body": "• Completed six labs and a final project exploring core OOP concepts — classes, inheritance, polymorphism, templates, and operator overloading — in C and C++.\n• Built progressively complex programs emphasizing clean abstractions, encapsulation, and modular design patterns.\n• Developed a comprehensive final project demonstrating mastery of object-oriented design principles and software architecture.\n• Practiced disciplined version control and code organization across a multi-lab coursework repository."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE165"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse160",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🌐 CSE 160"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Networks"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "⚙️📡🐍"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Protocols that connect the world"
+    },
+    {
+     "type": "text",
+     "body": "• Implemented four networking projects covering transport protocols, routing, and distributed communication using nesC, Python, and C.\n• Built a TCP connector module handling reliable data transfer, flow control, and congestion management from scratch.\n• Completed homework assignments on network architecture, protocol design, and the OSI/TCP-IP model.\n• Gained hands-on experience with sensor network programming in nesC alongside traditional socket programming in Python and C."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE160"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse120",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "💻 CSE 120"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Software Engineering"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🟦🔷🎵🗄️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "From requirements to deployments"
+    },
+    {
+     "type": "text",
+     "body": "• Collaborated with a team to build MotleyMoves, a web application to streamline race creation and participant tracking for a local nonprofit running club.\n• Developed a serverless C#/.NET backend on Azure Function Apps with an Azure SQL Database, handling 15+ API endpoints for race management, GPS tracking, and medical records.\n• Built a mobile-friendly front-end with Mapbox-powered interactive race course maps, Google Sign-In authentication, and FullCalendar event views.\n• Practiced agile software engineering methodologies including requirements gathering, sprint planning, and iterative delivery."
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "PROJECTS.GESTALT.json"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE120"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse111",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🗃️ CSE 111"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Databases"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🪶🎵🗄️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Formatting & querying structured data"
+    },
+    {
+     "type": "text",
+     "body": "• Designed and implemented relational database schemas across eight labs and a final project using T-SQL and SQLite.\n• Wrote complex SQL queries involving joins, subqueries, aggregations, views, stored procedures, and triggers to solve real-world data modeling problems.\n• Built a C# database application integrating programmatic data access with SQL backend logic.\n• Studied normalization theory, ER modeling, transaction management, and indexing strategies for database performance optimization."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE111"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse100",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "📈 CSE 100"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Algorithms"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🏎️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "The art of solving problems efficiently"
+    },
+    {
+     "type": "text",
+     "body": "• Implemented 17 algorithm labs in C++ covering sorting (insertion, merge, quick, heap, bucket, radix), searching (linear, binary), and advanced data structures (hash maps, BSTs).\n• Built graph algorithms including BFS/DFS traversal and minimum spanning trees (Kruskal's and Prim's).\n• Implemented dynamic programming solutions for rod cutting, matrix chain multiplication, and Huffman coding.\n• Analyzed time and space complexity of each algorithm, comparing theoretical bounds with empirical benchmarks via shell scripts."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE100"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse031",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "⚙️ CSE 31"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Computer Organization"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2017"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "⚙️🔩"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Understanding the logic beneath the abstraction"
+    },
+    {
+     "type": "text",
+     "body": "• Programmed in MIPS assembly and C across 10 labs, 8 homework assignments, and 2 projects covering CPU architecture, memory hierarchy, and instruction-level parallelism.\n• Implemented low-level routines including arithmetic operations, string manipulation, stack management, and recursive procedures in MIPS assembly.\n• Built projects exploring processor datapath design and cache simulation, bridging the gap between hardware and software.\n• Studied instruction set architecture, pipelining, virtual memory, and I/O systems to understand how high-level code maps to machine execution."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE031"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse030",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "📚 CSE 30"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Data Structures"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2017"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🏎️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Building blocks used in every program & script"
+    },
+    {
+     "type": "text",
+     "body": "• Implemented fundamental data structures in C++ across 13 labs and 2 homework assignments — linked lists, stacks, queues, trees, heaps, and hash tables.\n• Built and tested each structure from scratch, emphasizing pointer manipulation, dynamic memory allocation, and algorithmic efficiency.\n• Studied the trade-offs between sequential and linked representations, balancing time complexity with memory overhead.\n• Developed debugging and testing practices for complex pointer-based data structures in a systems programming environment."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE030"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "cse015",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🔢 CSE 15"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Discrete Mathematics"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2016"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🐍"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Mathematical foundations of computer science"
+    },
+    {
+     "type": "text",
+     "body": "• Completed 11 written homework assignments and 4 Python programming assignments covering logic, proofs, set theory, combinatorics, and graph theory.\n• Implemented discrete math concepts programmatically in Python — truth tables, set operations, counting algorithms, and graph traversals.\n• Studied propositional and predicate logic, proof techniques (direct, contradiction, induction), relations, functions, and recurrence relations.\n• Built foundational mathematical reasoning skills essential for algorithm analysis, cryptography, and formal verification."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/CSE015"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "ropgamedesign",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🕹️ ROP Game Design"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Game Design"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2016"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🎮🎵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Designing interactive worlds from concept to controller"
+    },
+    {
+     "type": "text",
+     "body": "• Designed and developed 2D and 3D games in Unity using C#, iterating through full game development cycles from concept and prototyping to playtesting and polish.\n• Created game design documents covering mechanics, level design, player progression, and user experience for original game concepts.\n• Implemented core gameplay systems including player controllers, enemy AI, collision detection, scoring, and UI menus.\n• Collaborated with peers on team-based projects, managing asset pipelines, version control, and integration of art, audio, and code."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "roparchitecture",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🏗️ ROP Architecture"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Architecture"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2015"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "📏🏛️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Designing structures from blueprint to build"
+    },
+    {
+     "type": "text",
+     "body": "• Created architectural drawings and floor plans using AutoCAD and Revit, applying drafting standards and dimensioning conventions.\n• Designed residential and commercial building models with attention to structural integrity, spatial flow, and building code compliance.\n• Built physical scale models and 3D-printed prototypes to visualize and present architectural concepts.\n• Studied architectural history, materials science, and sustainable design principles alongside hands-on CAD/CAM workflows."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "apjava",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "♨️ AP Java"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "AP Computer Science A"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2015"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "♨️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎓"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Object-oriented programming & algorithmic thinking"
+    },
+    {
+     "type": "text",
+     "body": "• Studied object-oriented programming in Java covering classes, inheritance, polymorphism, interfaces, and abstract classes.\n• Implemented data structures and algorithms including arrays, ArrayLists, sorting (selection, insertion, merge), searching (linear, binary), and recursion.\n• Completed AP-style free-response and multiple-choice practice covering control flow, string manipulation, 2D arrays, and object design.\n• Scored on the AP Computer Science A exam, demonstrating proficiency in Java fundamentals and computational thinking."
+    }
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

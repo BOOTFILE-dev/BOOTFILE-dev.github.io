@@ -1,0 +1,2270 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "cards",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "🔮 Cards"
+  },
+  {
+   "type": "group",
+   "columns": [
+    "CARD",
+    "THE-NOBLES"
+   ],
+   "items": [
+    {
+     "type": "pair",
+     "key": "🔏 Imperial Seal",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 1",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🩸 Vampiric 🔍",
+     "values": [
+      "⚡",
+      "⚫",
+      "CMC 1",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚰️ Reanimate",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💍 Sol Ring",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 1",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪦 Damn",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📜 Demonic 🔍",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 2",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌩️ Enlightened 🔍",
+     "values": [
+      "⚡",
+      "⚪",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💎 Arcane Signet",
+     "values": [
+      "✨",
+      "⚪🔴⚫",
+      "CMC 2",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🐟 Sidequest: Catch a Fish",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏕️ Cooking Campsite",
+     "values": [
+      "⛈️",
+      "⚪",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💔 Anguished Unmaking",
+     "values": [
+      "⚡",
+      "⚪⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💌 Wedding Announcement",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎉 Wedding Festivity",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📯 Herald's Horn",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚖️ Victimize",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🚩 Patchwork Banner",
+     "values": [
+      "✨",
+      "⚪🔴⚫",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👼 Anointed Procession",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💰 Smothering Tithe",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💥 Ruinous Ultimatum",
+     "values": [
+      "🔮",
+      "⚪🔴⚫",
+      "CMC 7",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏆 Vanquisher's Banner",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎭 Dazzling Theater",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎪 Prop Room",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚡ All-Out Assault",
+     "values": [
+      "🌩️",
+      "⚪🔴⚫",
+      "CMC 5",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "😤 Falkenrath Gorger",
+     "values": [
+      "🧛",
+      "🔴",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕯️ Master of Dark Rites",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🗡️ Knight of the Ebon Legion",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🥂 Vampire Socialite",
+     "values": [
+      "🧛",
+      "🔴⚫",
+      "CMC 2",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🍷 Cordial Vampire",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👑 Charismatic Conqueror",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚔️ Legion Lieutenant",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 2",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🤝 Welcoming Vampire",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎲 Rakish Heir",
+     "values": [
+      "🧛",
+      "🔴",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌅 Mavren Fein, Dusk Apostle",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🛡️ Stromkirk Captain",
+     "values": [
+      "🧛",
+      "🔴⚫",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎯 Laurine, the Diversion",
+     "values": [
+      "🧛",
+      "🔴",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🩻 Blood Crypt",
+     "values": [
+      "⛈️",
+      "⚫🔴",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🥀 Vito, Thorn of the Dusk Rose",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧛 Markov Baron",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💒 Edgar, Charmed Groom",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚱️ Edgar Markov's Coffin",
+     "values": [
+      "✨",
+      "⚪⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "☠️ Kamber, the Plunderer",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎩 Baron Bertram Graywater",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 4",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💃 Olivia, Opulent Outlaw",
+     "values": [
+      "🧛",
+      "⚪🔴⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛪ Sanctum Seeker",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👰 Olivia, Crimson Bride",
+     "values": [
+      "🧛",
+      "🔴⚫",
+      "CMC 6",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦇 Aclazotz, Deepest Betrayal",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 5",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛩️ Temple of the Dead",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏛️ Ojer Taq, Deepest Foundation",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 6",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌄 Temple of Civilization",
+     "values": [
+      "⛈️",
+      "⚪",
+      "CMC 0",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏚️ Godless Shrine",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌑 Shadowy Backstreet",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧬 Path of Ancestry",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏰 Command Tower",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🗻 Savai Triome",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌿 Marsh Flats",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪟 Shattered Sanctum",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎶 Raucous Theater",
+     "values": [
+      "⛈️",
+      "⚫🔴",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🩸 Bloodstained Mire",
+     "values": [
+      "⛈️",
+      "⚫🔴",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪞 Elegant Parlor",
+     "values": [
+      "⛈️",
+      "🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏜️ Arid Mesa",
+     "values": [
+      "⛈️",
+      "🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔥 Sacred Foundry",
+     "values": [
+      "⛈️",
+      "🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👻 Haunted Ridge",
+     "values": [
+      "⛈️",
+      "⚫🔴",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏡 Voldaren Estate",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌳 Secluded Courtyard",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌇 Sundown Pass",
+     "values": [
+      "⛈️",
+      "🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "😇 Vault of the Archangel",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏯 Takenuma, Abandoned Mire",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🍺 Anje, Maid of Dishonor",
+     "values": [
+      "🧛",
+      "🔴⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "✍️ Bloodletter of Aclazotz",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦅 Bloodthirsty Conqueror",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 5",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪑 Roaming Throne",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚡ Crackling Doom",
+     "values": [
+      "⚡",
+      "⚪🔴⚫",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕊️ March of the Canonized",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📣 Forerunner of the Legion",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🙏 Akroma's Will",
+     "values": [
+      "⚡",
+      "⚪",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔍 Florian, Voldaren Scion",
+     "values": [
+      "🧛",
+      "🔴⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔄 Malakir Rebirth",
+     "values": [
+      "⚡",
+      "⚫",
+      "CMC 1",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌫️ Malakir Mire",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📓 Tarrian's Journal",
+     "values": [
+      "✨",
+      "⚫",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦇 The Tomb of Aclazotz",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "♻️ Phyrexian Reclamation",
+     "values": [
+      "🌩️",
+      "⚫",
+      "CMC 1",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧠 Thought Vessel",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 2",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌑 Champion of Dusk",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏦 Vault of Champions",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⭐ Elenda, Saint of Dusk",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌑 Blightstep Pathway",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔥 Searstep Pathway",
+     "values": [
+      "⛈️",
+      "🔴",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📍 Needleverge Pathway",
+     "values": [
+      "⛈️",
+      "🔴",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪨 Pillarverge Pathway",
+     "values": [
+      "⛈️",
+      "⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🐴 We Ride at Dawn",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "☀️ Brightclimb Pathway",
+     "values": [
+      "⛈️",
+      "⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌘 Grimclimb Pathway",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧛 Edgar Markov",
+     "values": [
+      "🧛",
+      "⚪🔴⚫",
+      "CMC 6",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕶️ Black Market Connections",
+     "values": [
+      "🌩️",
+      "⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔭 Detection Tower",
+     "values": [
+      "⛈️",
+      "💎",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦴 Vito, Fanatic of Aclazotz",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📋 Life Insurance",
+     "values": [
+      "🌩️",
+      "⚪⚫",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎨 Blood Artist",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 2",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🍸 Exquisite Blood",
+     "values": [
+      "🌩️",
+      "⚫",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🗡️ Drana, Liberator of Malakir",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 3",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🛞 Honeymoon Hearse",
+     "values": [
+      "✨",
+      "🔴",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🚪 Rakdos Guildgate",
+     "values": [
+      "⛈️",
+      "⚫🔴",
+      "CMC 0",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔮 Maze's End",
+     "values": [
+      "⛈️",
+      "💎",
+      "CMC 0",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🚪 Boros Guildgate",
+     "values": [
+      "⛈️",
+      "🔴⚪",
+      "CMC 0",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🚪 Orzhov Guildgate",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏴 Castle Locthwain",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪝 The Meathook Massacre",
+     "values": [
+      "🌩️",
+      "⚫",
+      "CMC 2",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🛋️ Luxury Suite",
+     "values": [
+      "⛈️",
+      "⚫🔴",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔮 Seal of the Guildpact",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪞 Heirloom Mirror",
+     "values": [
+      "✨",
+      "⚫",
+      "CMC 2",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "😈 Inherited Fiend",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪷 White Lotus Tile",
+     "values": [
+      "✨",
+      "⚪🔴⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💀 Urborg, Tomb of Yawgmoth",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "columns": [
+    "CARD",
+    "THE-DEMONS"
+   ],
+   "items": [
+    {
+     "type": "pair",
+     "key": "🔏 Imperial Seal",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 1",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🩸 Vampiric 🔍",
+     "values": [
+      "⚡",
+      "⚫",
+      "CMC 1",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚰️ Reanimate",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💍 Sol Ring",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 1",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪦 Damn",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📜 Demonic 🔍",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 2",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌩️ Enlightened 🔍",
+     "values": [
+      "⚡",
+      "⚪",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💎 Arcane Signet",
+     "values": [
+      "✨",
+      "⚪🔴⚫",
+      "CMC 2",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💔 Anguished Unmaking",
+     "values": [
+      "⚡",
+      "⚪⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚖️ Victimize",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕯️ Master of Dark Rites",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🗡️ Knight of the Ebon Legion",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🍷 Cordial Vampire",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👑 Charismatic Conqueror",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚔️ Legion Lieutenant",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 2",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌅 Mavren Fein, Dusk Apostle",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🥀 Vito, Thorn of the Dusk Rose",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💒 Edgar, Charmed Groom",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚱️ Edgar Markov's Coffin",
+     "values": [
+      "✨",
+      "⚪⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎩 Baron Bertram Graywater",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 4",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛪ Sanctum Seeker",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏚️ Godless Shrine",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌑 Shadowy Backstreet",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧬 Path of Ancestry",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏰 Command Tower",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌿 Marsh Flats",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪟 Shattered Sanctum",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌳 Secluded Courtyard",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "😇 Vault of the Archangel",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏯 Takenuma, Abandoned Mire",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕊️ March of the Canonized",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔄 Malakir Rebirth",
+     "values": [
+      "⚡",
+      "⚫",
+      "CMC 1",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌫️ Malakir Mire",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📓 Tarrian's Journal",
+     "values": [
+      "✨",
+      "⚫",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦇 The Tomb of Aclazotz",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧠 Thought Vessel",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 2",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "☀️ Brightclimb Pathway",
+     "values": [
+      "⛈️",
+      "⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌘 Grimclimb Pathway",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏴 Castle Locthwain",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💀 Urborg, Tomb of Yawgmoth",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧠 Thoughtseize",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚰️ Entomb",
+     "values": [
+      "⚡",
+      "⚫",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛵ Legion's Landing",
+     "values": [
+      "🌩️",
+      "⚪",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏰 Adanto, the First Fort",
+     "values": [
+      "⛈️",
+      "⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔥 Pyre of Heroes",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛓️ Profane Procession",
+     "values": [
+      "🌩️",
+      "⚪⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌹 Tomb of the Dusk Rose",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪝 Meathook Massacre II",
+     "values": [
+      "🌩️",
+      "⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎩 Indulgent Aristocrat",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 1",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👤 Bloodghast",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧛 Sorin, Imperious Bloodlord",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 3",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📖 Preacher of the Schism",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚖️ Ruthless Lawbringer",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 3",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌒 Twilight Prophet",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🩸 Bloodline Keeper",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👑 Lord of Lineage",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 0",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌹 Elenda, the Dusk Rose",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦅 Carmen, Cruel Skymarcher",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 5",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🛡️ Queen's Bay Paladin",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕳️ Cavern of Souls",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📕 Anowon, the Ruin Sage",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪓 Butcher of Malakir",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 7",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌲 Three Tree City",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌅 Sunlit Marsh",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕳️ Urza's Cave",
+     "values": [
+      "⛈️",
+      "💎",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦴 Bleachbone Verge",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🤫 Temple of Silence",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛰️ Caves of Koilos",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌾 Tainted Field",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛪ Isolated Chapel",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🗼 Phyrexian Tower",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌿 Concealed Courtyard",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎭 Thespian's Stage",
+     "values": [
+      "⛈️",
+      "💎",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕯️ Dark Ritual",
+     "values": [
+      "⚡",
+      "⚫",
+      "CMC 1",
+      "⚪"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦇 Nighthawk Scavenger",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌙 Vampire of the Dire Moon",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 1",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌾 Fetid Heath",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔥 Glass-Cast Heart",
+     "values": [
+      "✨",
+      "⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🐍 Whip of Erebos",
+     "values": [
+      "✨",
+      "⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔪 Vampire Cutthroat",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 1",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "☠️ Shizo, Death's Storehouse",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💸 Treacherous Greed",
+     "values": [
+      "⚡",
+      "⚪⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⬇️ Fell the Profane",
+     "values": [
+      "⚡",
+      "⚫",
+      "CMC 4",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌫️ Fell Mire",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👸 Necropolis Regent",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 6",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🦋 Luminous Broodmoth",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💉 Bloodvial Purveyor",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📚 Alhammarret's Archive",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 5",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💀 Erebos, God of the Dead",
+     "values": [
+      "🧛",
+      "⚫",
+      "CMC 4",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔱 Shadowspear",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 1",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪙 Pearl Medallion",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛑️ Helm of the Host",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📜 Dictate of Erebos",
+     "values": [
+      "🌩️",
+      "⚫",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🖤 Jet Medallion",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 2",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "😇 Clavileño, First of the Blessed",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 3",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "👑 The Golden Throne",
+     "values": [
+      "✨",
+      "⚪⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏜️ Scrubland",
+     "values": [
+      "⛈️",
+      "⚫⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌊 Agadeem's Awakening",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 3",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕸️ Agadeem, the Undercrypt",
+     "values": [
+      "⛈️",
+      "⚫",
+      "CMC 0",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💀 Grim 🔍",
+     "values": [
+      "🔮",
+      "⚫",
+      "CMC 3",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "✝️ Bishop of Rebirth",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🕊️ Elenda's Hierophant",
+     "values": [
+      "🧛",
+      "⚪",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪓 Vona, Butcher of Magan",
+     "values": [
+      "🧛",
+      "⚪⚫",
+      "CMC 5",
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "📞 Call the Bloodline",
+     "values": [
+      "🌩️",
+      "⚫",
+      "CMC 2",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⭐ Nykthos, Shrine to Nyx",
+     "values": [
+      "⛈️",
+      "⚫🔴⚪",
+      "CMC 0",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛵ Dusk Legion Dreadnought",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 5",
+      "🔵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🩹 Lifeline",
+     "values": [
+      "✨",
+      "💎",
+      "CMC 5",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "☣️ Contamination",
+     "values": [
+      "🌩️",
+      "⚫",
+      "CMC 3",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔥 Flare of Malice",
+     "values": [
+      "⚡",
+      "⚫",
+      "CMC 4",
+      "🟡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🏰 Bolas's Citadel",
+     "values": [
+      "✨",
+      "⚫",
+      "CMC 6",
+      "🟡"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "NOT YET PAINTED",
+   "values": [
+    "SKILLTREE: the decks' graph, which needs a renderer in UI (VIZ)"
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

@@ -1,0 +1,335 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "bitnaughts",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "☄ BitNaughts"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ BitNaughts",
+   "ref": "https://github.com/bitnaughts"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "🖼 BitNaughts",
+   "ref": "https://mutilar.github.io/png/bitnaughts-poster.png"
+  },
+  {
+   "type": "text",
+   "body": "Transforming **Iterate** into a new **Interpreter** into a **gamified environment**... ...to pitching at four consecutive **Microsoft Hackathons**... ...to open-sourcing the **whole stack** from **Unity** to **Azure**;"
+  },
+  {
+   "type": "GESTALT",
+   "VERB": "show",
+   "NOUN": "PROJECTS.GESTALT.json"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Microsoft Hackathons",
+   "ref": "https://www.microsoft.com/en-us/garage"
+  },
+  {
+   "type": "text",
+   "body": "**BitNaughts** isn't just an educational programming video-game: it's code gamified!"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ 🎥 Microsoft Hackathon (3:00)",
+   "ref": "https://www.youtube.com/watch?v=V7oA7aGZlSE"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ 🎥 Microsoft Hackathon (1:33)",
+   "ref": "https://www.youtube.com/watch?v=0ftAfiPsyds"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ 🎥 Microsoft Hackathon (2:18)",
+   "ref": "https://www.youtube.com/watch?v=-gN4dHWMkSI"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ 🎥 Microsoft Hackathon (2:12)",
+   "ref": "https://www.youtube.com/watch?v=kQaZFAu65z4"
+  },
+  {
+   "type": "GESTALT",
+   "id": "bitnaughts",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "☄️ BitNaughts"
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🌿🔺"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "games"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Code Gamified!"
+    },
+    {
+     "type": "text",
+     "body": "**Parent Repository & Submodule Orchestrator**\nBitNaughts is an educational programming video game that teaches players coding concepts through interactive gameplay. The parent repo ties together the full project via **Git submodules** — linking bitnaughts.unity (game client); bitnaughts.github.io (WebGL front-end); and bitnaughts.mainframe (cloud back-end)."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/bitnaughts/bitnaughts"
+    },
+    {
+     "type": "pair",
+     "key": "NOT YET PAINTED",
+     "values": [
+      "PLAY: a game, which needs an app over ENGINE"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "bitnaughts-unity",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🎮 Unity"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Unity 6.0"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🎮🔺🎵"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Cross-platform game interface"
+    },
+    {
+     "type": "text",
+     "body": "**Unity Game Client**\nThe core game application built in **Unity 6.0** (100% C#). Players navigate a spaceship; dock at planets; and solve programming challenges through an in-game terminal that interprets assembly-style instructions.\n**Submodule Architecture:**\n• **Assets** — Sprites; audio; and visual assets\n• **UI/UX** — Interface design and user experience components\n• **Components** — Modular game systems (navigation; docking; inventory)\n• **C# Interpreter** — The embedded language interpreter engine\n• **WebGLNativeInputField** — Custom input handling for WebGL builds\n**Contributors:** 4 (Mutilar; botnaughts; vva0; nt314p)"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/bitnaughts/bitnaughts.unity"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "bitnaughts-interpreter",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "💻 Interpreter"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "C#"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🌿🎵"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Stepping through each OP Code of abstracted languages"
+    },
+    {
+     "type": "text",
+     "body": "**Assembly Interpreter Engine**\nThe core language processing engine written in **C#** that powers BitNaughts' in-game programming challenges. Players write assembly-level OP codes which this interpreter steps through instruction-by-instruction.\n**Architecture:**\n• **Interpreter.cs** — Main execution loop; parses and executes OP code instructions sequentially\n• **Instruction.cs** — Data model representing individual assembly instructions (opcode + operands)\n• **Variable.cs** — Register and memory variable management for the virtual machine\n• **ColorCoder.cs** — Syntax highlighting for the in-game terminal; color-codes keywords; registers; and literals\nDesigned as a Git submodule consumed by bitnaughts.unity; enabling modular development of the language engine independent of the game client."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/bitnaughts/bitnaughts.interpreter"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "bitnaughts-github-io",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "📺 bitnaughts.io"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "WebGL"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🎮🔺"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Play the demo in your browser!"
+    },
+    {
+     "type": "text",
+     "body": "**WebGL Front-End — bitnaughts.io**\nThe web-hosted runtime that serves Unity WebGL builds directly in the browser.**\n**Pages:**\n• **play.html** — Primary single-player game interface\n• **duo.html** — Multiplayer / co-op mode\n• **alpha.html** — Alpha testing build\n• **portal.html** — Landing page and navigation portal\n**Key Directories:**\n• **Build/** — Compiled Unity WebGL artifacts (.unityweb; .json; UnityLoader.js)\n• **StreamingAssets/** — Runtime data files loaded by Unity at play-time\n• **TemplateData/** — Loading screen and progress bar assets\n• **assets/** — Static images and media\n• **documentation/** — Project docs and guides"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ bitnaughts.io",
+     "ref": "https://bitnaughts.io"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/bitnaughts/bitnaughts.github.io"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "bitnaughts-voice",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🎤 Voice"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Narrator"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🐢"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Forays into A.I. narration"
+    },
+    {
+     "type": "text",
+     "body": "**A.I. Voice Narration — TorToiSe TTS**\nA fork of **neonbjb/tortoise-tts** adapted for in-game AI narration. TorToiSe is a multi-voice text-to-speech system that uses an **autoregressive decoder** paired with a **diffusion model** to generate highly realistic speech.\n**Capabilities:**\n• Multi-voice synthesis — clone and generate speech in different character voices from short reference clips\n• High-quality prosody and intonation via autoregressive sequence modeling\n• Diffusion-based audio refinement for natural-sounding output\n• Configurable voice presets for distinct in-game characters and narrators\n**Use Case:** Generate dynamic AI narration for BitNaughts' tutorial sequences; mission briefings; and in-game lore — replacing static audio recordings with procedurally generated speech.\n**License:** Apache-2.0"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/bitnaughts/bitnaughts.voice"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "bitnaughts-mainframe",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "📡 Mainframe"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Azure"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🔷⛅🍃🎵"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Serverless cloud resources for persistence"
+    },
+    {
+     "type": "text",
+     "body": "**Serverless Back-End — bitnaughts.azurewebsites.net**\nAn **Azure Function App** written in C# that provides cloud persistence for multiplayer game state. Hosted as a serverless endpoint with two HTTP-triggered functions.\n**Functions:**\n• **Ping()** — Multiplayer state sync via **MongoDB**; upserts player data keyed by name; returns all other players' state (uses ♖ delimiter). Connection secured with **TLS 1.2** and TTL indexes for automatic document expiry (expireAfterSeconds: 10).\n• **Mainframe()** — Git-based persistence layer; clones **bitnaughts.db** repo to temp storage; reads/writes player save files as .txt; then commits and pushes changes back via LibGit2Sharp.\n**Stack:** Azure Functions; MongoDB (CosmosDB-compatible); LibGit2Sharp; Newtonsoft.Json"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ bitnaughts.azurewebsites.net",
+     "ref": "https://bitnaughts.azurewebsites.net"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/bitnaughts/bitnaughts.mainframe"
+    }
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

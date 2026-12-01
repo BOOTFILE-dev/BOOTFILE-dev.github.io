@@ -1,0 +1,4 @@
+# What the build makes (.github/pages.py): never a source.
+_site/
+engine/
+.DS_Store

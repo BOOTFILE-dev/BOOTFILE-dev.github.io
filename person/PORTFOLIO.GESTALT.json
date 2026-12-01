@@ -1,0 +1,1050 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "portfolio",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "🧭 Portfolio"
+  },
+  {
+   "type": "group",
+   "items": [
+    {
+     "type": "pair",
+     "key": "🤖",
+     "values": [
+      "Robotics"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎮",
+     "values": [
+      "Games"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💻",
+     "values": [
+      "Software"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔬",
+     "values": [
+      "Research"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🎓",
+     "values": [
+      "Education"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "💼",
+     "values": [
+      "Work"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🚀",
+     "values": [
+      "Projects"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "columns": [
+    "TECH",
+    "WHISPER"
+   ],
+   "items": [
+    {
+     "type": "pair",
+     "key": "C",
+     "values": [
+      "⚙️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "C++",
+     "values": [
+      "🏎️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "C#",
+     "values": [
+      "🎵"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Python",
+     "values": [
+      "🐍"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "JS",
+     "values": [
+      "⚡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TS",
+     "values": [
+      "🛡️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Go",
+     "values": [
+      "🐹"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Go",
+     "values": [
+      "🐹"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Rust",
+     "values": [
+      "🦀"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Java",
+     "values": [
+      "♨️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Kotlin",
+     "values": [
+      "🟣"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "HTML",
+     "values": [
+      "🌐"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "CSS",
+     "values": [
+      "🎨"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "SQL",
+     "values": [
+      "🗄️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "R",
+     "values": [
+      "📊"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Fortran",
+     "values": [
+      "🧮"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Fortran",
+     "values": [
+      "🧮"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "MIPS",
+     "values": [
+      "🔩"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "nesC",
+     "values": [
+      "📡"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "ShaderLab",
+     "values": [
+      "🌈"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "HLSL",
+     "values": [
+      "💠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "VB.NET",
+     "values": [
+      "🪟"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": ".NET",
+     "values": [
+      "🟦"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "React",
+     "values": [
+      "⚛️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Node.js",
+     "values": [
+      "💚"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Node.js",
+     "values": [
+      "💚"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Express",
+     "values": [
+      "🚂"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "jQuery",
+     "values": [
+      "💲"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "ROS",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "CMake",
+     "values": [
+      "🏗️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Bazel",
+     "values": [
+      "🧱"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Envoy",
+     "values": [
+      "📨"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Keras",
+     "values": [
+      "🧠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TensorFlow",
+     "values": [
+      "🔶"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Pixi.JS",
+     "values": [
+      "🧚"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Vuforia",
+     "values": [
+      "👁️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "AR.JS",
+     "values": [
+      "📱"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Mapbox",
+     "values": [
+      "🗺️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Chart.js",
+     "values": [
+      "📈"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Chartist",
+     "values": [
+      "📉"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Jest",
+     "values": [
+      "🃏"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "lgpio",
+     "values": [
+      "📌"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "libfreenect",
+     "values": [
+      "📷"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Tesseract",
+     "values": [
+      "🔍"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TorToiSe",
+     "values": [
+      "🐢"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Drupal",
+     "values": [
+      "💧"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "OpenSCAD",
+     "values": [
+      "📐"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "MEAN",
+     "values": [
+      "🥞"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Azure",
+     "values": [
+      "🔷"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Azure Functions",
+     "values": [
+      "⛅"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "GCP",
+     "values": [
+      "☁️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "AWS",
+     "values": [
+      "🟠"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "GitHub Pages",
+     "values": [
+      "🐙"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "MongoDB",
+     "values": [
+      "🍃"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Redis",
+     "values": [
+      "🔴"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Docker",
+     "values": [
+      "🐳"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "K8s",
+     "values": [
+      "☸️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Linux",
+     "values": [
+      "🐧"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "RPi",
+     "values": [
+      "🍓"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Arduino",
+     "values": [
+      "🔌"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Bluetooth",
+     "values": [
+      "📶"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "SQLite",
+     "values": [
+      "🪶"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "InfluxDB",
+     "values": [
+      "⏱️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DynamoDB",
+     "values": [
+      "🦕"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Alexa",
+     "values": [
+      "🗣️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Unity",
+     "values": [
+      "🎮"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Unity",
+     "values": [
+      "🎮"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Grafana",
+     "values": [
+      "🔥"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "PowerBI",
+     "values": [
+      "📋"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "AutoCAD",
+     "values": [
+      "📏"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Revit",
+     "values": [
+      "🏛️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Git",
+     "values": [
+      "🌿"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Android Studio",
+     "values": [
+      "📲"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "GEE",
+     "values": [
+      "🌍"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Jupyter",
+     "values": [
+      "📓"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WebGL",
+     "values": [
+      "🔺"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Paint.NET",
+     "values": [
+      "🖌️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "Audacity",
+     "values": [
+      "🎧"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "columns": [
+    "WHEN",
+    "WHISPERS"
+   ],
+   "items": [
+    {
+     "type": "pair",
+     "key": "microsoft/SWE I & II",
+     "values": [
+      "🌐 8B+<sup>INF/DAY</sup>",
+      "🔒 Champ<sup>SEC</sup>",
+      "🎯 Champ<sup>DRI</sup>",
+      "☁️ 50+<sup>DCs</sup>",
+      "🚀 GA",
+      "📡 Envoy"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "bitnaughts",
+     "values": [
+      "🎮 CODE GAMIFIED",
+      "👁️ SEE CODE",
+      "🔄 TRY CODE",
+      "🎓 LEARN CODE",
+      "💻 4 HACKS",
+      "🌍 PLAY IT"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "redtierobotics/Electrician",
+     "values": [
+      "⚡ AMAX"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "redtierobotics/Electrical Lead",
+     "values": [
+      "🔌 CAD"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "redtierobotics/Treasurer",
+     "values": [
+      "💰 $18K+<sup>Budget</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "voodoo",
+     "values": [
+      "🎨 Pixel<sup>Art</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-nobles",
+     "values": [
+      "👑 Mardu<sup>Vamps</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-demons",
+     "values": [
+      "👹 Orzhov<sup>Aristo</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "duskrosecodex",
+     "values": [
+      "📖 Codex"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "microsoft/Senior SWE",
+     "values": [
+      "🧠 A.I.<sup>U.X.</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "microsoft/SWE Intern",
+     "values": [
+      "⚡ MLOps"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "marp",
+     "values": [
+      "🤖 Robot"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "iterate",
+     "values": [
+      "🏆 $5,000"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "ventana",
+     "values": [
+      "🔬 A.I."
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "home-iot",
+     "values": [
+      "🎛️ Control"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "azuremlops",
+     "values": [
+      "🏗️ CI/CD"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "chemistry",
+     "values": [
+      "🧪 A.R."
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "firmi",
+     "values": [
+      "💎 Fermi"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "hackmerced",
+     "values": [
+      "💻 350+"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "motleymoves",
+     "values": [
+      "🏃 Running"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "andeslab",
+     "values": [
+      "🏭 HVAC"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "breeze",
+     "values": [
+      "💨 Aux<sup>Air</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "dogpark",
+     "values": [
+      "🥈 2<sup>ND</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "vicelab",
+     "values": [
+      "🛰️ Ag<sup>A.I.</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "maces",
+     "values": [
+      "🚀 NASA"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "citris/Event Organizer",
+     "values": [
+      "🏙️ Cyber<sup>Aware</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "citris/Web Developer",
+     "values": [
+      "🏙️ Git<sup>Ops</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "amaxesd",
+     "values": [
+      "⚡ ESD"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "summerofgamedesign/Instructor",
+     "values": [
+      "🏫 50+<sup>Students</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "summerofgamedesign/Founder",
+     "values": [
+      "💰 $25K+<sup>Budget</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "alamorobotics",
+     "values": [
+      "🤖 Mindstorm"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "acm",
+     "values": [
+      "💻 Outreach"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "learnbeat",
+     "values": [
+      "📚 Learn<sup>STEM</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse180",
+     "values": [
+      "🤖 ROS"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse165",
+     "values": [
+      "📦 OOP"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse160",
+     "values": [
+      "🌐 TCP"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse120",
+     "values": [
+      "💻 SWE"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse111",
+     "values": [
+      "🗃️ SQL"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse100",
+     "values": [
+      "📊 BigO"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse031",
+     "values": [
+      "⚙️ MIPS"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse030",
+     "values": [
+      "📚 C<sup>++</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "cse015",
+     "values": [
+      "🔢 Proofs"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "ropgamedesign",
+     "values": [
+      "🕹️ Unity"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "roparchitecture",
+     "values": [
+      "🏗️ CAD"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "apjava",
+     "values": [
+      "♨️ Java"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "gasleek",
+     "values": [
+      "🥇 1<sup>st</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "sriracha",
+     "values": [
+      "🥉 3<sup>rd</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "smartank",
+     "values": [
+      "🥇 Hardware"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "spaceninjas",
+     "values": [
+      "🥷 Platformer"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "graviton",
+     "values": [
+      "🌸 Tower<sup>Def</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "galconq",
+     "values": [
+      "🌌 4<sup>x</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "seerauber",
+     "values": [
+      "🥈 2<sup>nd</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "ozone",
+     "values": [
+      "🥈 2<sup>nd</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "blindsight",
+     "values": [
+      "🥉 3<sup>rd</sup>"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "motorskills",
+     "values": [
+      "🥇 GCP"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "gist",
+     "values": [
+      "🥇 Environment"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "digestquest",
+     "values": [
+      "🥇 Design"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "pair",
+   "key": "NOT YET PAINTED",
+   "values": [
+    "SKILLTREE: the graph of knowledge, which needs a renderer in UI (VIZ)",
+    "TIMELINE: the whispers along the road map, which need a renderer in UI"
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "about",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "👋🏻 Hello, world!"
+  },
+  {
+   "type": "image",
+   "src": "brian2.png",
+   "alt": "Brian Hungerman"
+  },
+  {
+   "type": "text",
+   "body": "From tinkering on **MARP**, a **home robot**... ...to scaling **AzureML** to **billions of requests/day**... ...to prototyping **BitNaughts: Code Gamified**;"
+  },
+  {
+   "type": "GESTALT",
+   "VERB": "show",
+   "NOUN": "MARP.GESTALT.json"
+  },
+  {
+   "type": "GESTALT",
+   "VERB": "show",
+   "NOUN": "WORK.GESTALT.json"
+  },
+  {
+   "type": "GESTALT",
+   "VERB": "show",
+   "NOUN": "BITNAUGHTS.GESTALT.json"
+  },
+  {
+   "type": "text",
+   "body": "I'm constantly learning new things, especially in **Graph Theory** & **Gamification**!"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Graph Theory",
+   "ref": "https://en.wikipedia.org/wiki/Graph_theory"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Gamification",
+   "ref": "https://en.wikipedia.org/wiki/Gamification"
+  },
+  {
+   "type": "code",
+   "language": "mermaid",
+   "body": "<!-- mermaid-output: assets/diagrams/high-level-wiring.png -->\n```mermaid\n---\ntitle: 🤖 MARP WIRING\n---\ngraph TD\n    subgraph Legend[\"🎨 COLOR LEGEND\"]\n        direction LR\n        subgraph LegendPower[\"⚡ CONTROL\"]\n            direction TB\n            L1[\"🔋 BATTERY\"]:::battery\n            L2[\"⚡ POWER\"]:::control\n            L3[\"🔽 REGULATION\"]:::converter\n            L4[\"📟 DRIVERS\"]:::driver\n            L5[\"⚙️ MOTORS\"]:::motor\n            L6[\"🧠 COMPUTE\"]:::compute\n            L7[\"↔️ I/O\"]:::sensor\n        end\n    end\n\n\n    subgraph FuseDistribution[\"⚡ DISTRIBUTION\"]\n        direction TB\n        \n        subgraph BatterySupply[\"🔋 POWER\"]\n            direction LR\n            Battery[\"LI-ION\\n<i>Aegis</i>\\n240 Wh\"]\n            Meter[\"BATTERY METER\\n<i>Aegis</i>\\n0.1 W\"]\n            Switch[\"SWITCH\\n<i>FRC</i>\\n30 A\"]\n        end\n        subgraph Fuses[\"🧯 PROTECTION\"]\n            direction LR\n            FusePD[\"FUSE\\n5.0 A\"]\n            FuseBuck5[\"FUSE\\n5.0 A\"]\n            FuseStepper24[\"FUSE\\n5.0 A\"]\n            FuseBuck12[\"FUSE\\n5.0 A\"]\n        end\n        subgraph PowerConversion[\"⚡ REGULATION\"]\n            direction LR\n            PDAdapter[\"🔃 20 V USB-C PD\\n<i>JacobsParts</i>\\n2.2 A\"]\n            Buck5[\"🔽 5.0 V BUCK\\n<i>TOBSUN</i>\\n5 A\"]\n            LevelShifter[\"🔼 3.3 V BOOST\\n<i>74AHCT125N</i>\\nSPIO\"]\n            Buck12[\"🔽 12 V BUCK\\n<i>TOBSUN</i>\\n10 A\"]\n        end\n    end\n\n    subgraph Mobility[\"🦾 MOBILITY\"]\n        direction LR\n        subgraph WheelDrive[\"⚙️ WHEELS\"]\n            direction LR\n            subgraph WheelLeft[\"⬅️ LEFT\"]\n                direction TB\n                Stepper24Left[\"<i>TB6600</i>\\n2.4 W\"]\n                LeftWheel[\"<i>KH56</i>\\n24 W\"]\n            end\n            subgraph WheelRight[\"➡️ RIGHT\"]\n                direction TB\n                Stepper24Right[\"<i>TB6600</i>\\n2.4 W\"]\n                RightWheel[\"<i>KH56</i>\\n24 W\"]\n            end\n        end\n        subgraph TurretDrive[\"🤖 TURRET\"]\n            direction LR\n            subgraph TurretPan[\"🔄 PAN\"]\n                direction TB\n                Stepper12Pan[\"<i>TB6600</i>1.2 W\"]\n                HeadPan[\"<i>M55</i>\\12 W\"]\n            end\n            subgraph TurretTilt[\"↕️ TILT\"]\n                direction TB\n                Stepper12Tilt[\"<i>TB6600</i>\\n1.2 W\"]\n                HeadTilt[\"<i>M55</i>\\12 W\"]\n            end\n        end\n    end\n\n    subgraph Turret[\"🤖 HEAD\"]\n        direction TB\n        subgraph Output[\"📤 OUTPUT\"]\n            direction LR\n            subgraph Display[\"📽️ DISPLAY\"]\n                direction LR\n                Projector[\"PROJECTOR\\n<i>NEBULA Capsule Air</i>\\n20 V, 45 W\"]\n            end\n            subgraph Brain[\"🧠 BRAIN\"]\n                direction LR\n                Pi[\"COMPUTER\\n<i>Raspberry Pi 5</i>\\n5 V, 27 W\"]\n            end\n            subgraph Ears[\"👂 EARS\"]\n                direction TB\n                Microphone[\"MICROPHONE\\n<i>Microphone</i>\\n5 V, 0.1 W\"]\n            end\n            subgraph Mouth[\"👄 MOUTH\"]\n                direction LR\n                LEDs[\"LED STRIP\\n<i>WS2815, 144px</i>\\n12 V, 1.0 W\"]\n            end\n        end\n        subgraph Input[\"👁️ EYES\"]\n            direction LR\n            subgraph Vision[\"📷 IRIS\"]\n                direction LR\n                Camera[\"CAMERA\\n<i>Arducam, IMX708 NoIR</i>\\n5 V, 1 W\"]\n                IRLED[\"IR LIGHT\\n<i>LEDGUHON</i>\\n1.2 V, 3 W\"]\n            end\n            subgraph Balls[\"🔮 PUPILS\"]\n                direction LR\n                EyeLeft[\"LEFT\\n<i>QUE-T, 13 mm</i>\\n5 V, 0.2 W\"]\n                EyeRight[\"RIGHT\\n<i>QUE-T, 13 mm</i>\\n5 V, 0.2 W\"]\n            end    \n        end\n    end\n\n    %% Power path (top to bottom)\n    BatterySupply -->|\"24 V\"| FuseBuck5\n    BatterySupply -->|\"24 V\"| FuseBuck12\n    BatterySupply -->|\"24 V\"| FusePD\n    BatterySupply -->|\"24 V\"| FuseStepper24\n    FuseBuck5 -->|\"24 V\"| Buck5\n    FuseBuck12 -->|\"24 V\"| Buck12\n    FusePD -->|\"24 V\"| PDAdapter\n    PDAdapter -->|\"20 V\"| Projector \n    Buck5 -->|\"5 V\"| Pi \n\n    %% Converters to specific drivers / devices\n    Buck12 -->|\"1.0 A\"| LEDs\n    Buck12 -->|\"1.1 A\"| Stepper12Pan\n    Buck12 -->|\"1.1 A\"| Stepper12Tilt\n    FuseStepper24 -->|\"1.1 A\"| Stepper24Right\n    FuseStepper24 -->|\"1.1 A\"| Stepper24Left\n    Pi -.->|\"1.2 V\\n1.5 Ω\"| IRLED\n\n    %% Pi control signals\n    Pi -->|\"STP\\nDIR\\nEND\"| WheelLeft\n    Pi -->|\"STP\\nDIR\\nEND\"| WheelRight\n    Pi -->|\"STP\\nDIR\\nEND\"| TurretPan\n    Pi -->|\"STP\\nDIR\\nEND\"| TurretTilt\n\n    %% Pi to face/turret subsystems\n    Pi -->|\"CSI\"| Vision\n    Pi -->|\"GPIO\"| Balls\n    Pi -->|\"SPIO\"| LevelShifter\n    Pi -.->|\"I2C\"| Microphone\n    Pi -.->|\"HDMI\"| Projector\n\n    %% Mobility to motors\n    Stepper12Pan -->|\"1.0 A\"| HeadPan\n    Stepper12Tilt -->|\"1.0 A\"| HeadTilt\n    Stepper24Left -->|\"1.0 A\"| LeftWheel\n    Stepper24Right -->|\"1.0 A\"| RightWheel\n\n    %% Data output chain\n    LevelShifter -->|\"SPIO\"| LEDs\n\n    class Battery,Meter,Switch battery\n    class FuseStepper24,FuseBuck12,FuseBuck5,FusePD control\n    class Stepper24Left,Stepper24Right,Stepper12Pan,Stepper12Tilt driver\n    class Buck12,Buck5,PDAdapter converter\n    class Pi compute\n    class Camera,Microphone,EyeLeft,EyeRight sensor\n    class Projector compute\n    class IRLED,LEDs sensor\n    class LevelShifter converter\n    class LeftWheel,RightWheel,HeadPan,HeadTilt motor\n\n    classDef battery fill:#f7a799,stroke:#f25022,color:#5a1000,stroke-width:2px\n    classDef control fill:#f7a799,stroke:#f25022,color:#5a1000,stroke-width:1.5px\n    classDef driver fill:#c8e6a0,stroke:#7fba00,color:#2d4a00,stroke-width:1.5px\n    classDef converter fill:#fff3c4,stroke:#ffb900,color:#4a3200,stroke-width:1.5px\n    classDef compute fill:#c8e6a0,stroke:#7fba00,color:#2d4a00,stroke-width:1.5px\n    classDef sensor fill:#e0f0ff,stroke:#0078d4,color:#002050,stroke-width:1.5px\n    classDef motor fill:#f7a799,stroke:#f25022,color:#5a1000,stroke-width:2px\n\n    style FuseDistribution fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Fuses fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style BatterySupply fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style PowerConversion fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n\n    style Mobility fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Brain fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Display fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style TurretDrive fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style TurretPan fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style TurretTilt fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style WheelDrive fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style WheelLeft fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style WheelRight fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Balls fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Vision fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Ears fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Mouth fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Input fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Output fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Turret fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style Legend fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333\n    style LegendPower fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333"
+  },
+  {
+   "type": "code",
+   "language": "mermaid",
+   "body": "---\ntitle: 🤖 MARP WIRING\n---\ngraph TD\n    USER[\"👤 User\"]\n\n    subgraph IC[\"Intelligent Cloud\"]\n        direction LR\n        VA[\"🎙️ Voice Agent\"]\n        LLM[\"LLM(s)\"]\n        VA <-->|\"orchestrate\"| LLM\n    end\n\n    USER <-->|\"speech\"| VA\n\n    subgraph ICD[\"Internet-Connected Devices\"]\n        direction LR\n        PHONE[\"📱 Phone\"]\n        TABLET[\"💻 Tablet\"]\n        LAPTOP[\"🖥️ Laptop\"]\n    end\n\n    IC <--> ICD\n\n    subgraph CD[\"Companion Devices\"]\n        direction LR\n        GLASSES[\"👓 Glasses\"]\n        RING[\"💍 Ring\"]\n        WAND[\"🪄 Wand\"]\n    end\n\n    ICD <--> CD\n\n    IC -.-|\"Run local execution env\\n(Agentic Harness)\"| ICD\n    ICD -.-|\"Device-aware agentic feedback\\n(Gen UX)\"| CD\n\n    classDef cloud fill:#e8f0fe,stroke:#4285f4\n    classDef devices fill:#fef7e0,stroke:#f9ab00\n    classDef companion fill:#e6f4ea,stroke:#34a853\n    class IC cloud\n    class ICD devices\n    class CD companion"
+  },
+  {
+   "type": "pair",
+   "key": "NOT YET PAINTED",
+   "values": [
+    "PDF: the résumé, which needs an app over FILES",
+    "SKILLTREE: the portfolio graph, which needs a renderer in UI (VIZ)",
+    "SKILLTREE: the toolkit graph, which needs a renderer in UI (VIZ)",
+    "SKILLTREE: the mtg graph, which needs a renderer in UI (VIZ)",
+    "TIMELINE: the road map, which needs a renderer in UI",
+    "GALAGA: a game, which needs an app over ENGINE",
+    "PONG: a game, which needs an app over ENGINE",
+    "POOL: a game, which needs an app over ENGINE",
+    "CHESS: a game, which needs an app over ENGINE"
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}

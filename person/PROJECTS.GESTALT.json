@@ -1,0 +1,685 @@
+{
+ "schema": "ui-gestalt/1",
+ "id": "projects",
+ "PREFIX": "ok",
+ "DATA": [
+  {
+   "type": "text",
+   "style": "heading",
+   "body": "🛠️ Projects"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Iterate",
+   "ref": "https://github.com/iteratecode"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ Mutilar",
+   "ref": "https://github.com/Mutilar"
+  },
+  {
+   "type": "image",
+   "src": "brian2.png",
+   "alt": "Projects"
+  },
+  {
+   "type": "text",
+   "body": "From empowering those with **asthma** with **real-time air quality data**... ...to leveraging **big data** to promote **sustainability initiatives**... ...to providing an **intuitive learning environment** for **new programmers**;"
+  },
+  {
+   "type": "text",
+   "body": "The intersection of computer science & entrepreneurship is a fascinating blend of creativity, pitching & coding!"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "↗ 🎥 AMAX ESD (2:55)",
+   "ref": "https://www.youtube.com/watch?v=5hGkIXoP2AI"
+  },
+  {
+   "type": "text",
+   "style": "caption",
+   "body": "🖼 📱 Iterate U.X.",
+   "ref": "https://mutilar.github.io/png/iteratedemo.gif"
+  },
+  {
+   "type": "GESTALT",
+   "id": "duskrosecodex",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "📖 DuskRoseCodex"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Personal Project"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Winter 2025 - Present"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Bellevue, Washington"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Satirical Vorthos mythopoeia bound in crimson thread"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nThe Dusk Rose Codex transforms two Magic: The Gathering Commander decks into satirical Vorthos scripture. Two primordial gods — Order and Chaos — spawn three factions (Faithful, Greedy, Defiant), except faith doesn't save, wealth doesn't protect, and rebellion doesn't free. What culminates is wry mythopoeia that subverts tired clichés, hand-bound in crimson thread as a physical codex.\nHow It Works\nThe project spans two tools. **DeckLore** is a vanilla JS web app (ES modules, Scryfall API, MTG Fandom wiki scraper) that transforms deck CSV exports into interactive narrative experiences: grid visualization with category grouping, card-by-card lore tagging (protagonist, ally, antagonist, artifact, location, event), a chapter-based narrative builder with drag-and-drop cards and woven flavor text, and a wiki discovery system that scrapes character histories, card references, and story appearances with 24-hour localStorage caching. The **Codex itself** is typeset in LaTeX with Cinzel Decorative headings and Old Standard TT body text, illustrated with AI-generated card art (ComfyUI pipelines for style transfer, frame interpolation, and transform workflows), and compiled into a hand-bound PDF. A companion video (3:26) presents the finished artifact.\nThe Grind\nDeckLore's architecture is fully modular: csvParser.js, scryfallApi.js, cardStore.js, and wikiScraper.js in the data layer; Card.js, LoreEntry.js, and DeckLore.js as models; 14 view components from DeckGrid to BibleView to WikiDiscoveryView. The wiki scraper extracts Represented In, Associated Cards, Depicted In, and Quoted In references, highlighting cards that appear in your deck. The LaTeX pipeline went through multiple iterations — the_nobles_bible.tex, the_nobles_bible_clean.tex, the_nobles_bible_phyrexian.tex — before the Phyrexian-transliterated final version. Every card in both decks is cross-referenced against MTG lore to build a coherent satirical theology from 200 singleton cards."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ Magic: The Gathering",
+     "ref": "https://en.wikipedia.org/wiki/Magic:_The_Gathering"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ Vorthos",
+     "ref": "https://mtg.fandom.com/wiki/Vorthos"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ mythopoeia",
+     "ref": "https://en.wikipedia.org/wiki/Mythopoeia"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ companion video",
+     "ref": "https://www.youtube.com/watch?v=0_k_snZ1DYk"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "azuremlops",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "⚡ AzureMLOps"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "MSFT Internship"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Summer 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Bellevue, Washington"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🔷🐳"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Streamlining & expediting CI/CD workflows"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nAzure ML Operationalization replaces agent-bound CI/CD with an agentless pipeline: Azure DevOps triggers an Azure Service Bus message, which fires an Azure Function that submits notebook Runs directly to Azure ML Compute. Notebooks validate without queuing behind other builds, and failures surface as DevOps Test Runs for debugging in the pipeline UI.\nHow It Works\nThree moving parts: an agentless DevOps Pipeline publishes a message to Azure Service Bus via PublishToAzureServiceBus@1, an Azure Function (run_notebook_service_bus) picks it up and orchestrates the run, and Azure ML Compute executes the notebook. The Function authenticates to the ML Workspace via Service Principal, fetches the target repository, injects try-catch callbacks around each notebook cell for completion signaling, submits Runs with configurable compute targets and Conda environments, and polls for results. When runs finish, the Function posts Test Run results, attachments, and status updates back to DevOps via the REST API, then closes the pipeline with a callback. A separate agent-based deployment pipeline handles pytest unit testing, packaging, and AzureFunctionApp@1 deployment.\nThe Grind\nThe codebase is split into focused handler modules: azureml_handler.py (Workspace auth, Experiment/Run/RunConfig management), devops_handler.py (pipeline callbacks, Test Run CRUD, attachments, repository downloads), file_handler.py (staging, snapshot builds, Conda dependency injection, notebook callback injection/removal), and notebook_handler.py (cell-level code injection and scrubbing). Pipeline configuration is driven by DevOps variables; 20+ parameters covering Service Bus connections, compute targets, Docker images, repository versions, and Service Principal credentials."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/AzureMLOperationalization"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "home-iot",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🎛 IoT Panel"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Personal Project"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Winter 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🍓⚡🐍"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "A thought experiment on UI design & tactility"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nSmart home control lives behind glass: flat touchscreens and voice assistants with no tactile feedback. Home Control Panel is a physical control surface built from toggle switches, rotary encoders, sliding potentiometers, and 7-segment displays, wall-mounted in a picture frame. A thought experiment on whether physical controls can coexist with modern home automation.\nHow It Works\nA Raspberry Pi with a 10-inch SunFounder touchscreen serves as the brain, running a web-based UI (index.html + index.css) alongside a Python backend (console.py) and JavaScript controller (console.js) that interface with the physical I/O. The panel has 15 SPST toggle switches with red LED covers, KY-040 rotary encoders with threaded knobs, a double-row sliding linear potentiometer, and a 4-bit 7-segment LED display, all mounted in a Quadro 12×20 picture frame backed by a Kydex thermoformable sheet. Total build cost: ~$300.\nThe Grind\nEvery component was sourced off Amazon and hand-wired. Toggle switches need satisfying throw, encoders need precise detents, sliders need smooth travel; choosing the right parts took as long as wiring them. The panel controls lights, climate, and media from a single wall-mounted surface."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/home-control-panel"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "motleymoves",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🏃 MotleyMoves"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "UCM Final Project"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🗺️🔷🎵🎨🌐🗄️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Providing Modesto Moves an all-in-one platform"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nModesto Moves is a nonprofit training club with 250+ participants across Modesto, Ripon, and Manteca, running everything on pen and paper. We built MotleyMoves to digitize the operation: event planning, participant tracking, check-in/check-out, medical records, and race mapping in one mobile-friendly web app.\nHow It Works\nA serverless C#.NET Azure Function App serves as the API layer, connecting an Azure SQL Database to an HTML/CSS/JS front-end. Google Sign-In handles auth, MapBox renders interactive race course maps with draggable markers for bathrooms, refreshments, and parking, and FullCalendar displays upcoming events. Admins can create events, draw race routes on a map, track attendance with timestamps, and view participant medical info from the browser. We enrolled in Azure Cloud for Nonprofits ($5,000/year in credits) to keep the back-end running at zero cost.\nThe Grind\nThe C# back-end has 15+ Azure Function endpoints handling race point CRUD, GPS position updates, medical record management, and attendance tracking. We redesigned the entire administrative workflow, built it with scalability to neighboring communities in mind, and added an attendance incentive system."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/MotleyMoves"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "breeze",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "💨 Breeze"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Keysight IoT Challenge"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Fall 2019"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "📉🗺️💚📶"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Promoting air quality awareness is a Breeze"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nBreeze turns a smartphone into an IoT air quality sensor by plugging off-the-shelf sensors into the audio aux jack: no Bluetooth pairing, no proprietary hardware, no app downloads. Plug in and start collecting data. A submission to Keysight's IoT Innovation Challenge.\nHow It Works\nSensor data streams through the aux jack into a web dashboard built on Paper Dashboard, where Mapbox GL JS renders air quality heatmaps with interpolated color ramps (blue for clean, red for hazardous). Users can zoom from a global view down to street level, with the heatmap transitioning to individual data point circles at higher zoom. A Stats page shows historical trends via Chartist.js and a My Device page manages connected sensors.\nThe Grind\nThe aux jack approach avoids wireless protocol configuration, companion app installs, and battery-powered sensor nodes. Any phone with a headphone jack becomes a node in a distributed air quality network. The visualization layer is built from GeoJSON data sources with custom heatmap weight, intensity, radius, and opacity interpolations tuned per zoom level."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/plebeiathon/Breeze"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "firmi",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "💎 Firmi"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "MACES NASA MUREP"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "📐🧮"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🔬"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Teaching abstract physics through tangible 3D-printed models"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nFermi surfaces define the electronic behavior of metals but are hard to visualize from a textbook. As part of the MACES NASA MUREP experience at UC Merced, we used the Firmi utility to turn Fermi surface data into 3D-printed models for in-classroom teaching.\nHow It Works\nFirmi converts calculated Fermi surfaces into 3D-printable geometry. Starting from electronic structure calculations (Quantum ESPRESSO, Wannier90), the pipeline reads bxsf files in XCrySDen format and applies a Marching Cubes algorithm (implemented in Fortran90) to generate isosurface meshes. The output is an OpenSCAD .scad file that renders the Fermi surface as a solid volume, exported to STL for printing. Examples include fcc copper and fcc lead on 20×20×20 k-grids.\nThe Grind\nThe Marching Cubes implementation handles non-orthogonal parallelipiped reciprocal lattice vectors with periodic boundary conditions and cell translation to close surfaces. Tuning k-grid resolution is a balancing act: too fine and OpenSCAD runs out of memory, too coarse and the physics is lost. The printed models let students rotate a copper Fermi surface in their hands instead of reading about it in a diagram.\nFirmi project poster"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/Firmi-1"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "ozone",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥈 Ozone"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Innovate to Grow"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2018"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Second Place"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🚂🃏🗺️💚⚛️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Accessing sustainability initiatives interactively"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nUC Merced's Department of Sustainability had no central way to show students, faculty, and visitors what green initiatives existed on campus or where to find them. Through Engineering Service Learning, we built Ozone: an interactive web app mapping every sustainability resource on campus, designed to live at sustainability.ucmerced.edu/map.\nHow It Works\nA React front-end with three themed Mapbox GL JS maps (Environmental, Economic, and Social), each rendering GeoJSON polygon overlays of campus buildings. Point-of-interest markers are loaded from CSV data via Axios and PapaParse, covering water refill stations, Ozzi reusable container stations, LEED labs, EV charging, bike racks, community gardens, bus stops, gender-neutral bathrooms, and more. Each marker gets a unique Font Awesome icon and color, with popups showing descriptions and locations. The maps support geolocation tracking, navigation controls, and a 3D pitch toggle for building extrusions.\nThe Grind\nEvery building on UC Merced's campus is hand-mapped as a GeoJSON polygon with precise coordinates: COB1, COB2, SE1, SE2, Mariposa, Tuolumne, Cathedral, Half Dome, Valley Terrace. Three separate map components each load their own themed CSV datasets and render dozens of categorized markers with custom icon switching. Built on Node/Express with Jest testing."
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/SSites/Ozone"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "iterate",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🏆 Iterate"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Mobile App Challenge"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Winter 2016"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "$5,000 Grand Prize"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "TECH",
+     "values": [
+      "🔌🎮🔺🎵♨️"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🎮"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "The Rosetta Stone of Programming"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nIterate is a mobile code editor that uses Java/Arduino syntax but lets you build programs through guided tap-based selections instead of raw typing. It sits between block-based tools like Scratch and writing real code. Built for UC Merced's CITRIS Mobile App Challenge.\nHow It Works\nBuilt in Unity with C#, the app runs on a 1,300+ line CodeManager that acts as both editor and interpreter. Users tap a line to enter edit mode, then construct code through cascading option menus: Create Variable → Integer/Double/Boolean/String → name it → assign a value. Flow control (if/else, while, for loops), Arduino hardware calls (pinMode, digitalWrite, analogRead, analogWrite, Serial.begin/print/println, servo.attach/write, delay, map), and variable scoping are all handled through the same tap-driven UI. A ColorCoder class provides real-time syntax highlighting (keywords in blue, objects in teal, strings in amber, comments in green) by injecting Unity rich text color tags on every frame. Pre-built lesson templates (Windmill, Servos, Stopwatch) load from Resources as starting scaffolds.\nThe Grind\nThe editor tracks variable scope by scanning every line above the cursor for declarations, dynamically populating only valid options at each step; you cannot write a syntax error. The whole thing compiles to WebGL for in-browser play on any device. $5,000 Grand Prize at the 2017 CITRIS Mobile App Challenge. Try it live →"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ Try it live →",
+     "ref": "https://iterateco.de"
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ GitHub",
+     "ref": "https://github.com/Mutilar/iterate"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "dogpark",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "🥈 Dog Park"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "Pitchfest"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Spring 2017"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Merced, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "WIN",
+     "values": [
+      "Finalist"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "💻"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "Tinder for pet adoption"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nMillions of shelter animals are euthanized every year because the adoption process is inconvenient, not because they're unadoptable. DogPark applies the Tinder swipe model to pet adoption: browse shelter animal profiles, match with ones that fit your lifestyle, and connect with the shelter directly.\nHow It Works\nA mobile-first swipe interface surfaces shelter animal profiles with photos, temperament info, and compatibility details. Users swipe right on animals they're interested in, building a shortlist. The app connects shelters with potential adopters who don't know where to start, reducing the friction between wanting a pet and actually going to a shelter.\nThe Grind\nPitched at UC Merced's Pitchfest 2016, selected as a Finalist. Most of the work was in framing the problem and the pitch itself rather than building out a full product."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "amaxesd",
+   "PREFIX": "ok",
+   "DATA": [
+    {
+     "type": "text",
+     "style": "heading",
+     "body": "⚡ AMAX ESD"
+    },
+    {
+     "type": "pair",
+     "key": "TITLE",
+     "values": [
+      "FIRST Robotics",
+      "AMAX"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DATE",
+     "values": [
+      "Winter 2014"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "LOCATION",
+     "values": [
+      "Fremont, California"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "DOMAIN",
+     "values": [
+      "🤖"
+     ]
+    },
+    {
+     "type": "text",
+     "style": "quote",
+     "body": "ESD for AMAX's ISO 9001 manufacturing"
+    },
+    {
+     "type": "text",
+     "body": "The Idea\nElectrostatic discharge damages server components in ways that don't show up until well short of expected MTBF. As an ISO 9001 manufacturer building servers for Fortune 500 brands, AMAX needed to detect ESD bracelet disconnections instantly on a busy production floor. FIRST Robotics Team 1458 (the Red Ties) took the project.\nIn school, we learn a lot of theoretical principles. Our participation in FRC has allowed us to put those theories into practice, but in a game environment. This project with AMAX has taken that one step further and allowed us to understand these principles in a real-world situation.\nDavid Hungerman (brother), FRC 1458\nHow It Works\nStandard ESD bracelets wired through analog ESD monitors with connectivity to LED light poles. When an operator's bracelet loses ground (disconnected or improperly seated) the light pole fires immediately, giving floor-wide visual identification. No software lag, no manual checks: automated monitoring that integrates into AMAX's existing assembly lines.\nWe are very proud of the members of Team 1458 for accomplishing this project with AMAX. The mission of FIRST is to inspire young people to be science and technology leaders by building skills just like this. The fact that these students were able to put those skills into practical use so early in their careers is a testament to the success of FIRST. This just underscores that FIRST is about more than robots.\nJim Beck, California Senior Regional Director, US FIRST\nThe Grind\nHigh school students solving a real manufacturing problem for a real company. We went from classroom principles to a product AMAX deployed on their production lines."
+    }
+   ]
+  }
+ ],
+ "POSTFIX": {
+  "glyph": "🐧"
+ }
+}
