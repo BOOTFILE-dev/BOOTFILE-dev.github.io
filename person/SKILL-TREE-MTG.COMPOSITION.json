@@ -881,14 +881,14 @@
          "label": [
           "Kamber"
          ],
-         "words": "🏴‍☠️ Kamber, the Plunderer",
+         "words": "🏴 Kamber, the Plunderer",
          "sector": "🧛",
          "hubs": [
           "the-nobles"
          ],
          "measure": 0,
          "color": "#ffb900",
-         "whisper": "🏴‍☠️",
+         "whisper": "🏴",
          "keys": [
           "⚫"
          ],
@@ -1916,14 +1916,14 @@
           "Edgar",
           "Markov"
          ],
-         "words": "🧛‍♂️ Edgar Markov",
+         "words": "🧛 Edgar Markov",
          "sector": "🧛",
          "hubs": [
           "the-nobles"
          ],
          "measure": 2.05,
          "color": "#f25022",
-         "whisper": "🧛‍♂️",
+         "whisper": "🧛",
          "keys": [
           "⚪",
           "🔴",
@@ -2514,14 +2514,14 @@
          "label": [
           "Sorin"
          ],
-         "words": "🧛‍♂️ Sorin, Imperious Bloodlord",
+         "words": "🧛 Sorin, Imperious Bloodlord",
          "sector": "🧛",
          "hubs": [
           "the-demons"
          ],
          "measure": 0.56,
          "color": "#7fba00",
-         "whisper": "🧛‍♂️",
+         "whisper": "🧛",
          "keys": [
           "⚫"
          ],
@@ -3039,14 +3039,14 @@
           "Glass-Cast",
           "Heart"
          ],
-         "words": "❤️‍🔥 Glass-Cast Heart",
+         "words": "🔥 Glass-Cast Heart",
          "sector": "✨",
          "hubs": [
           "the-demons"
          ],
          "measure": 0.18,
          "color": "#7fba00",
-         "whisper": "❤️‍🔥",
+         "whisper": "🔥",
          "keys": [
           "⚫"
          ],
@@ -3593,14 +3593,14 @@
           "Life",
           "line"
          ],
-         "words": "❤️‍🩹 Lifeline",
+         "words": "🩹 Lifeline",
          "sector": "✨",
          "hubs": [
           "the-demons"
          ],
          "measure": 0.46,
          "color": "#ffb900",
-         "whisper": "❤️‍🩹",
+         "whisper": "🩹",
          "keys": [
           "💎"
          ],

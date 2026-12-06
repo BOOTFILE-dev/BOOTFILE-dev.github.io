@@ -191,18 +191,18 @@
         {
          "id": "hackmerced",
          "label": [
-          "🧑‍💻",
+          "💻",
           "Hack",
           "Merced"
          ],
-         "words": "🧑‍💻 HackMerced",
+         "words": "💻 HackMerced",
          "sector": "💻",
          "theme": "work",
          "measure": 3,
          "start": 24236,
          "end": 24236,
          "color": "#00a4ef",
-         "whisper": "🧑‍💻",
+         "whisper": "💻",
          "opens": "entry-1ce406180e497198"
         },
         {
@@ -244,14 +244,14 @@
           "ALAMO",
           "ROBOTICS"
          ],
-         "words": "🧑‍🏫 Alamo Robotics",
+         "words": "🎓 Alamo Robotics",
          "sector": "🤖",
          "theme": "work",
          "measure": 3,
          "start": 24185,
          "end": 24185,
          "color": "#f25022",
-         "whisper": "🧑‍🏫",
+         "whisper": "🎓",
          "opens": "entry-845c304a72872096"
         },
         {
@@ -260,14 +260,14 @@
           "SUMMER",
           "GAME DESIGN"
          ],
-         "words": "🧑‍🏫 Summer of Game Design",
+         "words": "🎓 Summer of Game Design",
          "sector": "🎮",
          "theme": "work",
          "measure": 12,
          "start": 24185,
          "end": 24197,
          "color": "#7fba00",
-         "whisper": "🧑‍🏫",
+         "whisper": "🎓",
          "opens": "entry-9ed4e37d8bcdfa62"
         },
         {

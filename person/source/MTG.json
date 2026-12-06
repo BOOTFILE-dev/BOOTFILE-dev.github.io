@@ -27,7 +27,7 @@
       { "type": "img", "label": "📖 Dusk Rose Codex", "year": "2025", "src": "png/bible.png", "alt": "Dusk Rose Codex", "action": "open", "actionTarget": "pdf", "actionBadge": "🔍 Dive Deeper", "ariaLabel": "Open Dusk Rose Codex PDF viewer" },
       { "type": "grid", "wide": true }
     ],
-    "scrollHint": { "target": "#work", "label": "Work", "arrow": "👨‍💻" }
+    "scrollHint": { "target": "#work", "label": "Work", "arrow": "💻" }
   },
   "sections": [
     {

@@ -51500,11 +51500,11 @@
       {
        "id": "portfolio.mtg.item-17.arrow",
        "type": "text",
-       "body": "👨‍💻",
+       "body": "💻",
        "name": "Work",
        "runs": [
         {
-         "text": "👨‍💻",
+         "text": "💻",
          "href": "#portfolio.geometry.work"
         }
        ],
@@ -52469,7 +52469,7 @@
     {
      "id": "work-entry-0-pill-0.words",
      "type": "text",
-     "body": "🧑‍💻 Senior SWE",
+     "body": "💻 Senior SWE",
      "style": "body",
      "look": {
       "wears": "highlight-words",

@@ -805,7 +805,7 @@
     },
     {
       "ID": "kamber_the_plunderer",
-      "NAME": "🏴‍☠️ Kamber, the Plunderer",
+      "NAME": "🏴 Kamber, the Plunderer",
       "CATEGORY": "📤",
       "SALT": 0,
       "COLOR": "⚫",
@@ -1604,7 +1604,7 @@
     },
     {
       "ID": "edgar_markov",
-      "NAME": "🧛‍♂️ Edgar Markov",
+      "NAME": "🧛 Edgar Markov",
       "CATEGORY": "🌟",
       "SALT": 2.05,
       "COLOR": "⚪🔴⚫",
@@ -2072,7 +2072,7 @@
     },
     {
       "ID": "sorin_imperious_bloodlord",
-      "NAME": "🧛‍♂️ Sorin, Imperious Bloodlord",
+      "NAME": "🧛 Sorin, Imperious Bloodlord",
       "CATEGORY": "🌱",
       "SALT": 0.56,
       "COLOR": "⚫",
@@ -2477,7 +2477,7 @@
     },
     {
       "ID": "glass_cast_heart",
-      "NAME": "❤️‍🔥 Glass-Cast Heart",
+      "NAME": "🔥 Glass-Cast Heart",
       "CATEGORY": "👥",
       "SALT": 0.18,
       "COLOR": "⚫",
@@ -2913,7 +2913,7 @@
     },
     {
       "ID": "lifeline",
-      "NAME": "❤️‍🩹 Lifeline",
+      "NAME": "🩹 Lifeline",
       "CATEGORY": "🌀",
       "SALT": 0.46,
       "COLOR": "💎",

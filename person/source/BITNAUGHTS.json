@@ -59,7 +59,7 @@
         },
         {
           "ID": "bitnaughts-interpreter",
-          "NAME": "👨‍💻 Interpreter",
+          "NAME": "💻 Interpreter",
           "TITLE": "C#",
           "MOTTO": "Stepping through each OP Code of abstracted languages",
           "GITHUB": "https://github.com/bitnaughts/bitnaughts.interpreter",

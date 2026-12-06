@@ -6,7 +6,7 @@
   },
   "header": {
     "id": "work",
-    "heading": "👨‍💻 Work",
+    "heading": "💻 Work",
     "badges": [
       { "label": "Resume", "icon": "fa fa-file-text", "href": "#", "action": "modal", "target": "resume", "glow": true }
     ],
@@ -116,7 +116,7 @@
         },
         {
           "ID": "hackmerced",
-          "NAME": "🧑‍💻 HackMerced",
+          "NAME": "💻 HackMerced",
           "TITLE": "Director",
           "MOTTO": "Bringing technological innovation to the heart of the San Joaquin Valley since 2016",
           "DATE": "Fall 2019",
@@ -153,7 +153,7 @@
         },
         {
           "ID": "alamorobotics",
-          "NAME": "🧑‍🏫 Alamo Robotics",
+          "NAME": "🎓 Alamo Robotics",
           "TITLE": "Volunteer",
           "MOTTO": "Using Lego Mindstorm as a platform to teach the next generation of engineers",
           "DATE": "Summer 2015",
@@ -166,7 +166,7 @@
         },
         {
           "ID": "summerofgamedesign",
-          "NAME": "🧑‍🏫 Summer of Game Design",
+          "NAME": "🎓 Summer of Game Design",
           "TITLE": "Instructor, Founder",
           "MOTTO": "Using game design as an engaging medium to teach computer science",
           "DATE": "Summer 2015, Summer 2016",
