@@ -4,15 +4,15 @@
   {
    "name": "site.wasm",
    "sha256": "c8572b1fbb4792062988b757052ae835b83a5c9236ca8dc7de55f9ced311ecd9",
-   "url": "https://github.com/BOOTFILE-dev/BOOTFILE-dev.github.io/releases/download/site-cd5875de1b797a841c9cd60aa0f6f2b8be5717ae/site.wasm"
+   "url": "https://github.com/BOOTFILE-dev/BOOTFILE-dev.github.io/releases/download/site-0d577123dd348f78e8ec44b885f49bd84a5ea8e4/site.wasm"
   },
   {
    "name": "shell-site.wasm",
    "sha256": "566cdead8cc3167f159e7437fbf74a1cd47456a7c28441a61a5a74e8f5bc21e9",
-   "url": "https://github.com/BOOTFILE-dev/BOOTFILE-dev.github.io/releases/download/site-cd5875de1b797a841c9cd60aa0f6f2b8be5717ae/shell-site.wasm"
+   "url": "https://github.com/BOOTFILE-dev/BOOTFILE-dev.github.io/releases/download/site-0d577123dd348f78e8ec44b885f49bd84a5ea8e4/shell-site.wasm"
   }
  ],
- "release": "site-cd5875de1b797a841c9cd60aa0f6f2b8be5717ae",
+ "release": "site-0d577123dd348f78e8ec44b885f49bd84a5ea8e4",
  "runner": {
   "name": "wasmtime",
   "path": "wasmtime-v51.0.0-x86_64-linux/wasmtime",
