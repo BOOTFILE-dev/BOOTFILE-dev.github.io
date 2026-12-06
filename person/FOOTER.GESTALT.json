@@ -10,9 +10,15 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ Mutilar",
-   "ref": "https://github.com/Mutilar/mutilar.github.io"
+   "body": "[Mutilar](https://github.com/Mutilar/mutilar.github.io)"
+  },
+  {
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-github.png",
+   "decorative": true
   },
   {
    "type": "text",
@@ -59,6 +65,22 @@
    "style": "caption",
    "body": "↗ Spotify",
    "ref": "https://open.spotify.com/user/12143746238"
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "OPENSOURCE.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Open Source"
+    },
+    {
+     "type": "text",
+     "body": "🏗️"
+    }
+   ]
   }
  ],
  "POSTFIX": {

@@ -10,15 +10,27 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ Plebeiathon",
-   "ref": "https://github.com/plebeiathon"
+   "body": "[Plebeiathon](https://github.com/plebeiathon)"
+  },
+  {
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-github.png",
+   "decorative": true
   },
   {
    "type": "text",
+   "id": "badge-1",
    "style": "caption",
-   "body": "↗ DevPost",
-   "ref": "https://devpost.com/BrianHungerman"
+   "body": "**[DevPost](https://devpost.com/BrianHungerman)**"
+  },
+  {
+   "type": "image",
+   "id": "badge-1.icon",
+   "src": "fa-trophy.png",
+   "decorative": true
   },
   {
    "type": "image",
@@ -27,29 +39,61 @@
   },
   {
    "type": "text",
-   "body": "From AR to visualize the **missing link** from **farm to table**... ...to a semi-autonomous **robotic tank** called **SRIRACHA**... ...to OCR on **nutrition labels** as a **FitBit for your stomach**;"
+   "id": "intro-first",
+   "body": "From AR to visualize the **missing link** from **[farm to table](HACKATHONS.GESTALT.json#gist)**..."
   },
   {
    "type": "text",
-   "body": "I've traveled all of **California** competing in hackathons, collaborating with colleagues & building teams of passionate engineers!"
+   "id": "intro-second",
+   "body": "...to a semi-autonomous **robotic tank** called **[SRIRACHA](HACKATHONS.GESTALT.json#sriracha)**..."
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ California",
-   "ref": "https://en.wikipedia.org/wiki/California"
+   "id": "intro-third",
+   "body": "...to OCR on **nutrition labels** as a **[FitBit for your stomach](HACKATHONS.GESTALT.json#digestquest)**;"
   },
   {
    "type": "text",
+   "id": "intro-summary",
+   "body": "I've traveled all of **[California](https://en.wikipedia.org/wiki/California)** competing in hackathons, collaborating with colleagues & building teams of passionate engineers!"
+  },
+  {
+   "type": "text",
+   "id": "card-0",
    "style": "caption",
    "body": "↗ 🎥 Blindsight Demo (1:44)",
    "ref": "https://www.youtube.com/watch?v=PapgFHyC6_k"
   },
   {
    "type": "text",
+   "id": "card-0.label",
+   "style": "heading",
+   "body": "🎥 Blindsight Demo (1:44)"
+  },
+  {
+   "type": "text",
+   "id": "card-0.year",
    "style": "caption",
-   "body": "🖼 🦿 SRIRACHA",
+   "body": "2018"
+  },
+  {
+   "type": "image",
+   "id": "card-1",
+   "src": "sriracha-people.png",
+   "alt": "The SRIRACHA robotics team",
    "ref": "https://mutilar.github.io/png/sriracha-people.png"
+  },
+  {
+   "type": "text",
+   "id": "card-1.label",
+   "style": "heading",
+   "body": "🦿 SRIRACHA"
+  },
+  {
+   "type": "text",
+   "id": "card-1.year",
+   "style": "caption",
+   "body": "2018"
   },
   {
    "type": "GESTALT",
@@ -117,6 +161,12 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/motorskills"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "motorskills.png",
+     "alt": "🥇 MotorSkills"
     }
    ]
   },
@@ -186,6 +236,17 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/gasLEEK"
+    },
+    {
+     "type": "image",
+     "src": "gasleek-dashboard.png",
+     "alt": "GasLeek dashboard"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "gasleek.png",
+     "alt": "🏆 GasLeek"
     }
    ]
   },
@@ -248,6 +309,17 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/ChemisTRY"
+    },
+    {
+     "type": "image",
+     "src": "chemistry-demo.png",
+     "alt": "ChemisTRY AR demo"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "chemistry.png",
+     "alt": "🧪 ChemisTRY"
     }
    ]
   },
@@ -317,6 +389,17 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/sriracha"
+    },
+    {
+     "type": "image",
+     "src": "sriracha-people.png",
+     "alt": "SRIRACHA team at SDHacks"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "sriracha.png",
+     "alt": "🥉 SRIRACHA"
     }
    ]
   },
@@ -386,6 +469,12 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/SMARTank"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "smartank.png",
+     "alt": "🥇 SMARTank"
     }
    ]
   },
@@ -455,6 +544,17 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/blindsight"
+    },
+    {
+     "type": "image",
+     "src": "blindsight-people.png",
+     "alt": "Blindsight team at CitrusHack"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "blindsight.png",
+     "alt": "🥉 BlindSight"
     }
    ]
   },
@@ -524,6 +624,22 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/seerauber"
+    },
+    {
+     "type": "image",
+     "src": "seerauber-ship.png",
+     "alt": "SeeRäuber pirate ship"
+    },
+    {
+     "type": "image",
+     "src": "seerauber-code.png",
+     "alt": "SeeRäuber visual programming interface"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "seerauber.png",
+     "alt": "🥈 SeeRäuber"
     }
    ]
   },
@@ -593,6 +709,22 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/GISt"
+    },
+    {
+     "type": "image",
+     "src": "gist_app.png",
+     "alt": "GISt AR app in action"
+    },
+    {
+     "type": "image",
+     "src": "gist_team.png",
+     "alt": "GISt team at HackDavis"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "gist.png",
+     "alt": "🥇 GISt"
     }
    ]
   },
@@ -662,6 +794,48 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/DigestQuest"
+    },
+    {
+     "type": "image",
+     "src": "digestquest-people.png",
+     "alt": "DigestQuest team at HackMerced"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "digestquest.png",
+     "alt": "🥇 DigestQuest"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "card-1.open",
+   "VERB": "show",
+   "NOUN": "HACKATHONS.GESTALT.json",
+   "ARGUMENT": [
+    "sriracha"
+   ],
+   "DATA": [
+    {
+     "type": "text",
+     "body": "🔍 Dive Deeper"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "GAMES.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Games"
+    },
+    {
+     "type": "text",
+     "body": "🎮"
     }
    ]
   }

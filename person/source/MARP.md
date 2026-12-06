@@ -1,0 +1,197 @@
+
+<!-- mermaid-output: assets/diagrams/high-level-wiring.png -->
+```mermaid
+---
+title: 🤖 MARP WIRING
+---
+graph TD
+    subgraph Legend["🎨 COLOR LEGEND"]
+        direction LR
+        subgraph LegendPower["⚡ CONTROL"]
+            direction TB
+            L1["🔋 BATTERY"]:::battery
+            L2["⚡ POWER"]:::control
+            L3["🔽 REGULATION"]:::converter
+            L4["📟 DRIVERS"]:::driver
+            L5["⚙️ MOTORS"]:::motor
+            L6["🧠 COMPUTE"]:::compute
+            L7["↔️ I/O"]:::sensor
+        end
+    end
+
+
+    subgraph FuseDistribution["⚡ DISTRIBUTION"]
+        direction TB
+        
+        subgraph BatterySupply["🔋 POWER"]
+            direction LR
+            Battery["LI-ION\n<i>Aegis</i>\n240 Wh"]
+            Meter["BATTERY METER\n<i>Aegis</i>\n0.1 W"]
+            Switch["SWITCH\n<i>FRC</i>\n30 A"]
+        end
+        subgraph Fuses["🧯 PROTECTION"]
+            direction LR
+            FusePD["FUSE\n5.0 A"]
+            FuseBuck5["FUSE\n5.0 A"]
+            FuseStepper24["FUSE\n5.0 A"]
+            FuseBuck12["FUSE\n5.0 A"]
+        end
+        subgraph PowerConversion["⚡ REGULATION"]
+            direction LR
+            PDAdapter["🔃 20 V USB-C PD\n<i>JacobsParts</i>\n2.2 A"]
+            Buck5["🔽 5.0 V BUCK\n<i>TOBSUN</i>\n5 A"]
+            LevelShifter["🔼 3.3 V BOOST\n<i>74AHCT125N</i>\nSPIO"]
+            Buck12["🔽 12 V BUCK\n<i>TOBSUN</i>\n10 A"]
+        end
+    end
+
+    subgraph Mobility["🦾 MOBILITY"]
+        direction LR
+        subgraph WheelDrive["⚙️ WHEELS"]
+            direction LR
+            subgraph WheelLeft["⬅️ LEFT"]
+                direction TB
+                Stepper24Left["<i>TB6600</i>\n2.4 W"]
+                LeftWheel["<i>KH56</i>\n24 W"]
+            end
+            subgraph WheelRight["➡️ RIGHT"]
+                direction TB
+                Stepper24Right["<i>TB6600</i>\n2.4 W"]
+                RightWheel["<i>KH56</i>\n24 W"]
+            end
+        end
+        subgraph TurretDrive["🤖 TURRET"]
+            direction LR
+            subgraph TurretPan["🔄 PAN"]
+                direction TB
+                Stepper12Pan["<i>TB6600</i>1.2 W"]
+                HeadPan["<i>M55</i>\12 W"]
+            end
+            subgraph TurretTilt["↕️ TILT"]
+                direction TB
+                Stepper12Tilt["<i>TB6600</i>\n1.2 W"]
+                HeadTilt["<i>M55</i>\12 W"]
+            end
+        end
+    end
+
+    subgraph Turret["🤖 HEAD"]
+        direction TB
+        subgraph Output["📤 OUTPUT"]
+            direction LR
+            subgraph Display["📽️ DISPLAY"]
+                direction LR
+                Projector["PROJECTOR\n<i>NEBULA Capsule Air</i>\n20 V, 45 W"]
+            end
+            subgraph Brain["🧠 BRAIN"]
+                direction LR
+                Pi["COMPUTER\n<i>Raspberry Pi 5</i>\n5 V, 27 W"]
+            end
+            subgraph Ears["👂 EARS"]
+                direction TB
+                Microphone["MICROPHONE\n<i>Microphone</i>\n5 V, 0.1 W"]
+            end
+            subgraph Mouth["👄 MOUTH"]
+                direction LR
+                LEDs["LED STRIP\n<i>WS2815, 144px</i>\n12 V, 1.0 W"]
+            end
+        end
+        subgraph Input["👁️ EYES"]
+            direction LR
+            subgraph Vision["📷 IRIS"]
+                direction LR
+                Camera["CAMERA\n<i>Arducam, IMX708 NoIR</i>\n5 V, 1 W"]
+                IRLED["IR LIGHT\n<i>LEDGUHON</i>\n1.2 V, 3 W"]
+            end
+            subgraph Balls["🔮 PUPILS"]
+                direction LR
+                EyeLeft["LEFT\n<i>QUE-T, 13 mm</i>\n5 V, 0.2 W"]
+                EyeRight["RIGHT\n<i>QUE-T, 13 mm</i>\n5 V, 0.2 W"]
+            end    
+        end
+    end
+
+    %% Power path (top to bottom)
+    BatterySupply -->|"24 V"| FuseBuck5
+    BatterySupply -->|"24 V"| FuseBuck12
+    BatterySupply -->|"24 V"| FusePD
+    BatterySupply -->|"24 V"| FuseStepper24
+    FuseBuck5 -->|"24 V"| Buck5
+    FuseBuck12 -->|"24 V"| Buck12
+    FusePD -->|"24 V"| PDAdapter
+    PDAdapter -->|"20 V"| Projector 
+    Buck5 -->|"5 V"| Pi 
+
+    %% Converters to specific drivers / devices
+    Buck12 -->|"1.0 A"| LEDs
+    Buck12 -->|"1.1 A"| Stepper12Pan
+    Buck12 -->|"1.1 A"| Stepper12Tilt
+    FuseStepper24 -->|"1.1 A"| Stepper24Right
+    FuseStepper24 -->|"1.1 A"| Stepper24Left
+    Pi -.->|"1.2 V\n1.5 Ω"| IRLED
+
+    %% Pi control signals
+    Pi -->|"STP\nDIR\nEND"| WheelLeft
+    Pi -->|"STP\nDIR\nEND"| WheelRight
+    Pi -->|"STP\nDIR\nEND"| TurretPan
+    Pi -->|"STP\nDIR\nEND"| TurretTilt
+
+    %% Pi to face/turret subsystems
+    Pi -->|"CSI"| Vision
+    Pi -->|"GPIO"| Balls
+    Pi -->|"SPIO"| LevelShifter
+    Pi -.->|"I2C"| Microphone
+    Pi -.->|"HDMI"| Projector
+
+    %% Mobility to motors
+    Stepper12Pan -->|"1.0 A"| HeadPan
+    Stepper12Tilt -->|"1.0 A"| HeadTilt
+    Stepper24Left -->|"1.0 A"| LeftWheel
+    Stepper24Right -->|"1.0 A"| RightWheel
+
+    %% Data output chain
+    LevelShifter -->|"SPIO"| LEDs
+
+    class Battery,Meter,Switch battery
+    class FuseStepper24,FuseBuck12,FuseBuck5,FusePD control
+    class Stepper24Left,Stepper24Right,Stepper12Pan,Stepper12Tilt driver
+    class Buck12,Buck5,PDAdapter converter
+    class Pi compute
+    class Camera,Microphone,EyeLeft,EyeRight sensor
+    class Projector compute
+    class IRLED,LEDs sensor
+    class LevelShifter converter
+    class LeftWheel,RightWheel,HeadPan,HeadTilt motor
+
+    classDef battery fill:#f7a799,stroke:#f25022,color:#5a1000,stroke-width:2px
+    classDef control fill:#f7a799,stroke:#f25022,color:#5a1000,stroke-width:1.5px
+    classDef driver fill:#c8e6a0,stroke:#7fba00,color:#2d4a00,stroke-width:1.5px
+    classDef converter fill:#fff3c4,stroke:#ffb900,color:#4a3200,stroke-width:1.5px
+    classDef compute fill:#c8e6a0,stroke:#7fba00,color:#2d4a00,stroke-width:1.5px
+    classDef sensor fill:#e0f0ff,stroke:#0078d4,color:#002050,stroke-width:1.5px
+    classDef motor fill:#f7a799,stroke:#f25022,color:#5a1000,stroke-width:2px
+
+    style FuseDistribution fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Fuses fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style BatterySupply fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style PowerConversion fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+
+    style Mobility fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Brain fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Display fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style TurretDrive fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style TurretPan fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style TurretTilt fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style WheelDrive fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style WheelLeft fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style WheelRight fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Balls fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Vision fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Ears fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Mouth fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Input fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Output fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Turret fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style Legend fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+    style LegendPower fill:#f5f5dc,stroke:#999,stroke-width:1px,color:#333
+```

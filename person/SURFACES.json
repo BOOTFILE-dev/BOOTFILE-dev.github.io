@@ -1,0 +1,120 @@
+{
+ "_doc": "The ABOUT section's rich surfaces (source: mutilar.github.io json/ABOUT.json#/header/headerItems/0/tiles and json/SETTINGS.json#/modals): each a destination shown by UI's diagram explorer, projected by .github/surfaces.py from source/ (the original's records and Mermaid files, byte for byte). `records` are the letters whose sections the original reads into its graph and timeline, in its SETTINGS.data.sources order; `height` the room a surface's view is given. A toggler with no `opens` names a modal the original registers nowhere (TOOLKIT's mapModal): said here, opened by nothing. `modal` is the name the original registers a surface under (json/SETTINGS.json#/modals), by which its other controls (the biography's tiles) open it. A tile's `name` is its accessible name; each toggler's `dot` and `preview` (the picture it swaps in, png/) are the original's (json/ABOUT.json#/header/headerItems/0/tiles).",
+ "records": [
+  "MARP.json",
+  "BITNAUGHTS.json",
+  "MTG.json",
+  "WORK.json",
+  "EDUCATION.json",
+  "PROJECTS.json",
+  "HACKATHONS.json",
+  "GAMES.json"
+ ],
+ "timeline": {
+  "name": "Timeline",
+  "categories": [
+   "🤖",
+   "🎮",
+   "💻",
+   "🔬",
+   "🎓"
+  ]
+ },
+ "surfaces": [
+  {
+   "id": "skill-tree",
+   "title": "🧭 Skill Tree",
+   "modal": "knowledgeModal",
+   "kind": "radial",
+   "source": "PORTFOLIO.json",
+   "height": 640
+  },
+  {
+   "id": "skill-tree-mtg",
+   "title": "🧭 Skill Tree · MTG",
+   "modal": "mtgTreeModal",
+   "kind": "radial",
+   "source": "CARDS.json",
+   "height": 640
+  },
+  {
+   "id": "road-map",
+   "title": "🕰️ Road Map",
+   "modal": "timelineModal",
+   "kind": "swimlane",
+   "height": 720
+  },
+  {
+   "id": "diagram-marp",
+   "title": "🤖 MARP Wiring",
+   "modal": "marp",
+   "kind": "mermaid",
+   "source": "MARP.md",
+   "height": 640
+  },
+  {
+   "id": "diagram-arch",
+   "title": "🏗️ Architecture",
+   "modal": "archModal",
+   "kind": "mermaid",
+   "source": "ARCH.md",
+   "height": 640
+  }
+ ],
+ "tiles": [
+  {
+   "label": "🧭 Skill Tree",
+   "togglers": [
+    {
+     "label": "PORTFOLIO",
+     "opens": "skill-tree",
+     "dot": "🔵",
+     "preview": "graph.png"
+    },
+    {
+     "label": "TOOLKIT",
+     "opens": null,
+     "dot": "🛠️",
+     "preview": "graph-toolkit.png"
+    },
+    {
+     "label": "MTG",
+     "opens": "skill-tree-mtg",
+     "dot": "⚫",
+     "preview": "graph-mtg.png"
+    }
+   ],
+   "name": "Open Graph of Knowledge"
+  },
+  {
+   "label": "🕰️ Road Map",
+   "togglers": [
+    {
+     "label": "PORTFOLIO",
+     "opens": "road-map",
+     "dot": "🔵",
+     "preview": "timeline.png"
+    }
+   ],
+   "name": "See more in Timeline"
+  },
+  {
+   "label": "🧜 Diagrams",
+   "togglers": [
+    {
+     "label": "MARP",
+     "opens": "diagram-marp",
+     "dot": "🤖",
+     "preview": "marp-diagram.png"
+    },
+    {
+     "label": "ARCH",
+     "opens": "diagram-arch",
+     "dot": "🏗️",
+     "preview": "arch.png"
+    }
+   ],
+   "name": "See more about Architecture"
+  }
+ ]
+}

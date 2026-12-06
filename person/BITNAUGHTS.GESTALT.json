@@ -10,58 +10,117 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ BitNaughts",
-   "ref": "https://github.com/bitnaughts"
+   "body": "[BitNaughts](https://github.com/bitnaughts)"
   },
   {
-   "type": "text",
-   "style": "caption",
-   "body": "🖼 BitNaughts",
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-github.png",
+   "decorative": true
+  },
+  {
+   "type": "image",
+   "src": "bitnaughts-poster.png",
+   "alt": "BitNaughts",
    "ref": "https://mutilar.github.io/png/bitnaughts-poster.png"
   },
   {
    "type": "text",
-   "body": "Transforming **Iterate** into a new **Interpreter** into a **gamified environment**... ...to pitching at four consecutive **Microsoft Hackathons**... ...to open-sourcing the **whole stack** from **Unity** to **Azure**;"
-  },
-  {
-   "type": "GESTALT",
-   "VERB": "show",
-   "NOUN": "PROJECTS.GESTALT.json"
+   "id": "intro-first",
+   "body": "Transforming **[Iterate](PROJECTS.GESTALT.json#iterate)** into a new **[Interpreter](BITNAUGHTS.GESTALT.json#bitnaughts-unity)** into a **gamified environment**..."
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ Microsoft Hackathons",
-   "ref": "https://www.microsoft.com/en-us/garage"
+   "id": "intro-second",
+   "body": "...to pitching at four consecutive **[Microsoft Hackathons](https://www.microsoft.com/en-us/garage)**..."
   },
   {
    "type": "text",
-   "body": "**BitNaughts** isn't just an educational programming video-game: it's code gamified!"
+   "id": "intro-third",
+   "body": "...to open-sourcing the **whole stack** from **[Unity](BITNAUGHTS.GESTALT.json#bitnaughts-unity)** to **[Azure](BITNAUGHTS.GESTALT.json#bitnaughts-mainframe)**;"
   },
   {
    "type": "text",
+   "id": "intro-summary",
+   "body": "**[BitNaughts](BITNAUGHTS.GESTALT.json#bitnaughts)** isn't just an educational programming video-game: it's code gamified!"
+  },
+  {
+   "type": "text",
+   "id": "card-0",
    "style": "caption",
    "body": "↗ 🎥 Microsoft Hackathon (3:00)",
    "ref": "https://www.youtube.com/watch?v=V7oA7aGZlSE"
   },
   {
    "type": "text",
+   "id": "card-0.label",
+   "style": "heading",
+   "body": "🎥 Microsoft Hackathon (3:00)"
+  },
+  {
+   "type": "text",
+   "id": "card-0.year",
+   "style": "caption",
+   "body": "2023"
+  },
+  {
+   "type": "text",
+   "id": "card-1",
    "style": "caption",
    "body": "↗ 🎥 Microsoft Hackathon (1:33)",
    "ref": "https://www.youtube.com/watch?v=0ftAfiPsyds"
   },
   {
    "type": "text",
+   "id": "card-1.label",
+   "style": "heading",
+   "body": "🎥 Microsoft Hackathon (1:33)"
+  },
+  {
+   "type": "text",
+   "id": "card-1.year",
+   "style": "caption",
+   "body": "2022"
+  },
+  {
+   "type": "text",
+   "id": "card-2",
    "style": "caption",
    "body": "↗ 🎥 Microsoft Hackathon (2:18)",
    "ref": "https://www.youtube.com/watch?v=-gN4dHWMkSI"
   },
   {
    "type": "text",
+   "id": "card-2.label",
+   "style": "heading",
+   "body": "🎥 Microsoft Hackathon (2:18)"
+  },
+  {
+   "type": "text",
+   "id": "card-2.year",
+   "style": "caption",
+   "body": "2021"
+  },
+  {
+   "type": "text",
+   "id": "card-3",
    "style": "caption",
    "body": "↗ 🎥 Microsoft Hackathon (2:12)",
    "ref": "https://www.youtube.com/watch?v=kQaZFAu65z4"
+  },
+  {
+   "type": "text",
+   "id": "card-3.label",
+   "style": "heading",
+   "body": "🎥 Microsoft Hackathon (2:12)"
+  },
+  {
+   "type": "text",
+   "id": "card-3.year",
+   "style": "caption",
+   "body": "2020"
   },
   {
    "type": "GESTALT",
@@ -108,6 +167,18 @@
      "values": [
       "PLAY: a game, which needs an app over ENGINE"
      ]
+    },
+    {
+     "type": "text",
+     "style": "caption",
+     "body": "↗ ▶ Play",
+     "ref": "https://bitnaughts.io"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "bitnaughts.png",
+     "alt": "☄️ BitNaughts"
     }
    ]
   },
@@ -325,6 +396,22 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/bitnaughts/bitnaughts.mainframe"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "MTG.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Magic: The Gathering"
+    },
+    {
+     "type": "text",
+     "body": "🔮"
     }
    ]
   }

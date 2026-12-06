@@ -1,0 +1,49 @@
+{
+  "schema": "ui-geometry/1",
+  "slots": {
+    "heading": "Chapter heading",
+    "first": "First introduction step",
+    "second": "Second introduction step",
+    "third": "Third introduction step",
+    "media": "Selected record picture",
+    "choices": "Record selection",
+    "quote": "Selected record quotation",
+    "cite": "Selected record attribution",
+    "actions": "Authored navigation actions"
+  },
+  "geometries": {
+    "chapter": {
+      "why": "A chapter's introduction, selected picture, record choices and corresponding quotation",
+      "region": {
+        "width": 680, "height": 805.5, "flow": "over",
+        "pad": [0, 41, 0, 41],
+        "order": ["heading", "first", "second", "third", "media", "choices", "quote", "cite"],
+        "parts": {
+          "heading": {"top": 0, "width": "rest", "height": 27.1875, "slot": "heading"},
+          "first": {"top": 92.1875, "left": 23, "right": 20, "height": 23.625, "slot": "first"},
+          "second": {"top": 121.8125, "left": 23, "right": 20, "height": 23.625, "slot": "second"},
+          "third": {"top": 151.4375, "left": 23, "right": 20, "height": 23.625, "slot": "third"},
+          "media": {"top": 214.0625, "width": "rest", "height": 336.375, "slot": "media"},
+          "choices": {"top": 562.4375, "width": "rest", "height": 76, "flow": "across", "gap": 10, "slot": "choices"},
+          "quote": {"top": 658.4375, "width": "rest", "height": 72, "slot": "quote"},
+          "cite": {"top": 730.4375, "width": "rest", "height": 24, "slot": "cite"}
+        }
+      }
+    },
+    "actions": {
+      "why": "A final chapter with navigation tiles rather than an invented picture or quotation",
+      "region": {
+        "width": 680, "height": 600, "flow": "down",
+        "pad": [32, 32, 32, 32], "gap": 12,
+        "order": ["heading", "first", "second", "third", "actions"],
+        "parts": {
+          "heading": {"height": 48, "slot": "heading"},
+          "first": {"height": 44, "slot": "first"},
+          "second": {"height": 44, "slot": "second"},
+          "third": {"height": 44, "slot": "third"},
+          "actions": {"height": 180, "flow": "across", "wrap": true, "gap": 12, "slot": "actions"}
+        }
+      }
+    }
+  }
+}

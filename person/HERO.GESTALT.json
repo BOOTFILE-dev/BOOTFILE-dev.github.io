@@ -6,7 +6,7 @@
   {
    "type": "text",
    "style": "heading",
-   "body": "🐧 Brian Hungerman"
+   "body": "Brian Hungerman"
   },
   {
    "type": "image",
@@ -15,68 +15,15 @@
   },
   {
    "type": "text",
-   "body": "**S.W.E.** → **A.I.** **U.X.** @ **A.S.G.**"
+   "body": "**[S.W.E.](https://en.wikipedia.org/wiki/Software_engineering)** → **[A.I.](https://en.wikipedia.org/wiki/Artificial_intelligence)** **[U.X.](https://en.wikipedia.org/wiki/User_experience)** @ **[A.S.G.](https://mutilar.github.io/html/AppliedSciences.html)**"
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ S.W.E.",
-   "ref": "https://en.wikipedia.org/wiki/Software_engineering"
+   "body": "**[S.W.E.](https://en.wikipedia.org/wiki/Software_engineering)** → **[H.R.I.](https://en.wikipedia.org/wiki/Human%E2%80%93robot_interaction)** @ **[M.A.R.P.](MARP.GESTALT.json)**"
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ A.I.",
-   "ref": "https://en.wikipedia.org/wiki/Artificial_intelligence"
-  },
-  {
-   "type": "text",
-   "style": "caption",
-   "body": "↗ U.X.",
-   "ref": "https://en.wikipedia.org/wiki/User_experience"
-  },
-  {
-   "type": "text",
-   "style": "caption",
-   "body": "↗ A.S.G.",
-   "ref": "https://mutilar.github.io/html/AppliedSciences.html"
-  },
-  {
-   "type": "text",
-   "body": "**S.W.E.** → **H.R.I.** @ **M.A.R.P.**"
-  },
-  {
-   "type": "text",
-   "style": "caption",
-   "body": "↗ H.R.I.",
-   "ref": "https://en.wikipedia.org/wiki/Human%E2%80%93robot_interaction"
-  },
-  {
-   "type": "GESTALT",
-   "VERB": "show",
-   "NOUN": "MARP.GESTALT.json"
-  },
-  {
-   "type": "text",
-   "body": "**S.W.E.** → **G.T.** + **I.T.** + **S.T.**"
-  },
-  {
-   "type": "text",
-   "style": "caption",
-   "body": "↗ G.T.",
-   "ref": "https://en.wikipedia.org/wiki/Game_theory"
-  },
-  {
-   "type": "text",
-   "style": "caption",
-   "body": "↗ I.T.",
-   "ref": "https://en.wikipedia.org/wiki/Information_theory"
-  },
-  {
-   "type": "text",
-   "style": "caption",
-   "body": "↗ S.T.",
-   "ref": "https://en.wikipedia.org/wiki/Systems_theory"
+   "body": "**[S.W.E.](https://en.wikipedia.org/wiki/Software_engineering)** → **[G.T.](https://en.wikipedia.org/wiki/Game_theory)** + **[I.T.](https://en.wikipedia.org/wiki/Information_theory)** + **[S.T.](https://en.wikipedia.org/wiki/Systems_theory)**"
   },
   {
    "type": "pair",
@@ -87,43 +34,24 @@
    ]
   },
   {
-   "type": "pair",
-   "key": "CYCLE",
-   "values": [
-    "🌎",
-    "🌍",
-    "🌏",
-    "🌐",
-    "🏙️",
-    "🌁",
-    "🌇",
-    "🌆",
-    "🌃",
-    "🌌",
-    "🌠"
-   ]
-  },
-  {
-   "type": "pair",
-   "key": "ACCENTS",
-   "values": [
-    "rgb(0, 164, 239)",
-    "rgb(255, 185, 0)",
-    "rgb(242, 80, 34)",
-    "rgb(127, 186, 0)"
-   ]
-  },
-  {
    "type": "text",
    "style": "caption",
    "body": "Brian Hungerman: Software Engineer working in Graph Theory and Gamification. Portfolio, projects, hackathons, games."
   },
   {
-   "type": "pair",
-   "key": "NOT YET PAINTED",
-   "values": [
-    "PARALLAX: the hero's orbs and its glyph cycle, which need a scroll layout in UI",
-    "THEME: the accents, which need a skin of the person's own"
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "ABOUT.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Hello"
+    },
+    {
+     "type": "text",
+     "body": "👋🏻"
+    }
    ]
   }
  ],

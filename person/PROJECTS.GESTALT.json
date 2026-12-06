@@ -10,15 +10,27 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ Iterate",
-   "ref": "https://github.com/iteratecode"
+   "body": "[Iterate](https://github.com/iteratecode)"
+  },
+  {
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-github.png",
+   "decorative": true
   },
   {
    "type": "text",
+   "id": "badge-1",
    "style": "caption",
-   "body": "↗ Mutilar",
-   "ref": "https://github.com/Mutilar"
+   "body": "[Mutilar](https://github.com/Mutilar)"
+  },
+  {
+   "type": "image",
+   "id": "badge-1.icon",
+   "src": "fa-github.png",
+   "decorative": true
   },
   {
    "type": "image",
@@ -27,23 +39,61 @@
   },
   {
    "type": "text",
-   "body": "From empowering those with **asthma** with **real-time air quality data**... ...to leveraging **big data** to promote **sustainability initiatives**... ...to providing an **intuitive learning environment** for **new programmers**;"
+   "id": "intro-first",
+   "body": "From empowering those with **asthma** with **[real-time air quality data](PROJECTS.GESTALT.json#breeze)**..."
   },
   {
    "type": "text",
+   "id": "intro-second",
+   "body": "...to leveraging **big data** to promote **[sustainability initiatives](PROJECTS.GESTALT.json#ozone)**..."
+  },
+  {
+   "type": "text",
+   "id": "intro-third",
+   "body": "...to providing an **[intuitive learning environment](PROJECTS.GESTALT.json#iterate)** for **new programmers**;"
+  },
+  {
+   "type": "text",
+   "id": "intro-summary",
    "body": "The intersection of computer science & entrepreneurship is a fascinating blend of creativity, pitching & coding!"
   },
   {
    "type": "text",
+   "id": "card-0",
    "style": "caption",
    "body": "↗ 🎥 AMAX ESD (2:55)",
    "ref": "https://www.youtube.com/watch?v=5hGkIXoP2AI"
   },
   {
    "type": "text",
+   "id": "card-0.label",
+   "style": "heading",
+   "body": "🎥 AMAX ESD (2:55)"
+  },
+  {
+   "type": "text",
+   "id": "card-0.year",
    "style": "caption",
-   "body": "🖼 📱 Iterate U.X.",
+   "body": "2015"
+  },
+  {
+   "type": "image",
+   "id": "card-1",
+   "src": "iteratedemo.gif",
+   "alt": "Iterate user interface demonstration",
    "ref": "https://mutilar.github.io/png/iteratedemo.gif"
+  },
+  {
+   "type": "text",
+   "id": "card-1.label",
+   "style": "heading",
+   "body": "📱 Iterate U.X."
+  },
+  {
+   "type": "text",
+   "id": "card-1.year",
+   "style": "caption",
+   "body": "2017"
   },
   {
    "type": "GESTALT",
@@ -177,6 +227,27 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/Mutilar/AzureMLOperationalization"
+    },
+    {
+     "type": "image",
+     "src": "azuremlops-mission.png",
+     "alt": "AzureML Ops mission and goals"
+    },
+    {
+     "type": "image",
+     "src": "azuremlops-sequence.png",
+     "alt": "Sequence diagram showing the agentless pipeline flow"
+    },
+    {
+     "type": "image",
+     "src": "azuremlops-next.png",
+     "alt": "AzureML Ops next steps and future work"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "azuremlops.png",
+     "alt": "⚡ AzureMLOps"
     }
    ]
   },
@@ -239,6 +310,27 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/Mutilar/home-control-panel"
+    },
+    {
+     "type": "image",
+     "src": "home-iot-wire.png",
+     "alt": "Home IoT Panel wiring"
+    },
+    {
+     "type": "image",
+     "src": "home-iot-front.png",
+     "alt": "Home IoT Panel front view"
+    },
+    {
+     "type": "image",
+     "src": "home-iot-touch.png",
+     "alt": "Home IoT Panel touchscreen"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "home-iot.png",
+     "alt": "🎛 IoT Panel"
     }
    ]
   },
@@ -301,6 +393,12 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/MotleyMoves"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "motleymoves.png",
+     "alt": "🏃 MotleyMoves"
     }
    ]
   },
@@ -363,6 +461,22 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/plebeiathon/Breeze"
+    },
+    {
+     "type": "image",
+     "src": "wire-diagram.png",
+     "alt": "Wire diagram showing analog sensor readout converted to 8kHz PWM for aux jack transmission"
+    },
+    {
+     "type": "image",
+     "src": "network-diagram.png",
+     "alt": "Network diagram showing data flow from air quality sensors through microprocessors and phones to database and web application"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "breeze.png",
+     "alt": "💨 Breeze"
     }
    ]
   },
@@ -425,6 +539,17 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/Mutilar/Firmi-1"
+    },
+    {
+     "type": "image",
+     "src": "firmi_poster.png",
+     "alt": "Firmi project poster"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "firmi.png",
+     "alt": "💎 Firmi"
     }
    ]
   },
@@ -494,6 +619,27 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/SSites/Ozone"
+    },
+    {
+     "type": "image",
+     "src": "ozone-desktop.png",
+     "alt": "Ozone desktop view"
+    },
+    {
+     "type": "image",
+     "src": "ozone-phone.png",
+     "alt": "Ozone mobile view"
+    },
+    {
+     "type": "image",
+     "src": "ozone_poster.png",
+     "alt": "Ozone project poster"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "ozone.png",
+     "alt": "🥈 Ozone"
     }
    ]
   },
@@ -569,6 +715,27 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/Mutilar/iterate"
+    },
+    {
+     "type": "image",
+     "src": "iterate_judge.png",
+     "alt": "Iterate judging at CITRIS Mobile App Challenge"
+    },
+    {
+     "type": "image",
+     "src": "iterate_people.png",
+     "alt": "Iterate team"
+    },
+    {
+     "type": "image",
+     "src": "iterate_poster.png",
+     "alt": "Iterate project poster"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "iterate.png",
+     "alt": "🏆 Iterate"
     }
    ]
   },
@@ -625,6 +792,12 @@
     {
      "type": "text",
      "body": "The Idea\nMillions of shelter animals are euthanized every year because the adoption process is inconvenient, not because they're unadoptable. DogPark applies the Tinder swipe model to pet adoption: browse shelter animal profiles, match with ones that fit your lifestyle, and connect with the shelter directly.\nHow It Works\nA mobile-first swipe interface surfaces shelter animal profiles with photos, temperament info, and compatibility details. Users swipe right on animals they're interested in, building a shortlist. The app connects shelters with potential adopters who don't know where to start, reducing the friction between wanting a pet and actually going to a shelter.\nThe Grind\nPitched at UC Merced's Pitchfest 2016, selected as a Finalist. Most of the work was in framing the problem and the pitch itself rather than building out a full product."
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "dogpark.png",
+     "alt": "🥈 Dog Park"
     }
    ]
   },
@@ -637,6 +810,11 @@
      "type": "text",
      "style": "heading",
      "body": "⚡ AMAX ESD"
+    },
+    {
+     "type": "image",
+     "src": "amax-pole.png",
+     "alt": "AMAX ESD light pole alert system on the production floor"
     },
     {
      "type": "pair",
@@ -675,6 +853,43 @@
     {
      "type": "text",
      "body": "The Idea\nElectrostatic discharge damages server components in ways that don't show up until well short of expected MTBF. As an ISO 9001 manufacturer building servers for Fortune 500 brands, AMAX needed to detect ESD bracelet disconnections instantly on a busy production floor. FIRST Robotics Team 1458 (the Red Ties) took the project.\nIn school, we learn a lot of theoretical principles. Our participation in FRC has allowed us to put those theories into practice, but in a game environment. This project with AMAX has taken that one step further and allowed us to understand these principles in a real-world situation.\nDavid Hungerman (brother), FRC 1458\nHow It Works\nStandard ESD bracelets wired through analog ESD monitors with connectivity to LED light poles. When an operator's bracelet loses ground (disconnected or improperly seated) the light pole fires immediately, giving floor-wide visual identification. No software lag, no manual checks: automated monitoring that integrates into AMAX's existing assembly lines.\nWe are very proud of the members of Team 1458 for accomplishing this project with AMAX. The mission of FIRST is to inspire young people to be science and technology leaders by building skills just like this. The fact that these students were able to put those skills into practical use so early in their careers is a testament to the success of FIRST. This just underscores that FIRST is about more than robots.\nJim Beck, California Senior Regional Director, US FIRST\nThe Grind\nHigh school students solving a real manufacturing problem for a real company. We went from classroom principles to a product AMAX deployed on their production lines."
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "amaxesd.png",
+     "alt": "⚡ AMAX ESD"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "card-1.open",
+   "VERB": "show",
+   "NOUN": "PROJECTS.GESTALT.json",
+   "ARGUMENT": [
+    "iterate"
+   ],
+   "DATA": [
+    {
+     "type": "text",
+     "body": "🔍 Dive Deeper"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "HACKATHONS.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Hacks"
+    },
+    {
+     "type": "text",
+     "body": "⛏️"
     }
    ]
   }

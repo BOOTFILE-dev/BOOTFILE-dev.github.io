@@ -6,7 +6,19 @@
   {
    "type": "text",
    "style": "heading",
-   "body": "💻 Work"
+   "body": "👨‍💻 Work"
+  },
+  {
+   "type": "text",
+   "id": "badge-0",
+   "style": "caption",
+   "body": "**[Resume](resume.pdf)**"
+  },
+  {
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-file-lines.png",
+   "decorative": true
   },
   {
    "type": "image",
@@ -15,10 +27,22 @@
   },
   {
    "type": "text",
-   "body": "From building **platforms to fight cancer** with **machine learning** & **big data**... ...to teaching **game design**, **coding**, and **robotics** across the **socioeconomic spectrum**... ...to analysing **hydrologic & ecosystemic implications** of **Central Valley agriculture**;"
+   "id": "intro-first",
+   "body": "From building **[platforms to fight cancer](WORK.GESTALT.json#ventana)** with **machine learning** & **big data**..."
   },
   {
    "type": "text",
+   "id": "intro-second",
+   "body": "...to teaching **[game design](WORK.GESTALT.json#summerofgamedesign)**, **[coding](WORK.GESTALT.json#learnbeat)**, and **[robotics](WORK.GESTALT.json#alamorobotics)** across the **socioeconomic spectrum**..."
+  },
+  {
+   "type": "text",
+   "id": "intro-third",
+   "body": "...to analysing **[hydrologic & ecosystemic implications](WORK.GESTALT.json#vicelab)** of **Central Valley agriculture**;"
+  },
+  {
+   "type": "text",
+   "id": "intro-summary",
    "body": "I've had amazing opportunities to work at empowering companies, non-profits & innovative research labs!"
   },
   {
@@ -35,7 +59,7 @@
      "type": "pair",
      "key": "TITLE",
      "values": [
-      "Senior SWE",
+      "**🧑‍💻 Senior SWE**",
       "SWE I & II",
       "SWE Intern"
      ]
@@ -82,13 +106,22 @@
     {
      "type": "GESTALT",
      "VERB": "show",
-     "NOUN": "PROJECTS.GESTALT.json"
+     "NOUN": "PROJECTS.GESTALT.json",
+     "ARGUMENT": [
+      "azuremlops"
+     ]
     },
     {
      "type": "text",
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/microsoft"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "microsoft.png",
+     "alt": "🪟 Microsoft"
     }
    ]
   },
@@ -145,6 +178,17 @@
     {
      "type": "text",
      "body": "• Pushed feature-adds and bug-fixes for MEAN stack digital pathology web app.\n• Prototyped OpenSeaDragon-esque image and annotation renderer in Pixi.Js.\n• Modernized Nagios server monitoring with Icinga, Graphite and Grafana."
+    },
+    {
+     "type": "image",
+     "src": "ventana-poster.png",
+     "alt": "Ventana internship poster"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "ventana.png",
+     "alt": "🧬 Ventana"
     }
    ]
   },
@@ -213,6 +257,17 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/vicelab"
+    },
+    {
+     "type": "image",
+     "src": "vicelab_page.png",
+     "alt": "VICE Lab website"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "vicelab.png",
+     "alt": "🛰️ VICE Lab"
     }
    ]
   },
@@ -269,6 +324,12 @@
     {
      "type": "text",
      "body": "• Visualized InfluxDB data for HVAC predictive control system in Python, Grafana."
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "andeslab.png",
+     "alt": "🏭 ANDES Lab"
     }
    ]
   },
@@ -329,13 +390,22 @@
     {
      "type": "GESTALT",
      "VERB": "show",
-     "NOUN": "PROJECTS.GESTALT.json"
+     "NOUN": "PROJECTS.GESTALT.json",
+     "ARGUMENT": [
+      "firmi"
+     ]
     },
     {
      "type": "text",
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/Mutilar/Firmi-1"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "maces.png",
+     "alt": "🚀 MACES"
     }
    ]
   },
@@ -406,6 +476,32 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/citris-ucmerced"
+    },
+    {
+     "type": "image",
+     "src": "citris-page.png",
+     "alt": "CITRIS & Banatao Institute website"
+    },
+    {
+     "type": "image",
+     "src": "cyberaware_page.png",
+     "alt": "CyberAware event page"
+    },
+    {
+     "type": "image",
+     "src": "mac_page.png",
+     "alt": "Mobile App Challenge page"
+    },
+    {
+     "type": "image",
+     "src": "citris-group.png",
+     "alt": "CITRIS & Banatao Institute group photo"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "citris.png",
+     "alt": "🏙️ CITRIS & Banatao Institute"
     }
    ]
   },
@@ -461,6 +557,12 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/HackMerced"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "hackmerced.png",
+     "alt": "💻 HackMerced"
     }
    ]
   },
@@ -510,6 +612,17 @@
     {
      "type": "text",
      "body": "• Taught hands-on STEM workshops to underserved K–12 students in the Central Valley, increasing scientific literacy through interactive experiments and project-based learning."
+    },
+    {
+     "type": "image",
+     "src": "learnbeat-people.png",
+     "alt": "Learn BEAT team"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "learnbeat.png",
+     "alt": "🌱 LearnBEAT"
     }
    ]
   },
@@ -663,13 +776,27 @@
     {
      "type": "GESTALT",
      "VERB": "show",
-     "NOUN": "GAMES.GESTALT.json"
+     "NOUN": "GAMES.GESTALT.json",
+     "ARGUMENT": [
+      "spaceninjas"
+     ]
     },
     {
      "type": "text",
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/Mutilar/SpaceNinjas"
+    },
+    {
+     "type": "image",
+     "src": "summerofgamedesign-website.png",
+     "alt": "Summer of Game Design website"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "summerofgamedesign.png",
+     "alt": "🏫 Summer of Game Design"
     }
    ]
   },
@@ -732,9 +859,38 @@
      "body": "• Managed a team of four to design and implement systems to align with mechanical and programming teams' specifications.\n• Designed, modeled (AutoCAD) and integrated robotic electrical systems including a power distribution system, motor controllers, sensors, and central microprocessors under tight spatial and weight constraints.\n• Responsible for soldering, crimping, and general assembly of electrical systems, emphasizing quality of work to assure high reliability during competitions.\n• Contracted by AMAX to design and integrate circuitry to provide a haptic and visual feedback security measure for engineers assembling server components.\n• Fundraised, managed and allocated spending of $18,000 to fund each year's build season."
     },
     {
+     "type": "image",
+     "src": "redtie_signed.png",
+     "alt": "Red Tie Robotics FRC 1458 team signed photo"
+    },
+    {
+     "type": "image",
+     "src": "redtie-wire.png",
+     "alt": "Red Tie Robotics wiring"
+    },
+    {
+     "type": "image",
+     "src": "redtie-learning.png",
+     "alt": "Red Tie Robotics learning session"
+    },
+    {
+     "type": "image",
+     "src": "redtie-robot.png",
+     "alt": "Red Tie Robotics robot"
+    },
+    {
      "type": "GESTALT",
      "VERB": "show",
-     "NOUN": "PROJECTS.GESTALT.json"
+     "NOUN": "PROJECTS.GESTALT.json",
+     "ARGUMENT": [
+      "amaxesd"
+     ]
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "redtierobotics.png",
+     "alt": "🤖 Red Tie Robotics"
     }
    ]
   },
@@ -742,7 +898,23 @@
    "type": "pair",
    "key": "NOT YET PAINTED",
    "values": [
-    "PDF: the résumé, which needs an app over FILES"
+    "PDF: inline résumé reading; the PDF download is already available"
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "EDUCATION.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Education"
+    },
+    {
+     "type": "text",
+     "body": "🎓"
+    }
    ]
   }
  ],

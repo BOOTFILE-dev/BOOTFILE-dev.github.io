@@ -9,44 +9,41 @@
    "body": "👋🏻 Hello, world!"
   },
   {
+   "type": "text",
+   "id": "badge-0",
+   "style": "caption",
+   "body": "**[Resume](resume.pdf)**"
+  },
+  {
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-file-lines.png",
+   "decorative": true
+  },
+  {
    "type": "image",
    "src": "brian2.png",
    "alt": "Brian Hungerman"
   },
   {
    "type": "text",
-   "body": "From tinkering on **MARP**, a **home robot**... ...to scaling **AzureML** to **billions of requests/day**... ...to prototyping **BitNaughts: Code Gamified**;"
-  },
-  {
-   "type": "GESTALT",
-   "VERB": "show",
-   "NOUN": "MARP.GESTALT.json"
-  },
-  {
-   "type": "GESTALT",
-   "VERB": "show",
-   "NOUN": "WORK.GESTALT.json"
-  },
-  {
-   "type": "GESTALT",
-   "VERB": "show",
-   "NOUN": "BITNAUGHTS.GESTALT.json"
+   "id": "intro-first",
+   "body": "From tinkering on **[MARP](MARP.GESTALT.json)**, a **home robot**..."
   },
   {
    "type": "text",
-   "body": "I'm constantly learning new things, especially in **Graph Theory** & **Gamification**!"
+   "id": "intro-second",
+   "body": "...to scaling **[AzureML](WORK.GESTALT.json#microsoft)** to **billions of requests/day**..."
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ Graph Theory",
-   "ref": "https://en.wikipedia.org/wiki/Graph_theory"
+   "id": "intro-third",
+   "body": "...to prototyping **[BitNaughts](BITNAUGHTS.GESTALT.json): Code Gamified**;"
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ Gamification",
-   "ref": "https://en.wikipedia.org/wiki/Gamification"
+   "id": "intro-summary",
+   "body": "I'm constantly learning new things, especially in **[Graph Theory](https://en.wikipedia.org/wiki/Graph_theory)** & **[Gamification](https://en.wikipedia.org/wiki/Gamification)**!"
   },
   {
    "type": "code",
@@ -62,7 +59,7 @@
    "type": "pair",
    "key": "NOT YET PAINTED",
    "values": [
-    "PDF: the résumé, which needs an app over FILES",
+    "PDF: inline résumé reading; the PDF download is already available",
     "SKILLTREE: the portfolio graph, which needs a renderer in UI (VIZ)",
     "SKILLTREE: the toolkit graph, which needs a renderer in UI (VIZ)",
     "SKILLTREE: the mtg graph, which needs a renderer in UI (VIZ)",
@@ -71,6 +68,22 @@
     "PONG: a game, which needs an app over ENGINE",
     "POOL: a game, which needs an app over ENGINE",
     "CHESS: a game, which needs an app over ENGINE"
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "MARP.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Traverse"
+    },
+    {
+     "type": "text",
+     "body": "🔭"
+    }
    ]
   }
  ],

@@ -10,53 +10,84 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ Archidekt",
-   "ref": "https://archidekt.com/u/Mutilar"
+   "body": "[Archidekt](https://archidekt.com/u/Mutilar)"
   },
   {
-   "type": "text",
-   "style": "caption",
-   "body": "🖼 MTG",
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-clone.png",
+   "decorative": true
+  },
+  {
+   "type": "image",
+   "src": "mtg.png",
+   "alt": "Magic: The Gathering",
    "ref": "https://mutilar.github.io/png/mtg.png"
   },
   {
    "type": "text",
-   "body": "Two primordial gods: **Order** & **Chaos**, and three factions emerge: **Faithful**, **Greedy** & **Defiant**... ...except **Faith** does not **Save**, **Wealth** does not **Protect** & **Rebellion** does not **Free**... ...what culminates is wry **Mythopoeia** that **subverts tired clichés**;"
+   "id": "intro-first",
+   "body": "Two primordial gods: **Order** & **Chaos**, and three factions emerge: **Faithful**, **Greedy** & **Defiant**..."
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ Mythopoeia",
-   "ref": "https://en.wikipedia.org/wiki/Mythopoeia"
+   "id": "intro-second",
+   "body": "...except **Faith** does not **Save**, **Wealth** does not **Protect** & **Rebellion** does not **Free**..."
   },
   {
    "type": "text",
-   "body": "**Dusk Rose Codex** transforms **Magic: The Gathering** into satirical **Vorthos** scripture, bound by hand in crimson thread!"
+   "id": "intro-third",
+   "body": "...what culminates is wry **[Mythopoeia](https://en.wikipedia.org/wiki/Mythopoeia)** that **subverts tired clichés**;"
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ Magic: The Gathering",
-   "ref": "https://en.wikipedia.org/wiki/Magic:_The_Gathering"
+   "id": "intro-summary",
+   "body": "**[Dusk Rose Codex](bible.pdf)** transforms **[Magic: The Gathering](https://en.wikipedia.org/wiki/Magic:_The_Gathering)** into satirical **[Vorthos](https://mtg.fandom.com/wiki/Vorthos)** scripture, bound by hand in crimson thread!"
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ Vorthos",
-   "ref": "https://mtg.fandom.com/wiki/Vorthos"
-  },
-  {
-   "type": "text",
+   "id": "card-0",
    "style": "caption",
    "body": "↗ 🎥 Dusk Rose Codex (3:26)",
    "ref": "https://www.youtube.com/watch?v=0_k_snZ1DYk"
   },
   {
    "type": "text",
+   "id": "card-0.label",
+   "style": "heading",
+   "body": "🎥 Dusk Rose Codex (3:26)"
+  },
+  {
+   "type": "text",
+   "id": "card-0.year",
    "style": "caption",
-   "body": "🖼 📖 Dusk Rose Codex",
+   "body": "2025"
+  },
+  {
+   "type": "image",
+   "id": "card-1",
+   "src": "bible.png",
+   "alt": "The hand-bound Dusk Rose Codex",
    "ref": "https://mutilar.github.io/png/bible.png"
+  },
+  {
+   "type": "text",
+   "id": "card-1.label",
+   "style": "heading",
+   "body": "📖 Dusk Rose Codex"
+  },
+  {
+   "type": "text",
+   "id": "card-1.year",
+   "style": "caption",
+   "body": "2025"
+  },
+  {
+   "type": "text",
+   "id": "card-1.open",
+   "body": "[🔍 Dive Deeper](bible.pdf)"
   },
   {
    "type": "GESTALT",
@@ -72,7 +103,7 @@
      "type": "pair",
      "key": "TITLE",
      "values": [
-      "🧛 Edgar Markov"
+      "**🧛 Edgar Markov**"
      ]
     },
     {
@@ -96,12 +127,8 @@
     },
     {
      "type": "text",
-     "body": "**Mardu Vampires:** Edgar's eminence summons waves of vampires.\n**Anthem:** Lieutenant, Captain, Cordial, Drana, Heir, Patchwork & Vanquisher Banner, March.\n**Tokens:** Procession, Ojer Taq, Charmed Groom, Mavren Fein, Announcement.\n**Scaling:** Throne, Bloodletter, Conqueror, Exquisite Blood.\n**Ramp:** Ring, Signet, Horn, Tile, Seal, Vessel, Tithe, Connections.\n**Tutors:** Demonic, Enlightened, Vampiric, Seal, Forerunner.\n**Protection:** Akroma's Will, Unmaking, Doom, Damn, Ultimatum, Rebirth, Reclamation.\n**Drain:** Artist, Seeker, Vito, Thorn & Fanatic, Kamber, Anje.\n**Draw:** Champion, Florian, Bertram, Tarrian's Journal, Mirror."
-    },
-    {
-     "type": "text",
-     "style": "caption",
-     "body": "↗ Lieutenant"
+     "id": "body",
+     "body": "**Mardu Vampires:** Edgar's eminence summons waves of vampires.\n**Anthem:** [Lieutenant](CARDS.GESTALT.json#legion_lieutenant), [Captain](CARDS.GESTALT.json#stromkirk_captain), [Cordial](CARDS.GESTALT.json#cordial_vampire), [Drana](CARDS.GESTALT.json#drana_liberator_of_malakir), [Heir](CARDS.GESTALT.json#rakish_heir), [Patchwork](CARDS.GESTALT.json#patchwork_banner) & [Vanquisher Banner](CARDS.GESTALT.json#vanquishers_banner), [March](CARDS.GESTALT.json#march_of_the_canonized).\n**Tokens:** [Procession](CARDS.GESTALT.json#anointed_procession), [Ojer Taq](CARDS.GESTALT.json#ojer_taq_deepest_foundation), [Charmed Groom](CARDS.GESTALT.json#edgar_charmed_groom), [Mavren Fein](CARDS.GESTALT.json#mavren_fein_dusk_apostle), [Announcement](CARDS.GESTALT.json#wedding_announcement).\n**Scaling:** [Throne](CARDS.GESTALT.json#roaming_throne), [Bloodletter](CARDS.GESTALT.json#bloodletter_of_aclazotz), [Conqueror](CARDS.GESTALT.json#bloodthirsty_conqueror), [Exquisite Blood](CARDS.GESTALT.json#exquisite_blood).\n**Ramp:** [Ring](CARDS.GESTALT.json#sol_ring), [Signet](CARDS.GESTALT.json#arcane_signet), [Horn](CARDS.GESTALT.json#heralds_horn), [Tile](CARDS.GESTALT.json#white_lotus_tile), [Seal](CARDS.GESTALT.json#seal_of_the_guildpact), [Vessel](CARDS.GESTALT.json#thought_vessel), [Tithe](CARDS.GESTALT.json#smothering_tithe), [Connections](CARDS.GESTALT.json#black_market_connections).\n**Tutors:** [Demonic](CARDS.GESTALT.json#demonic_tutor), [Enlightened](CARDS.GESTALT.json#enlightened_tutor), [Vampiric](CARDS.GESTALT.json#vampiric_tutor), [Seal](CARDS.GESTALT.json#imperial_seal), [Forerunner](CARDS.GESTALT.json#forerunner_of_the_legion).\n**Protection:** [Akroma's Will](CARDS.GESTALT.json#akromas_will), [Unmaking](CARDS.GESTALT.json#anguished_unmaking), [Doom](CARDS.GESTALT.json#crackling_doom), [Damn](CARDS.GESTALT.json#damn), [Ultimatum](CARDS.GESTALT.json#ruinous_ultimatum), [Rebirth](CARDS.GESTALT.json#malakir_rebirth), [Reclamation](CARDS.GESTALT.json#phyrexian_reclamation).\n**Drain:** [Artist](CARDS.GESTALT.json#blood_artist), [Seeker](CARDS.GESTALT.json#sanctum_seeker), [Vito, Thorn](CARDS.GESTALT.json#vito_thorn_of_the_dusk_rose) & [Fanatic](CARDS.GESTALT.json#vito_fanatic_of_aclazotz), [Kamber](CARDS.GESTALT.json#kamber_the_plunderer), [Anje](CARDS.GESTALT.json#anje_maid_of_dishonor).\n**Draw:** [Champion](CARDS.GESTALT.json#champion_of_dusk), [Florian](CARDS.GESTALT.json#florian_voldaren_scion), [Bertram](CARDS.GESTALT.json#baron_bertram_graywater), [Tarrian's Journal](CARDS.GESTALT.json#tarrians_journal), [Mirror](CARDS.GESTALT.json#heirloom_mirror)."
     },
     {
      "type": "text",
@@ -125,7 +152,7 @@
      "type": "pair",
      "key": "TITLE",
      "values": [
-      "🧛 Clavileño"
+      "**🧛 Clavileño**"
      ]
     },
     {
@@ -149,18 +176,30 @@
     },
     {
      "type": "text",
-     "body": "**Orzhov Aristocrats:** Clavileño's blessing weaponizes death itself.\n**Sacrifice:** Throne, Tower, Pyre, Aristocrat, Heart, Dictate, Butcher, Master.\n**Denial:** Contamination, Anowon, Erebos, Thoughtseize.\n**Recurral:** Helm, Lifeline, Whip, Broodmoth, Bishop, Reanimate, Victimize, Rebirth, Awakening.\n**Ramp:** Ring, Signet, Jet & Pearl Medallion, Ritual, Thought Vessel, Citadel, City, Nykthos.\n**Tutors:** Demonic, Enlightened, Grim, Vampiric Tutors, Seal, Entomb.\n**Protection:** Unmaking, Damn, Fell, Flare, Shadowspear, Greed, Lawbringer.\n**Drain:** Seeker, Vito, Carmen, Prophet.\n**Draw:** Bertram, Archive, Prophet, Preacher."
-    },
-    {
-     "type": "text",
-     "style": "caption",
-     "body": "↗ Throne"
+     "id": "body",
+     "body": "**Orzhov Aristocrats:** Clavileño's blessing weaponizes death itself.\n**Sacrifice:** [Throne](CARDS.GESTALT.json#the_golden_throne), [Tower](CARDS.GESTALT.json#phyrexian_tower), [Pyre](CARDS.GESTALT.json#pyre_of_heroes), [Aristocrat](CARDS.GESTALT.json#indulgent_aristocrat), [Heart](CARDS.GESTALT.json#glass_cast_heart), [Dictate](CARDS.GESTALT.json#dictate_of_erebos), [Butcher](CARDS.GESTALT.json#butcher_of_malakir), [Master](CARDS.GESTALT.json#master_of_dark_rites).\n**Denial:** [Contamination](CARDS.GESTALT.json#contamination), [Anowon](CARDS.GESTALT.json#anowon_the_ruin_sage), [Erebos](CARDS.GESTALT.json#erebos_god_of_the_dead), [Thoughtseize](CARDS.GESTALT.json#thoughtseize).\n**Recurral:** [Helm](CARDS.GESTALT.json#helm_of_the_host), [Lifeline](CARDS.GESTALT.json#lifeline), [Whip](CARDS.GESTALT.json#whip_of_erebos), [Broodmoth](CARDS.GESTALT.json#luminous_broodmoth), [Bishop](CARDS.GESTALT.json#bishop_of_rebirth), [Reanimate](CARDS.GESTALT.json#reanimate), [Victimize](CARDS.GESTALT.json#victimize), [Rebirth](CARDS.GESTALT.json#malakir_rebirth), [Awakening](CARDS.GESTALT.json#agadeems_awakening).\n**Ramp:** [Ring](CARDS.GESTALT.json#sol_ring), [Signet](CARDS.GESTALT.json#arcane_signet), [Jet](CARDS.GESTALT.json#jet_medallion) & [Pearl Medallion](CARDS.GESTALT.json#pearl_medallion), [Ritual](CARDS.GESTALT.json#dark_ritual), [Thought Vessel](CARDS.GESTALT.json#thought_vessel), [Citadel](CARDS.GESTALT.json#bolass_citadel), [City](CARDS.GESTALT.json#three_tree_city), [Nykthos](CARDS.GESTALT.json#nykthos_shrine_to_nyx).\n**Tutors:** [Demonic](CARDS.GESTALT.json#demonic_tutor), [Enlightened](CARDS.GESTALT.json#enlightened_tutor), [Grim](CARDS.GESTALT.json#grim_tutor), [Vampiric Tutors](CARDS.GESTALT.json#vampiric_tutor), [Seal](CARDS.GESTALT.json#imperial_seal), [Entomb](CARDS.GESTALT.json#entomb).\n**Protection:** [Unmaking](CARDS.GESTALT.json#anguished_unmaking), [Damn](CARDS.GESTALT.json#damn), [Fell](CARDS.GESTALT.json#fell_the_profane), [Flare](CARDS.GESTALT.json#flare_of_malice), [Shadowspear](CARDS.GESTALT.json#shadowspear), [Greed](CARDS.GESTALT.json#treacherous_greed), [Lawbringer](CARDS.GESTALT.json#ruthless_lawbringer).\n**Drain:** [Seeker](CARDS.GESTALT.json#sanctum_seeker), [Vito](CARDS.GESTALT.json#vito_thorn_of_the_dusk_rose), [Carmen](CARDS.GESTALT.json#carmen_cruel_skymarcher), [Prophet](CARDS.GESTALT.json#twilight_prophet).\n**Draw:** [Bertram](CARDS.GESTALT.json#baron_bertram_graywater), [Archive](CARDS.GESTALT.json#alhammarrets_archive), [Prophet](CARDS.GESTALT.json#twilight_prophet), [Preacher](CARDS.GESTALT.json#preacher_of_the_schism)."
     },
     {
      "type": "text",
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://archidekt.com/decks/15094042/the_demons"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "WORK.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Work"
+    },
+    {
+     "type": "text",
+     "body": "👨‍💻"
     }
    ]
   }

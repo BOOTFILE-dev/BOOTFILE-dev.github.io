@@ -10,19 +10,39 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ University of California, Merced",
-   "ref": "https://www.ucmerced.edu/"
+   "body": "[University of California, Merced](https://www.ucmerced.edu/)"
+  },
+  {
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-building-columns.png",
+   "decorative": true
   },
   {
    "type": "text",
+   "id": "badge-1",
    "style": "caption",
    "body": "2016 – 2019"
   },
   {
+   "type": "image",
+   "id": "badge-1.icon",
+   "src": "fa-calendar.png",
+   "decorative": true
+  },
+  {
    "type": "text",
+   "id": "badge-2",
    "style": "caption",
-   "body": "Magna Cum Laude"
+   "body": "***Magna Cum Laude***"
+  },
+  {
+   "type": "image",
+   "id": "badge-2.icon",
+   "src": "fa-graduation-cap.png",
+   "decorative": true
   },
   {
    "type": "image",
@@ -31,17 +51,23 @@
   },
   {
    "type": "text",
-   "body": "From **discrete mathematics** & **data structures** laying the groundwork... ...to **algorithms**, **networks** & **databases** building the toolkit... ...to **robotics**, **software engineering** & **computer organization** tying it all together;"
+   "id": "intro-first",
+   "body": "From **[discrete mathematics](EDUCATION.GESTALT.json#cse015)** & **[data structures](EDUCATION.GESTALT.json#cse030)** laying the groundwork..."
   },
   {
    "type": "text",
-   "body": "I've compiled every lab, assignment & project from my journey through **UCM's Computer Science & Engineering** program!"
+   "id": "intro-second",
+   "body": "...to **[algorithms](EDUCATION.GESTALT.json#cse100)**, **[networks](EDUCATION.GESTALT.json#cse160)** & **[databases](EDUCATION.GESTALT.json#cse111)** building the toolkit..."
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ UCM's Computer Science & Engineering",
-   "ref": "https://engineering.ucmerced.edu/academics/CSE/computer-science-engineering"
+   "id": "intro-third",
+   "body": "...to **[robotics](EDUCATION.GESTALT.json#cse180)**, **[software engineering](EDUCATION.GESTALT.json#cse120)** & **[computer organization](EDUCATION.GESTALT.json#cse031)** tying it all together;"
+  },
+  {
+   "type": "text",
+   "id": "intro-summary",
+   "body": "I've compiled every lab, assignment & project from my journey through **[UCM's Computer Science & Engineering](https://engineering.ucmerced.edu/academics/CSE/computer-science-engineering)** program!"
   },
   {
    "type": "GESTALT",
@@ -150,6 +176,12 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/Mutilar/CSE165"
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "cse165.png",
+     "alt": "📦 CSE 165"
     }
    ]
   },
@@ -258,7 +290,10 @@
     {
      "type": "GESTALT",
      "VERB": "show",
-     "NOUN": "PROJECTS.GESTALT.json"
+     "NOUN": "PROJECTS.GESTALT.json",
+     "ARGUMENT": [
+      "motleymoves"
+     ]
     },
     {
      "type": "text",
@@ -687,6 +722,22 @@
     {
      "type": "text",
      "body": "• Studied object-oriented programming in Java covering classes, inheritance, polymorphism, interfaces, and abstract classes.\n• Implemented data structures and algorithms including arrays, ArrayLists, sorting (selection, insertion, merge), searching (linear, binary), and recursion.\n• Completed AP-style free-response and multiple-choice practice covering control flow, string manipulation, 2D arrays, and object design.\n• Scored on the AP Computer Science A exam, demonstrating proficiency in Java fundamentals and computational thinking."
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "PROJECTS.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Projects"
+    },
+    {
+     "type": "text",
+     "body": "🛠️"
     }
    ]
   }

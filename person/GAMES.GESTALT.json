@@ -10,15 +10,27 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ SeeRäuber",
-   "ref": "https://github.com/searauber"
+   "body": "[SeeRäuber](https://github.com/searauber)"
+  },
+  {
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-github.png",
+   "decorative": true
   },
   {
    "type": "text",
+   "id": "badge-1",
    "style": "caption",
-   "body": "↗ BitNaughts",
-   "ref": "https://github.com/bitnaughts"
+   "body": "[BitNaughts](https://github.com/bitnaughts)"
+  },
+  {
+   "type": "image",
+   "id": "badge-1.icon",
+   "src": "fa-github.png",
+   "decorative": true
   },
   {
    "type": "image",
@@ -27,23 +39,61 @@
   },
   {
    "type": "text",
-   "body": "From hands-on applications of **graph theory** & **data structures**... ...to tinkering with **finite state machines** & **model view controllers**... ...to understanding challenges in **big data processing**, **rendering** & **visualization**;"
+   "id": "intro-first",
+   "body": "From hands-on applications of **graph theory** & **data structures**..."
   },
   {
    "type": "text",
+   "id": "intro-second",
+   "body": "...to tinkering with **finite state machines** & **model view controllers**..."
+  },
+  {
+   "type": "text",
+   "id": "intro-third",
+   "body": "...to understanding challenges in **big data processing**, **rendering** & **visualization**;"
+  },
+  {
+   "type": "text",
+   "id": "intro-summary",
    "body": "Game design offers unique coding challenges to solve, all while fostering creativity & design skills!"
   },
   {
    "type": "text",
+   "id": "card-0",
    "style": "caption",
    "body": "↗ 🎥 Summer of Game Design",
    "ref": "https://www.youtube.com/watch?v=CdIjw2bCvF0"
   },
   {
    "type": "text",
+   "id": "card-0.label",
+   "style": "heading",
+   "body": "🎥 Summer of Game Design"
+  },
+  {
+   "type": "text",
+   "id": "card-0.year",
    "style": "caption",
-   "body": "🖼 🌌 GalConq",
+   "body": "2016"
+  },
+  {
+   "type": "image",
+   "id": "card-1",
+   "src": "galconq.png",
+   "alt": "GalConq",
    "ref": "https://mutilar.github.io/png/galconq.png"
+  },
+  {
+   "type": "text",
+   "id": "card-1.label",
+   "style": "heading",
+   "body": "🌌 GalConq"
+  },
+  {
+   "type": "text",
+   "id": "card-1.year",
+   "style": "caption",
+   "body": "2014"
   },
   {
    "type": "GESTALT",
@@ -147,7 +197,10 @@
     {
      "type": "GESTALT",
      "VERB": "show",
-     "NOUN": "MTG.GESTALT.json"
+     "NOUN": "MTG.GESTALT.json",
+     "ARGUMENT": [
+      "the-nobles"
+     ]
     },
     {
      "type": "text",
@@ -271,7 +324,10 @@
     {
      "type": "GESTALT",
      "VERB": "show",
-     "NOUN": "MTG.GESTALT.json"
+     "NOUN": "MTG.GESTALT.json",
+     "ARGUMENT": [
+      "the-demons"
+     ]
     },
     {
      "type": "text",
@@ -319,6 +375,14 @@
      "style": "caption",
      "body": "↗ Popol Vuh",
      "ref": "https://en.wikipedia.org/wiki/Popol_Vuh"
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "GAMES.GESTALT.json",
+     "ARGUMENT": [
+      "voodoo"
+     ]
     }
    ]
   },
@@ -404,6 +468,12 @@
      "values": [
       "PLAY: a game, which needs an app over ENGINE"
      ]
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "bitnaughts.png",
+     "alt": "☄ BitNaughts"
     }
    ]
   },
@@ -454,11 +524,27 @@
      "ref": "https://github.com/Mutilar/Graviton"
     },
     {
+     "type": "image",
+     "src": "graviton-menu.png",
+     "alt": "Graviton menu screen"
+    },
+    {
+     "type": "image",
+     "src": "graviton-gameplay.png",
+     "alt": "Graviton gameplay"
+    },
+    {
      "type": "pair",
      "key": "NOT YET PAINTED",
      "values": [
       "PLAY: a game, which needs an app over ENGINE"
      ]
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "graviton.png",
+     "alt": "🌸 Graviton"
     }
    ]
   },
@@ -509,11 +595,27 @@
      "ref": "https://github.com/Mutilar/SpaceNinjas"
     },
     {
+     "type": "image",
+     "src": "spaceninjas-start.png",
+     "alt": "SpaceNinjas start screen"
+    },
+    {
+     "type": "image",
+     "src": "spaceninjas-end.png",
+     "alt": "SpaceNinjas end screen"
+    },
+    {
      "type": "pair",
      "key": "NOT YET PAINTED",
      "values": [
       "PLAY: a game, which needs an app over ENGINE"
      ]
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "spaceninjas.png",
+     "alt": "🥷 SpaceNinjas"
     }
    ]
   },
@@ -564,11 +666,27 @@
      "ref": "https://github.com/Mutilar/Voodoo"
     },
     {
+     "type": "image",
+     "src": "voodoo-menu.png",
+     "alt": "VooDoo menu screen"
+    },
+    {
+     "type": "image",
+     "src": "voodoo-final.png",
+     "alt": "VooDoo final boss"
+    },
+    {
      "type": "pair",
      "key": "NOT YET PAINTED",
      "values": [
       "PLAY: a game, which needs an app over ENGINE"
      ]
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "voodoo.png",
+     "alt": "✨ VooDoo"
     }
    ]
   },
@@ -611,6 +729,51 @@
     {
      "type": "text",
      "body": "The Idea\nA 4X-style space strategy game where you manage star systems, trade routes, and fleets across a procedurally generated galaxy. Enter orbit to buy and sell ships, send convoys to trade scrap and materials, hire employees and gather intel. Originally built in VB.NET with WinForms as a high-school project.\nHow It Works\nThe original 2014 build used VB.NET and WinForms: a procedural 10×10 tile grid of star systems with point-and-click navigation, reSOURCE management, and fleet command rendered entirely in GDI+. Each star system offered orbital docking (buy/sell ships, manage cargo), convoy routing (trade scrap, materials, and damaged ships between systems), and crew management (hire employees, find mechanics, gather gossip and trade information). The Unity port expanded the scope from 100 fixed tiles to thousands of procedurally generated stars, nebulae, and clusters, with galaxy-wide parameter tuning for the procedural engine: star density, cluster distribution, reSOURCE scarcity, and faction territories all configurable.\nThe Grind\nGalactic Conquest was the origin point. The procedural generation engine and the dream of coding-as-gameplay planted the seeds that grew into Iterate's interpreter and eventually BitNaughts. Development paused when the vision shifted; rather than building another space game, the real value was in morphing the project toward educational programming, filling the procedural universe with player-written code instead of scripted AI. The VB.NET prototype proved the concept; BitNaughts is where it landed."
+    },
+    {
+     "type": "GESTALT",
+     "VERB": "show",
+     "NOUN": "GAMES.GESTALT.json",
+     "ARGUMENT": [
+      "bitnaughts"
+     ]
+    },
+    {
+     "type": "image",
+     "id": "header",
+     "src": "galconq.png",
+     "alt": "🌌 GalConq"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "card-1.open",
+   "VERB": "show",
+   "NOUN": "GAMES.GESTALT.json",
+   "ARGUMENT": [
+    "galconq"
+   ],
+   "DATA": [
+    {
+     "type": "text",
+     "body": "🔍 Dive Deeper"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "FOOTER.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Cheers"
+    },
+    {
+     "type": "text",
+     "body": "🍻"
     }
    ]
   }

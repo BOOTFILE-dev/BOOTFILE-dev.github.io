@@ -10,9 +10,15 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ Mutilar/Marp",
-   "ref": "https://github.com/Mutilar/Marp"
+   "body": "[Mutilar/Marp](https://github.com/Mutilar/Marp)"
+  },
+  {
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-github.png",
+   "decorative": true
   },
   {
    "type": "image",
@@ -21,28 +27,76 @@
   },
   {
    "type": "text",
-   "body": "From retrofiting a **decades-old robot** with a **Modern Brain** via a **Raspberry Pi 5**... ...to reimagining the **Control Interface** via a **Valve Steamdeck**... ...bringing it to life with new **Eyes**, **Ears** & **Mouth**;"
+   "id": "intro-first",
+   "body": "From retrofiting a **decades-old robot** with a **[Modern Brain](MARP.GESTALT.json#marppi)** via a **Raspberry Pi 5**..."
   },
   {
    "type": "text",
-   "body": "MARP is a robotics test-bed that bridges my **FRC experience** with my design skills & aesthetic!"
-  },
-  {
-   "type": "GESTALT",
-   "VERB": "show",
-   "NOUN": "WORK.GESTALT.json"
+   "id": "intro-second",
+   "body": "...to reimagining the **[Control Interface](MARP.GESTALT.json#marpgamepad)** via a **Valve Steamdeck**..."
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "🖼 🎮 MARP U.X.",
+   "id": "intro-third",
+   "body": "...bringing it to life with new **Eyes**, **Ears** & **Mouth**;"
+  },
+  {
+   "type": "text",
+   "id": "intro-summary",
+   "body": "*MARP* is a robotics test-bed that bridges my **[FRC experience](WORK.GESTALT.json#redtierobotics)** with my design skills & aesthetic!"
+  },
+  {
+   "type": "image",
+   "id": "card-0",
+   "src": "marp.gif",
+   "alt": "MARP user interface demonstration",
    "ref": "https://mutilar.github.io/png/marp.gif"
   },
   {
    "type": "text",
+   "id": "card-0.label",
+   "style": "heading",
+   "body": "🎮 MARP U.X."
+  },
+  {
+   "type": "text",
+   "id": "card-0.year",
    "style": "caption",
-   "body": "🖼 🧮 MARP Diagrams",
+   "body": "2025"
+  },
+  {
+   "type": "image",
+   "id": "card-1",
+   "src": "marp-diagram.png",
+   "alt": "MARP wiring diagram",
    "ref": "https://mutilar.github.io/png/marp-diagram.png"
+  },
+  {
+   "type": "text",
+   "id": "card-1.label",
+   "style": "heading",
+   "body": "🧮 MARP Diagrams"
+  },
+  {
+   "type": "text",
+   "id": "card-1.year",
+   "style": "caption",
+   "body": "2025"
+  },
+  {
+   "type": "GESTALT",
+   "id": "card-1.open",
+   "VERB": "show",
+   "NOUN": "SURFACES.json",
+   "ARGUMENT": [
+    "diagram-marp"
+   ],
+   "DATA": [
+    {
+     "type": "text",
+     "body": "🔍 Dive Deeper"
+    }
+   ]
   },
   {
    "type": "code",
@@ -63,7 +117,7 @@
      "type": "pair",
      "key": "TITLE",
      "values": [
-      "🧠 Raspberry Pi 5"
+      "**🧠 Raspberry Pi 5**"
      ]
     },
     {
@@ -124,7 +178,7 @@
      "type": "pair",
      "key": "TITLE",
      "values": [
-      "🎮 Valve Steamdeck"
+      "**🎮 Valve Steamdeck**"
      ]
     },
     {
@@ -162,6 +216,22 @@
      "style": "caption",
      "body": "↗ GitHub",
      "ref": "https://github.com/Mutilar/MarpGamepad"
+    }
+   ]
+  },
+  {
+   "type": "GESTALT",
+   "id": "hint",
+   "VERB": "show",
+   "NOUN": "BITNAUGHTS.GESTALT.json",
+   "DATA": [
+    {
+     "type": "text",
+     "body": "BitNaughts"
+    },
+    {
+     "type": "text",
+     "body": "☄"
     }
    ]
   }

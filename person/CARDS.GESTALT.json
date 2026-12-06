@@ -23,7 +23,9 @@
       "⚫",
       "CMC 1",
       "🟠"
-     ]
+     ],
+     "id": "imperial_seal",
+     "ref": "https://mutilar.github.io/png/card_art/imperial_seal/art.png"
     },
     {
      "type": "pair",
@@ -33,7 +35,9 @@
       "⚫",
       "CMC 1",
       "🟠"
-     ]
+     ],
+     "id": "vampiric_tutor",
+     "ref": "https://mutilar.github.io/png/card_art/vampiric_tutor/art.png"
     },
     {
      "type": "pair",
@@ -43,7 +47,9 @@
       "⚫",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "reanimate",
+     "ref": "https://mutilar.github.io/png/card_art/reanimate/art.png"
     },
     {
      "type": "pair",
@@ -53,7 +59,9 @@
       "💎",
       "CMC 1",
       "🔵"
-     ]
+     ],
+     "id": "sol_ring",
+     "ref": "https://mutilar.github.io/png/card_art/sol_ring/art.png"
     },
     {
      "type": "pair",
@@ -63,7 +71,9 @@
       "⚫",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "damn",
+     "ref": "https://mutilar.github.io/png/card_art/damn/art.png"
     },
     {
      "type": "pair",
@@ -73,7 +83,9 @@
       "⚫",
       "CMC 2",
       "🟠"
-     ]
+     ],
+     "id": "demonic_tutor",
+     "ref": "https://mutilar.github.io/png/card_art/demonic_tutor/art.png"
     },
     {
      "type": "pair",
@@ -83,7 +95,9 @@
       "⚪",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "enlightened_tutor",
+     "ref": "https://mutilar.github.io/png/card_art/enlightened_tutor/art.png"
     },
     {
      "type": "pair",
@@ -93,7 +107,9 @@
       "⚪🔴⚫",
       "CMC 2",
       "⚪"
-     ]
+     ],
+     "id": "arcane_signet",
+     "ref": "https://mutilar.github.io/png/card_art/arcane_signet/art.png"
     },
     {
      "type": "pair",
@@ -103,7 +119,9 @@
       "⚪",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "sidequest_catch_a_fish",
+     "ref": "https://mutilar.github.io/png/card_art/sidequest_catch_a_fish/art.png"
     },
     {
      "type": "pair",
@@ -113,7 +131,9 @@
       "⚪",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "cooking_campsite",
+     "ref": "https://mutilar.github.io/png/card_art/cooking_campsite/art.png"
     },
     {
      "type": "pair",
@@ -123,7 +143,9 @@
       "⚪⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "anguished_unmaking",
+     "ref": "https://mutilar.github.io/png/card_art/anguished_unmaking/art.png"
     },
     {
      "type": "pair",
@@ -133,7 +155,9 @@
       "⚪",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "wedding_announcement",
+     "ref": "https://mutilar.github.io/png/card_art/wedding_announcement/art.png"
     },
     {
      "type": "pair",
@@ -143,7 +167,9 @@
       "⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "wedding_festivity",
+     "ref": "https://mutilar.github.io/png/card_art/wedding_festivity/art.png"
     },
     {
      "type": "pair",
@@ -153,7 +179,9 @@
       "💎",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "heralds_horn",
+     "ref": "https://mutilar.github.io/png/card_art/heralds_horn/art.png"
     },
     {
      "type": "pair",
@@ -163,7 +191,9 @@
       "⚫",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "victimize",
+     "ref": "https://mutilar.github.io/png/card_art/victimize/art.png"
     },
     {
      "type": "pair",
@@ -173,7 +203,9 @@
       "⚪🔴⚫",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "patchwork_banner",
+     "ref": "https://mutilar.github.io/png/card_art/patchwork_banner/art.png"
     },
     {
      "type": "pair",
@@ -183,7 +215,9 @@
       "⚪",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "anointed_procession",
+     "ref": "https://mutilar.github.io/png/card_art/anointed_procession/art.png"
     },
     {
      "type": "pair",
@@ -193,7 +227,9 @@
       "⚪",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "smothering_tithe",
+     "ref": "https://mutilar.github.io/png/card_art/smothering_tithe/art.png"
     },
     {
      "type": "pair",
@@ -203,7 +239,9 @@
       "⚪🔴⚫",
       "CMC 7",
       "🟡"
-     ]
+     ],
+     "id": "ruinous_ultimatum",
+     "ref": "https://mutilar.github.io/png/card_art/ruinous_ultimatum/art.png"
     },
     {
      "type": "pair",
@@ -213,7 +251,9 @@
       "💎",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "vanquishers_banner",
+     "ref": "https://mutilar.github.io/png/card_art/vanquishers_banner/art.png"
     },
     {
      "type": "pair",
@@ -223,7 +263,9 @@
       "⚪",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "dazzling_theater",
+     "ref": "https://mutilar.github.io/png/card_art/dazzling_theater/art.png"
     },
     {
      "type": "pair",
@@ -233,7 +275,9 @@
       "⚪",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "prop_room",
+     "ref": "https://mutilar.github.io/png/card_art/prop_room/art.png"
     },
     {
      "type": "pair",
@@ -243,7 +287,9 @@
       "⚪🔴⚫",
       "CMC 5",
       "🟠"
-     ]
+     ],
+     "id": "all_out_assault",
+     "ref": "https://mutilar.github.io/png/card_art/all_out_assault/art.png"
     },
     {
      "type": "pair",
@@ -253,7 +299,9 @@
       "🔴",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "falkenrath_gorger",
+     "ref": "https://mutilar.github.io/png/card_art/falkenrath_gorger/art.png"
     },
     {
      "type": "pair",
@@ -263,7 +311,9 @@
       "⚫",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "master_of_dark_rites",
+     "ref": "https://mutilar.github.io/png/card_art/master_of_dark_rites/art.png"
     },
     {
      "type": "pair",
@@ -273,7 +323,9 @@
       "⚫",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "knight_of_the_ebon_legion",
+     "ref": "https://mutilar.github.io/png/card_art/knight_of_the_ebon_legion/art.png"
     },
     {
      "type": "pair",
@@ -283,7 +335,9 @@
       "🔴⚫",
       "CMC 2",
       "🔵"
-     ]
+     ],
+     "id": "vampire_socialite",
+     "ref": "https://mutilar.github.io/png/card_art/vampire_socialite/art.png"
     },
     {
      "type": "pair",
@@ -293,7 +347,9 @@
       "⚫",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "cordial_vampire",
+     "ref": "https://mutilar.github.io/png/card_art/cordial_vampire/art.png"
     },
     {
      "type": "pair",
@@ -303,7 +359,9 @@
       "⚪",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "charismatic_conqueror",
+     "ref": "https://mutilar.github.io/png/card_art/charismatic_conqueror/art.png"
     },
     {
      "type": "pair",
@@ -313,7 +371,9 @@
       "⚪⚫",
       "CMC 2",
       "🔵"
-     ]
+     ],
+     "id": "legion_lieutenant",
+     "ref": "https://mutilar.github.io/png/card_art/legion_lieutenant/art.png"
     },
     {
      "type": "pair",
@@ -323,7 +383,9 @@
       "⚪",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "welcoming_vampire",
+     "ref": "https://mutilar.github.io/png/card_art/welcoming_vampire/art.png"
     },
     {
      "type": "pair",
@@ -333,7 +395,9 @@
       "🔴",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "rakish_heir",
+     "ref": "https://mutilar.github.io/png/card_art/rakish_heir/art.png"
     },
     {
      "type": "pair",
@@ -343,7 +407,9 @@
       "⚪",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "mavren_fein_dusk_apostle",
+     "ref": "https://mutilar.github.io/png/card_art/mavren_fein_dusk_apostle/art.png"
     },
     {
      "type": "pair",
@@ -353,7 +419,9 @@
       "🔴⚫",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "stromkirk_captain",
+     "ref": "https://mutilar.github.io/png/card_art/stromkirk_captain/art.png"
     },
     {
      "type": "pair",
@@ -363,7 +431,9 @@
       "🔴",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "laurine_the_diversion",
+     "ref": "https://mutilar.github.io/png/card_art/laurine_the_diversion/art.png"
     },
     {
      "type": "pair",
@@ -373,7 +443,9 @@
       "⚫🔴",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "blood_crypt",
+     "ref": "https://mutilar.github.io/png/card_art/blood_crypt/art.png"
     },
     {
      "type": "pair",
@@ -383,7 +455,9 @@
       "⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "vito_thorn_of_the_dusk_rose",
+     "ref": "https://mutilar.github.io/png/card_art/vito_thorn_of_the_dusk_rose/art.png"
     },
     {
      "type": "pair",
@@ -393,7 +467,9 @@
       "⚫",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "markov_baron",
+     "ref": "https://mutilar.github.io/png/card_art/markov_baron/art.png"
     },
     {
      "type": "pair",
@@ -403,7 +479,9 @@
       "⚪⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "edgar_charmed_groom",
+     "ref": "https://mutilar.github.io/png/card_art/edgar_charmed_groom/art.png"
     },
     {
      "type": "pair",
@@ -413,7 +491,9 @@
       "⚪⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "edgar_markovs_coffin",
+     "ref": "https://mutilar.github.io/png/card_art/edgar_markovs_coffin/art.png"
     },
     {
      "type": "pair",
@@ -423,7 +503,9 @@
       "⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "kamber_the_plunderer",
+     "ref": "https://mutilar.github.io/png/card_art/kamber_the_plunderer/art.png"
     },
     {
      "type": "pair",
@@ -433,7 +515,9 @@
       "⚪⚫",
       "CMC 4",
       "🔵"
-     ]
+     ],
+     "id": "baron_bertram_graywater",
+     "ref": "https://mutilar.github.io/png/card_art/baron_bertram_graywater/art.png"
     },
     {
      "type": "pair",
@@ -443,7 +527,9 @@
       "⚪🔴⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "olivia_opulent_outlaw",
+     "ref": "https://mutilar.github.io/png/card_art/olivia_opulent_outlaw/art.png"
     },
     {
      "type": "pair",
@@ -453,7 +539,9 @@
       "⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "sanctum_seeker",
+     "ref": "https://mutilar.github.io/png/card_art/sanctum_seeker/art.png"
     },
     {
      "type": "pair",
@@ -463,7 +551,9 @@
       "🔴⚫",
       "CMC 6",
       "🟠"
-     ]
+     ],
+     "id": "olivia_crimson_bride",
+     "ref": "https://mutilar.github.io/png/card_art/olivia_crimson_bride/art.png"
     },
     {
      "type": "pair",
@@ -473,7 +563,9 @@
       "⚫",
       "CMC 5",
       "🟠"
-     ]
+     ],
+     "id": "aclazotz_deepest_betrayal",
+     "ref": "https://mutilar.github.io/png/card_art/aclazotz_deepest_betrayal/art.png"
     },
     {
      "type": "pair",
@@ -483,7 +575,9 @@
       "⚫",
       "CMC 0",
       "🟠"
-     ]
+     ],
+     "id": "temple_of_the_dead",
+     "ref": "https://mutilar.github.io/png/card_art/temple_of_the_dead/art.png"
     },
     {
      "type": "pair",
@@ -493,7 +587,9 @@
       "⚪",
       "CMC 6",
       "🟠"
-     ]
+     ],
+     "id": "ojer_taq_deepest_foundation",
+     "ref": "https://mutilar.github.io/png/card_art/ojer_taq_deepest_foundation/art.png"
     },
     {
      "type": "pair",
@@ -503,7 +599,9 @@
       "⚪",
       "CMC 0",
       "🟠"
-     ]
+     ],
+     "id": "temple_of_civilization",
+     "ref": "https://mutilar.github.io/png/card_art/temple_of_civilization/art.png"
     },
     {
      "type": "pair",
@@ -513,7 +611,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "godless_shrine",
+     "ref": "https://mutilar.github.io/png/card_art/godless_shrine/art.png"
     },
     {
      "type": "pair",
@@ -523,7 +623,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "shadowy_backstreet",
+     "ref": "https://mutilar.github.io/png/card_art/shadowy_backstreet/art.png"
     },
     {
      "type": "pair",
@@ -533,7 +635,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "⚪"
-     ]
+     ],
+     "id": "path_of_ancestry",
+     "ref": "https://mutilar.github.io/png/card_art/path_of_ancestry/art.png"
     },
     {
      "type": "pair",
@@ -543,7 +647,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "⚪"
-     ]
+     ],
+     "id": "command_tower",
+     "ref": "https://mutilar.github.io/png/card_art/command_tower/art.png"
     },
     {
      "type": "pair",
@@ -553,7 +659,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "savai_triome",
+     "ref": "https://mutilar.github.io/png/card_art/savai_triome/art.png"
     },
     {
      "type": "pair",
@@ -563,7 +671,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "marsh_flats",
+     "ref": "https://mutilar.github.io/png/card_art/marsh_flats/art.png"
     },
     {
      "type": "pair",
@@ -573,7 +683,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "shattered_sanctum",
+     "ref": "https://mutilar.github.io/png/card_art/shattered_sanctum/art.png"
     },
     {
      "type": "pair",
@@ -583,7 +695,9 @@
       "⚫🔴",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "raucous_theater",
+     "ref": "https://mutilar.github.io/png/card_art/raucous_theater/art.png"
     },
     {
      "type": "pair",
@@ -593,7 +707,9 @@
       "⚫🔴",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "bloodstained_mire",
+     "ref": "https://mutilar.github.io/png/card_art/bloodstained_mire/art.png"
     },
     {
      "type": "pair",
@@ -603,7 +719,9 @@
       "🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "elegant_parlor",
+     "ref": "https://mutilar.github.io/png/card_art/elegant_parlor/art.png"
     },
     {
      "type": "pair",
@@ -613,7 +731,9 @@
       "🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "arid_mesa",
+     "ref": "https://mutilar.github.io/png/card_art/arid_mesa/art.png"
     },
     {
      "type": "pair",
@@ -623,7 +743,9 @@
       "🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "sacred_foundry",
+     "ref": "https://mutilar.github.io/png/card_art/sacred_foundry/art.png"
     },
     {
      "type": "pair",
@@ -633,7 +755,9 @@
       "⚫🔴",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "haunted_ridge",
+     "ref": "https://mutilar.github.io/png/card_art/haunted_ridge/art.png"
     },
     {
      "type": "pair",
@@ -643,7 +767,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "voldaren_estate",
+     "ref": "https://mutilar.github.io/png/card_art/voldaren_estate/art.png"
     },
     {
      "type": "pair",
@@ -653,7 +779,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "secluded_courtyard",
+     "ref": "https://mutilar.github.io/png/card_art/secluded_courtyard/art.png"
     },
     {
      "type": "pair",
@@ -663,7 +791,9 @@
       "🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "sundown_pass",
+     "ref": "https://mutilar.github.io/png/card_art/sundown_pass/art.png"
     },
     {
      "type": "pair",
@@ -673,7 +803,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "vault_of_the_archangel",
+     "ref": "https://mutilar.github.io/png/card_art/vault_of_the_archangel/art.png"
     },
     {
      "type": "pair",
@@ -683,7 +815,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "takenuma_abandoned_mire",
+     "ref": "https://mutilar.github.io/png/card_art/takenuma_abandoned_mire/art.png"
     },
     {
      "type": "pair",
@@ -693,7 +827,9 @@
       "🔴⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "anje_maid_of_dishonor",
+     "ref": "https://mutilar.github.io/png/card_art/anje_maid_of_dishonor/art.png"
     },
     {
      "type": "pair",
@@ -703,7 +839,9 @@
       "⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "bloodletter_of_aclazotz",
+     "ref": "https://mutilar.github.io/png/card_art/bloodletter_of_aclazotz/art.png"
     },
     {
      "type": "pair",
@@ -713,7 +851,9 @@
       "⚫",
       "CMC 5",
       "🟠"
-     ]
+     ],
+     "id": "bloodthirsty_conqueror",
+     "ref": "https://mutilar.github.io/png/card_art/bloodthirsty_conqueror/art.png"
     },
     {
      "type": "pair",
@@ -723,7 +863,9 @@
       "💎",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "roaming_throne",
+     "ref": "https://mutilar.github.io/png/card_art/roaming_throne/art.png"
     },
     {
      "type": "pair",
@@ -733,7 +875,9 @@
       "⚪🔴⚫",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "crackling_doom",
+     "ref": "https://mutilar.github.io/png/card_art/crackling_doom/art.png"
     },
     {
      "type": "pair",
@@ -743,7 +887,9 @@
       "⚪",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "march_of_the_canonized",
+     "ref": "https://mutilar.github.io/png/card_art/march_of_the_canonized/art.png"
     },
     {
      "type": "pair",
@@ -753,7 +899,9 @@
       "⚪",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "forerunner_of_the_legion",
+     "ref": "https://mutilar.github.io/png/card_art/forerunner_of_the_legion/art.png"
     },
     {
      "type": "pair",
@@ -763,7 +911,9 @@
       "⚪",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "akromas_will",
+     "ref": "https://mutilar.github.io/png/card_art/akromas_will/art.png"
     },
     {
      "type": "pair",
@@ -773,7 +923,9 @@
       "🔴⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "florian_voldaren_scion",
+     "ref": "https://mutilar.github.io/png/card_art/florian_voldaren_scion/art.png"
     },
     {
      "type": "pair",
@@ -783,7 +935,9 @@
       "⚫",
       "CMC 1",
       "🔵"
-     ]
+     ],
+     "id": "malakir_rebirth",
+     "ref": "https://mutilar.github.io/png/card_art/malakir_rebirth/art.png"
     },
     {
      "type": "pair",
@@ -793,7 +947,9 @@
       "⚫",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "malakir_mire",
+     "ref": "https://mutilar.github.io/png/card_art/malakir_mire/art.png"
     },
     {
      "type": "pair",
@@ -803,7 +959,9 @@
       "⚫",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "tarrians_journal",
+     "ref": "https://mutilar.github.io/png/card_art/tarrians_journal/art.png"
     },
     {
      "type": "pair",
@@ -813,7 +971,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "the_tomb_of_aclazotz",
+     "ref": "https://mutilar.github.io/png/card_art/the_tomb_of_aclazotz/art.png"
     },
     {
      "type": "pair",
@@ -823,7 +983,9 @@
       "⚫",
       "CMC 1",
       "🔵"
-     ]
+     ],
+     "id": "phyrexian_reclamation",
+     "ref": "https://mutilar.github.io/png/card_art/phyrexian_reclamation/art.png"
     },
     {
      "type": "pair",
@@ -833,7 +995,9 @@
       "💎",
       "CMC 2",
       "⚪"
-     ]
+     ],
+     "id": "thought_vessel",
+     "ref": "https://mutilar.github.io/png/card_art/thought_vessel/art.png"
     },
     {
      "type": "pair",
@@ -843,7 +1007,9 @@
       "⚫",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "champion_of_dusk",
+     "ref": "https://mutilar.github.io/png/card_art/champion_of_dusk/art.png"
     },
     {
      "type": "pair",
@@ -853,7 +1019,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "vault_of_champions",
+     "ref": "https://mutilar.github.io/png/card_art/vault_of_champions/art.png"
     },
     {
      "type": "pair",
@@ -863,7 +1031,9 @@
       "⚪⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "elenda_saint_of_dusk",
+     "ref": "https://mutilar.github.io/png/card_art/elenda_saint_of_dusk/art.png"
     },
     {
      "type": "pair",
@@ -873,7 +1043,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "blightstep_pathway",
+     "ref": "https://mutilar.github.io/png/card_art/blightstep_pathway/art.png"
     },
     {
      "type": "pair",
@@ -883,7 +1055,9 @@
       "🔴",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "searstep_pathway",
+     "ref": "https://mutilar.github.io/png/card_art/searstep_pathway/art.png"
     },
     {
      "type": "pair",
@@ -893,7 +1067,9 @@
       "🔴",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "needleverge_pathway",
+     "ref": "https://mutilar.github.io/png/card_art/needleverge_pathway/art.png"
     },
     {
      "type": "pair",
@@ -903,7 +1079,9 @@
       "⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "pillarverge_pathway",
+     "ref": "https://mutilar.github.io/png/card_art/pillarverge_pathway/art.png"
     },
     {
      "type": "pair",
@@ -913,7 +1091,9 @@
       "⚪",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "we_ride_at_dawn",
+     "ref": "https://mutilar.github.io/png/card_art/we_ride_at_dawn/art.png"
     },
     {
      "type": "pair",
@@ -923,7 +1103,9 @@
       "⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "brightclimb_pathway",
+     "ref": "https://mutilar.github.io/png/card_art/brightclimb_pathway/art.png"
     },
     {
      "type": "pair",
@@ -933,7 +1115,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "grimclimb_pathway",
+     "ref": "https://mutilar.github.io/png/card_art/grimclimb_pathway/art.png"
     },
     {
      "type": "pair",
@@ -943,7 +1127,9 @@
       "⚪🔴⚫",
       "CMC 6",
       "🟠"
-     ]
+     ],
+     "id": "edgar_markov",
+     "ref": "https://mutilar.github.io/png/card_art/edgar_markov/art.png"
     },
     {
      "type": "pair",
@@ -953,7 +1139,9 @@
       "⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "black_market_connections",
+     "ref": "https://mutilar.github.io/png/card_art/black_market_connections/art.png"
     },
     {
      "type": "pair",
@@ -963,7 +1151,9 @@
       "💎",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "detection_tower",
+     "ref": "https://mutilar.github.io/png/card_art/detection_tower/art.png"
     },
     {
      "type": "pair",
@@ -973,7 +1163,9 @@
       "⚪⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "vito_fanatic_of_aclazotz",
+     "ref": "https://mutilar.github.io/png/card_art/vito_fanatic_of_aclazotz/art.png"
     },
     {
      "type": "pair",
@@ -983,7 +1175,9 @@
       "⚪⚫",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "life_insurance",
+     "ref": "https://mutilar.github.io/png/card_art/life_insurance/art.png"
     },
     {
      "type": "pair",
@@ -993,7 +1187,9 @@
       "⚫",
       "CMC 2",
       "🔵"
-     ]
+     ],
+     "id": "blood_artist",
+     "ref": "https://mutilar.github.io/png/card_art/blood_artist/art.png"
     },
     {
      "type": "pair",
@@ -1003,7 +1199,9 @@
       "⚫",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "exquisite_blood",
+     "ref": "https://mutilar.github.io/png/card_art/exquisite_blood/art.png"
     },
     {
      "type": "pair",
@@ -1013,7 +1211,9 @@
       "⚫",
       "CMC 3",
       "🟠"
-     ]
+     ],
+     "id": "drana_liberator_of_malakir",
+     "ref": "https://mutilar.github.io/png/card_art/drana_liberator_of_malakir/art.png"
     },
     {
      "type": "pair",
@@ -1023,7 +1223,9 @@
       "🔴",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "honeymoon_hearse",
+     "ref": "https://mutilar.github.io/png/card_art/honeymoon_hearse/art.png"
     },
     {
      "type": "pair",
@@ -1033,7 +1235,9 @@
       "⚫🔴",
       "CMC 0",
       "⚪"
-     ]
+     ],
+     "id": "rakdos_guildgate",
+     "ref": "https://mutilar.github.io/png/card_art/rakdos_guildgate/art.png"
     },
     {
      "type": "pair",
@@ -1043,7 +1247,9 @@
       "💎",
       "CMC 0",
       "🟠"
-     ]
+     ],
+     "id": "mazes_end",
+     "ref": "https://mutilar.github.io/png/card_art/mazes_end/art.png"
     },
     {
      "type": "pair",
@@ -1053,7 +1259,9 @@
       "🔴⚪",
       "CMC 0",
       "⚪"
-     ]
+     ],
+     "id": "boros_guildgate",
+     "ref": "https://mutilar.github.io/png/card_art/boros_guildgate/art.png"
     },
     {
      "type": "pair",
@@ -1063,7 +1271,9 @@
       "⚫⚪",
       "CMC 0",
       "⚪"
-     ]
+     ],
+     "id": "orzhov_guildgate",
+     "ref": "https://mutilar.github.io/png/card_art/orzhov_guildgate/art.png"
     },
     {
      "type": "pair",
@@ -1073,7 +1283,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "castle_locthwain",
+     "ref": "https://mutilar.github.io/png/card_art/castle_locthwain/art.png"
     },
     {
      "type": "pair",
@@ -1083,7 +1295,9 @@
       "⚫",
       "CMC 2",
       "🟠"
-     ]
+     ],
+     "id": "the_meathook_massacre",
+     "ref": "https://mutilar.github.io/png/card_art/the_meathook_massacre/art.png"
     },
     {
      "type": "pair",
@@ -1093,7 +1307,9 @@
       "⚫🔴",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "luxury_suite",
+     "ref": "https://mutilar.github.io/png/card_art/luxury_suite/art.png"
     },
     {
      "type": "pair",
@@ -1103,7 +1319,9 @@
       "💎",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "seal_of_the_guildpact",
+     "ref": "https://mutilar.github.io/png/card_art/seal_of_the_guildpact/art.png"
     },
     {
      "type": "pair",
@@ -1113,7 +1331,9 @@
       "⚫",
       "CMC 2",
       "🔵"
-     ]
+     ],
+     "id": "heirloom_mirror",
+     "ref": "https://mutilar.github.io/png/card_art/heirloom_mirror/art.png"
     },
     {
      "type": "pair",
@@ -1123,7 +1343,9 @@
       "⚫",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "inherited_fiend",
+     "ref": "https://mutilar.github.io/png/card_art/inherited_fiend/art.png"
     },
     {
      "type": "pair",
@@ -1133,7 +1355,9 @@
       "⚪🔴⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "white_lotus_tile",
+     "ref": "https://mutilar.github.io/png/card_art/white_lotus_tile/art.png"
     },
     {
      "type": "pair",
@@ -1143,7 +1367,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "urborg_tomb_of_yawgmoth",
+     "ref": "https://mutilar.github.io/png/card_art/urborg_tomb_of_yawgmoth/art.png"
     }
    ]
   },
@@ -1162,7 +1388,9 @@
       "⚫",
       "CMC 1",
       "🟠"
-     ]
+     ],
+     "id": "imperial_seal",
+     "ref": "https://mutilar.github.io/png/card_art/imperial_seal/art.png"
     },
     {
      "type": "pair",
@@ -1172,7 +1400,9 @@
       "⚫",
       "CMC 1",
       "🟠"
-     ]
+     ],
+     "id": "vampiric_tutor",
+     "ref": "https://mutilar.github.io/png/card_art/vampiric_tutor/art.png"
     },
     {
      "type": "pair",
@@ -1182,7 +1412,9 @@
       "⚫",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "reanimate",
+     "ref": "https://mutilar.github.io/png/card_art/reanimate/art.png"
     },
     {
      "type": "pair",
@@ -1192,7 +1424,9 @@
       "💎",
       "CMC 1",
       "🔵"
-     ]
+     ],
+     "id": "sol_ring",
+     "ref": "https://mutilar.github.io/png/card_art/sol_ring/art.png"
     },
     {
      "type": "pair",
@@ -1202,7 +1436,9 @@
       "⚫",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "damn",
+     "ref": "https://mutilar.github.io/png/card_art/damn/art.png"
     },
     {
      "type": "pair",
@@ -1212,7 +1448,9 @@
       "⚫",
       "CMC 2",
       "🟠"
-     ]
+     ],
+     "id": "demonic_tutor",
+     "ref": "https://mutilar.github.io/png/card_art/demonic_tutor/art.png"
     },
     {
      "type": "pair",
@@ -1222,7 +1460,9 @@
       "⚪",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "enlightened_tutor",
+     "ref": "https://mutilar.github.io/png/card_art/enlightened_tutor/art.png"
     },
     {
      "type": "pair",
@@ -1232,7 +1472,9 @@
       "⚪🔴⚫",
       "CMC 2",
       "⚪"
-     ]
+     ],
+     "id": "arcane_signet",
+     "ref": "https://mutilar.github.io/png/card_art/arcane_signet/art.png"
     },
     {
      "type": "pair",
@@ -1242,7 +1484,9 @@
       "⚪⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "anguished_unmaking",
+     "ref": "https://mutilar.github.io/png/card_art/anguished_unmaking/art.png"
     },
     {
      "type": "pair",
@@ -1252,7 +1496,9 @@
       "⚫",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "victimize",
+     "ref": "https://mutilar.github.io/png/card_art/victimize/art.png"
     },
     {
      "type": "pair",
@@ -1262,7 +1508,9 @@
       "⚫",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "master_of_dark_rites",
+     "ref": "https://mutilar.github.io/png/card_art/master_of_dark_rites/art.png"
     },
     {
      "type": "pair",
@@ -1272,7 +1520,9 @@
       "⚫",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "knight_of_the_ebon_legion",
+     "ref": "https://mutilar.github.io/png/card_art/knight_of_the_ebon_legion/art.png"
     },
     {
      "type": "pair",
@@ -1282,7 +1532,9 @@
       "⚫",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "cordial_vampire",
+     "ref": "https://mutilar.github.io/png/card_art/cordial_vampire/art.png"
     },
     {
      "type": "pair",
@@ -1292,7 +1544,9 @@
       "⚪",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "charismatic_conqueror",
+     "ref": "https://mutilar.github.io/png/card_art/charismatic_conqueror/art.png"
     },
     {
      "type": "pair",
@@ -1302,7 +1556,9 @@
       "⚪⚫",
       "CMC 2",
       "🔵"
-     ]
+     ],
+     "id": "legion_lieutenant",
+     "ref": "https://mutilar.github.io/png/card_art/legion_lieutenant/art.png"
     },
     {
      "type": "pair",
@@ -1312,7 +1568,9 @@
       "⚪",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "mavren_fein_dusk_apostle",
+     "ref": "https://mutilar.github.io/png/card_art/mavren_fein_dusk_apostle/art.png"
     },
     {
      "type": "pair",
@@ -1322,7 +1580,9 @@
       "⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "vito_thorn_of_the_dusk_rose",
+     "ref": "https://mutilar.github.io/png/card_art/vito_thorn_of_the_dusk_rose/art.png"
     },
     {
      "type": "pair",
@@ -1332,7 +1592,9 @@
       "⚪⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "edgar_charmed_groom",
+     "ref": "https://mutilar.github.io/png/card_art/edgar_charmed_groom/art.png"
     },
     {
      "type": "pair",
@@ -1342,7 +1604,9 @@
       "⚪⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "edgar_markovs_coffin",
+     "ref": "https://mutilar.github.io/png/card_art/edgar_markovs_coffin/art.png"
     },
     {
      "type": "pair",
@@ -1352,7 +1616,9 @@
       "⚪⚫",
       "CMC 4",
       "🔵"
-     ]
+     ],
+     "id": "baron_bertram_graywater",
+     "ref": "https://mutilar.github.io/png/card_art/baron_bertram_graywater/art.png"
     },
     {
      "type": "pair",
@@ -1362,7 +1628,9 @@
       "⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "sanctum_seeker",
+     "ref": "https://mutilar.github.io/png/card_art/sanctum_seeker/art.png"
     },
     {
      "type": "pair",
@@ -1372,7 +1640,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "godless_shrine",
+     "ref": "https://mutilar.github.io/png/card_art/godless_shrine/art.png"
     },
     {
      "type": "pair",
@@ -1382,7 +1652,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "shadowy_backstreet",
+     "ref": "https://mutilar.github.io/png/card_art/shadowy_backstreet/art.png"
     },
     {
      "type": "pair",
@@ -1392,7 +1664,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "⚪"
-     ]
+     ],
+     "id": "path_of_ancestry",
+     "ref": "https://mutilar.github.io/png/card_art/path_of_ancestry/art.png"
     },
     {
      "type": "pair",
@@ -1402,7 +1676,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "⚪"
-     ]
+     ],
+     "id": "command_tower",
+     "ref": "https://mutilar.github.io/png/card_art/command_tower/art.png"
     },
     {
      "type": "pair",
@@ -1412,7 +1688,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "marsh_flats",
+     "ref": "https://mutilar.github.io/png/card_art/marsh_flats/art.png"
     },
     {
      "type": "pair",
@@ -1422,7 +1700,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "shattered_sanctum",
+     "ref": "https://mutilar.github.io/png/card_art/shattered_sanctum/art.png"
     },
     {
      "type": "pair",
@@ -1432,7 +1712,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "secluded_courtyard",
+     "ref": "https://mutilar.github.io/png/card_art/secluded_courtyard/art.png"
     },
     {
      "type": "pair",
@@ -1442,7 +1724,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "vault_of_the_archangel",
+     "ref": "https://mutilar.github.io/png/card_art/vault_of_the_archangel/art.png"
     },
     {
      "type": "pair",
@@ -1452,7 +1736,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "takenuma_abandoned_mire",
+     "ref": "https://mutilar.github.io/png/card_art/takenuma_abandoned_mire/art.png"
     },
     {
      "type": "pair",
@@ -1462,7 +1748,9 @@
       "⚪",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "march_of_the_canonized",
+     "ref": "https://mutilar.github.io/png/card_art/march_of_the_canonized/art.png"
     },
     {
      "type": "pair",
@@ -1472,7 +1760,9 @@
       "⚫",
       "CMC 1",
       "🔵"
-     ]
+     ],
+     "id": "malakir_rebirth",
+     "ref": "https://mutilar.github.io/png/card_art/malakir_rebirth/art.png"
     },
     {
      "type": "pair",
@@ -1482,7 +1772,9 @@
       "⚫",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "malakir_mire",
+     "ref": "https://mutilar.github.io/png/card_art/malakir_mire/art.png"
     },
     {
      "type": "pair",
@@ -1492,7 +1784,9 @@
       "⚫",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "tarrians_journal",
+     "ref": "https://mutilar.github.io/png/card_art/tarrians_journal/art.png"
     },
     {
      "type": "pair",
@@ -1502,7 +1796,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "the_tomb_of_aclazotz",
+     "ref": "https://mutilar.github.io/png/card_art/the_tomb_of_aclazotz/art.png"
     },
     {
      "type": "pair",
@@ -1512,7 +1808,9 @@
       "💎",
       "CMC 2",
       "⚪"
-     ]
+     ],
+     "id": "thought_vessel",
+     "ref": "https://mutilar.github.io/png/card_art/thought_vessel/art.png"
     },
     {
      "type": "pair",
@@ -1522,7 +1820,9 @@
       "⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "brightclimb_pathway",
+     "ref": "https://mutilar.github.io/png/card_art/brightclimb_pathway/art.png"
     },
     {
      "type": "pair",
@@ -1532,7 +1832,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "grimclimb_pathway",
+     "ref": "https://mutilar.github.io/png/card_art/grimclimb_pathway/art.png"
     },
     {
      "type": "pair",
@@ -1542,7 +1844,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "castle_locthwain",
+     "ref": "https://mutilar.github.io/png/card_art/castle_locthwain/art.png"
     },
     {
      "type": "pair",
@@ -1552,7 +1856,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "urborg_tomb_of_yawgmoth",
+     "ref": "https://mutilar.github.io/png/card_art/urborg_tomb_of_yawgmoth/art.png"
     },
     {
      "type": "pair",
@@ -1562,7 +1868,9 @@
       "⚫",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "thoughtseize",
+     "ref": "https://mutilar.github.io/png/card_art/thoughtseize/art.png"
     },
     {
      "type": "pair",
@@ -1572,7 +1880,9 @@
       "⚫",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "entomb",
+     "ref": "https://mutilar.github.io/png/card_art/entomb/art.png"
     },
     {
      "type": "pair",
@@ -1582,7 +1892,9 @@
       "⚪",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "legions_landing",
+     "ref": "https://mutilar.github.io/png/card_art/legions_landing/art.png"
     },
     {
      "type": "pair",
@@ -1592,7 +1904,9 @@
       "⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "adanto_the_first_fort",
+     "ref": "https://mutilar.github.io/png/card_art/adanto_the_first_fort/art.png"
     },
     {
      "type": "pair",
@@ -1602,7 +1916,9 @@
       "💎",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "pyre_of_heroes",
+     "ref": "https://mutilar.github.io/png/card_art/pyre_of_heroes/art.png"
     },
     {
      "type": "pair",
@@ -1612,7 +1928,9 @@
       "⚪⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "profane_procession",
+     "ref": "https://mutilar.github.io/png/card_art/profane_procession/art.png"
     },
     {
      "type": "pair",
@@ -1622,7 +1940,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "tomb_of_the_dusk_rose",
+     "ref": "https://mutilar.github.io/png/card_art/tomb_of_the_dusk_rose/art.png"
     },
     {
      "type": "pair",
@@ -1632,7 +1952,9 @@
       "⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "meathook_massacre_ii",
+     "ref": "https://mutilar.github.io/png/card_art/meathook_massacre_ii/art.png"
     },
     {
      "type": "pair",
@@ -1642,7 +1964,9 @@
       "⚫",
       "CMC 1",
       "🔵"
-     ]
+     ],
+     "id": "indulgent_aristocrat",
+     "ref": "https://mutilar.github.io/png/card_art/indulgent_aristocrat/art.png"
     },
     {
      "type": "pair",
@@ -1652,7 +1976,9 @@
       "⚫",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "bloodghast",
+     "ref": "https://mutilar.github.io/png/card_art/bloodghast/art.png"
     },
     {
      "type": "pair",
@@ -1662,7 +1988,9 @@
       "⚫",
       "CMC 3",
       "🟠"
-     ]
+     ],
+     "id": "sorin_imperious_bloodlord",
+     "ref": "https://mutilar.github.io/png/card_art/sorin_imperious_bloodlord/art.png"
     },
     {
      "type": "pair",
@@ -1672,7 +2000,9 @@
       "⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "preacher_of_the_schism",
+     "ref": "https://mutilar.github.io/png/card_art/preacher_of_the_schism/art.png"
     },
     {
      "type": "pair",
@@ -1682,7 +2012,9 @@
       "⚪⚫",
       "CMC 3",
       "🔵"
-     ]
+     ],
+     "id": "ruthless_lawbringer",
+     "ref": "https://mutilar.github.io/png/card_art/ruthless_lawbringer/art.png"
     },
     {
      "type": "pair",
@@ -1692,7 +2024,9 @@
       "⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "twilight_prophet",
+     "ref": "https://mutilar.github.io/png/card_art/twilight_prophet/art.png"
     },
     {
      "type": "pair",
@@ -1702,7 +2036,9 @@
       "⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "bloodline_keeper",
+     "ref": "https://mutilar.github.io/png/card_art/bloodline_keeper/art.png"
     },
     {
      "type": "pair",
@@ -1712,7 +2048,9 @@
       "⚫",
       "CMC 0",
       "🟠"
-     ]
+     ],
+     "id": "lord_of_lineage",
+     "ref": "https://mutilar.github.io/png/card_art/lord_of_lineage/art.png"
     },
     {
      "type": "pair",
@@ -1722,7 +2060,9 @@
       "⚪⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "elenda_the_dusk_rose",
+     "ref": "https://mutilar.github.io/png/card_art/elenda_the_dusk_rose/art.png"
     },
     {
      "type": "pair",
@@ -1732,7 +2072,9 @@
       "⚪⚫",
       "CMC 5",
       "🟠"
-     ]
+     ],
+     "id": "carmen_cruel_skymarcher",
+     "ref": "https://mutilar.github.io/png/card_art/carmen_cruel_skymarcher/art.png"
     },
     {
      "type": "pair",
@@ -1742,7 +2084,9 @@
       "⚫",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "queens_bay_paladin",
+     "ref": "https://mutilar.github.io/png/card_art/queens_bay_paladin/art.png"
     },
     {
      "type": "pair",
@@ -1752,7 +2096,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "🟠"
-     ]
+     ],
+     "id": "cavern_of_souls",
+     "ref": "https://mutilar.github.io/png/card_art/cavern_of_souls/art.png"
     },
     {
      "type": "pair",
@@ -1762,7 +2108,9 @@
       "⚫",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "anowon_the_ruin_sage",
+     "ref": "https://mutilar.github.io/png/card_art/anowon_the_ruin_sage/art.png"
     },
     {
      "type": "pair",
@@ -1772,7 +2120,9 @@
       "⚫",
       "CMC 7",
       "🟡"
-     ]
+     ],
+     "id": "butcher_of_malakir",
+     "ref": "https://mutilar.github.io/png/card_art/butcher_of_malakir/art.png"
     },
     {
      "type": "pair",
@@ -1782,7 +2132,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "three_tree_city",
+     "ref": "https://mutilar.github.io/png/card_art/three_tree_city/art.png"
     },
     {
      "type": "pair",
@@ -1792,7 +2144,9 @@
       "⚫⚪",
       "CMC 0",
       "⚪"
-     ]
+     ],
+     "id": "sunlit_marsh",
+     "ref": "https://mutilar.github.io/png/card_art/sunlit_marsh/art.png"
     },
     {
      "type": "pair",
@@ -1802,7 +2156,9 @@
       "💎",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "urzas_cave",
+     "ref": "https://mutilar.github.io/png/card_art/urzas_cave/art.png"
     },
     {
      "type": "pair",
@@ -1812,7 +2168,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "bleachbone_verge",
+     "ref": "https://mutilar.github.io/png/card_art/bleachbone_verge/art.png"
     },
     {
      "type": "pair",
@@ -1822,7 +2180,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "temple_of_silence",
+     "ref": "https://mutilar.github.io/png/card_art/temple_of_silence/art.png"
     },
     {
      "type": "pair",
@@ -1832,7 +2192,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "caves_of_koilos",
+     "ref": "https://mutilar.github.io/png/card_art/caves_of_koilos/art.png"
     },
     {
      "type": "pair",
@@ -1842,7 +2204,9 @@
       "⚫⚪",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "tainted_field",
+     "ref": "https://mutilar.github.io/png/card_art/tainted_field/art.png"
     },
     {
      "type": "pair",
@@ -1852,7 +2216,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "isolated_chapel",
+     "ref": "https://mutilar.github.io/png/card_art/isolated_chapel/art.png"
     },
     {
      "type": "pair",
@@ -1862,7 +2228,9 @@
       "⚫",
       "CMC 0",
       "🟠"
-     ]
+     ],
+     "id": "phyrexian_tower",
+     "ref": "https://mutilar.github.io/png/card_art/phyrexian_tower/art.png"
     },
     {
      "type": "pair",
@@ -1872,7 +2240,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "concealed_courtyard",
+     "ref": "https://mutilar.github.io/png/card_art/concealed_courtyard/art.png"
     },
     {
      "type": "pair",
@@ -1882,7 +2252,9 @@
       "💎",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "thespians_stage",
+     "ref": "https://mutilar.github.io/png/card_art/thespians_stage/art.png"
     },
     {
      "type": "pair",
@@ -1892,7 +2264,9 @@
       "⚫",
       "CMC 1",
       "⚪"
-     ]
+     ],
+     "id": "dark_ritual",
+     "ref": "https://mutilar.github.io/png/card_art/dark_ritual/art.png"
     },
     {
      "type": "pair",
@@ -1902,7 +2276,9 @@
       "⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "nighthawk_scavenger",
+     "ref": "https://mutilar.github.io/png/card_art/nighthawk_scavenger/art.png"
     },
     {
      "type": "pair",
@@ -1912,7 +2288,9 @@
       "⚫",
       "CMC 1",
       "🔵"
-     ]
+     ],
+     "id": "vampire_of_the_dire_moon",
+     "ref": "https://mutilar.github.io/png/card_art/vampire_of_the_dire_moon/art.png"
     },
     {
      "type": "pair",
@@ -1922,7 +2300,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "fetid_heath",
+     "ref": "https://mutilar.github.io/png/card_art/fetid_heath/art.png"
     },
     {
      "type": "pair",
@@ -1932,7 +2312,9 @@
       "⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "glass_cast_heart",
+     "ref": "https://mutilar.github.io/png/card_art/glass_cast_heart/art.png"
     },
     {
      "type": "pair",
@@ -1942,7 +2324,9 @@
       "⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "whip_of_erebos",
+     "ref": "https://mutilar.github.io/png/card_art/whip_of_erebos/art.png"
     },
     {
      "type": "pair",
@@ -1952,7 +2336,9 @@
       "⚫",
       "CMC 1",
       "🔵"
-     ]
+     ],
+     "id": "vampire_cutthroat",
+     "ref": "https://mutilar.github.io/png/card_art/vampire_cutthroat/art.png"
     },
     {
      "type": "pair",
@@ -1962,7 +2348,9 @@
       "⚫",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "shizo_deaths_storehouse",
+     "ref": "https://mutilar.github.io/png/card_art/shizo_deaths_storehouse/art.png"
     },
     {
      "type": "pair",
@@ -1972,7 +2360,9 @@
       "⚪⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "treacherous_greed",
+     "ref": "https://mutilar.github.io/png/card_art/treacherous_greed/art.png"
     },
     {
      "type": "pair",
@@ -1982,7 +2372,9 @@
       "⚫",
       "CMC 4",
       "🔵"
-     ]
+     ],
+     "id": "fell_the_profane",
+     "ref": "https://mutilar.github.io/png/card_art/fell_the_profane/art.png"
     },
     {
      "type": "pair",
@@ -1992,7 +2384,9 @@
       "⚫",
       "CMC 0",
       "🔵"
-     ]
+     ],
+     "id": "fell_mire",
+     "ref": "https://mutilar.github.io/png/card_art/fell_mire/art.png"
     },
     {
      "type": "pair",
@@ -2002,7 +2396,9 @@
       "⚫",
       "CMC 6",
       "🟠"
-     ]
+     ],
+     "id": "necropolis_regent",
+     "ref": "https://mutilar.github.io/png/card_art/necropolis_regent/art.png"
     },
     {
      "type": "pair",
@@ -2012,7 +2408,9 @@
       "⚪",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "luminous_broodmoth",
+     "ref": "https://mutilar.github.io/png/card_art/luminous_broodmoth/art.png"
     },
     {
      "type": "pair",
@@ -2022,7 +2420,9 @@
       "⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "bloodvial_purveyor",
+     "ref": "https://mutilar.github.io/png/card_art/bloodvial_purveyor/art.png"
     },
     {
      "type": "pair",
@@ -2032,7 +2432,9 @@
       "💎",
       "CMC 5",
       "🟠"
-     ]
+     ],
+     "id": "alhammarrets_archive",
+     "ref": "https://mutilar.github.io/png/card_art/alhammarrets_archive/art.png"
     },
     {
      "type": "pair",
@@ -2042,7 +2444,9 @@
       "⚫",
       "CMC 4",
       "🟠"
-     ]
+     ],
+     "id": "erebos_god_of_the_dead",
+     "ref": "https://mutilar.github.io/png/card_art/erebos_god_of_the_dead/art.png"
     },
     {
      "type": "pair",
@@ -2052,7 +2456,9 @@
       "💎",
       "CMC 1",
       "🟡"
-     ]
+     ],
+     "id": "shadowspear",
+     "ref": "https://mutilar.github.io/png/card_art/shadowspear/art.png"
     },
     {
      "type": "pair",
@@ -2062,7 +2468,9 @@
       "💎",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "pearl_medallion",
+     "ref": "https://mutilar.github.io/png/card_art/pearl_medallion/art.png"
     },
     {
      "type": "pair",
@@ -2072,7 +2480,9 @@
       "💎",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "helm_of_the_host",
+     "ref": "https://mutilar.github.io/png/card_art/helm_of_the_host/art.png"
     },
     {
      "type": "pair",
@@ -2082,7 +2492,9 @@
       "⚫",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "dictate_of_erebos",
+     "ref": "https://mutilar.github.io/png/card_art/dictate_of_erebos/art.png"
     },
     {
      "type": "pair",
@@ -2092,7 +2504,9 @@
       "💎",
       "CMC 2",
       "🟡"
-     ]
+     ],
+     "id": "jet_medallion",
+     "ref": "https://mutilar.github.io/png/card_art/jet_medallion/art.png"
     },
     {
      "type": "pair",
@@ -2102,7 +2516,9 @@
       "⚪⚫",
       "CMC 3",
       "🟠"
-     ]
+     ],
+     "id": "clavileno_first_of_the_blessed",
+     "ref": "https://mutilar.github.io/png/card_art/clavileno_first_of_the_blessed/art.png"
     },
     {
      "type": "pair",
@@ -2112,7 +2528,9 @@
       "⚪⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "the_golden_throne",
+     "ref": "https://mutilar.github.io/png/card_art/the_golden_throne/art.png"
     },
     {
      "type": "pair",
@@ -2122,7 +2540,9 @@
       "⚫⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "scrubland",
+     "ref": "https://mutilar.github.io/png/card_art/scrubland/art.png"
     },
     {
      "type": "pair",
@@ -2132,7 +2552,9 @@
       "⚫",
       "CMC 3",
       "🟠"
-     ]
+     ],
+     "id": "agadeems_awakening",
+     "ref": "https://mutilar.github.io/png/card_art/agadeems_awakening/art.png"
     },
     {
      "type": "pair",
@@ -2142,7 +2564,9 @@
       "⚫",
       "CMC 0",
       "🟠"
-     ]
+     ],
+     "id": "agadeem_the_undercrypt",
+     "ref": "https://mutilar.github.io/png/card_art/agadeem_the_undercrypt/art.png"
     },
     {
      "type": "pair",
@@ -2152,7 +2576,9 @@
       "⚫",
       "CMC 3",
       "🟠"
-     ]
+     ],
+     "id": "grim_tutor",
+     "ref": "https://mutilar.github.io/png/card_art/grim_tutor/art.png"
     },
     {
      "type": "pair",
@@ -2162,7 +2588,9 @@
       "⚪",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "bishop_of_rebirth",
+     "ref": "https://mutilar.github.io/png/card_art/bishop_of_rebirth/art.png"
     },
     {
      "type": "pair",
@@ -2172,7 +2600,9 @@
       "⚪",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "elendas_hierophant",
+     "ref": "https://mutilar.github.io/png/card_art/elendas_hierophant/art.png"
     },
     {
      "type": "pair",
@@ -2182,7 +2612,9 @@
       "⚪⚫",
       "CMC 5",
       "🟠"
-     ]
+     ],
+     "id": "vona_butcher_of_magan",
+     "ref": "https://mutilar.github.io/png/card_art/vona_butcher_of_magan/art.png"
     },
     {
      "type": "pair",
@@ -2192,7 +2624,9 @@
       "⚫",
       "CMC 2",
       "🔵"
-     ]
+     ],
+     "id": "call_the_bloodline",
+     "ref": "https://mutilar.github.io/png/card_art/call_the_bloodline/art.png"
     },
     {
      "type": "pair",
@@ -2202,7 +2636,9 @@
       "⚫🔴⚪",
       "CMC 0",
       "🟡"
-     ]
+     ],
+     "id": "nykthos_shrine_to_nyx",
+     "ref": "https://mutilar.github.io/png/card_art/nykthos_shrine_to_nyx/art.png"
     },
     {
      "type": "pair",
@@ -2212,7 +2648,9 @@
       "💎",
       "CMC 5",
       "🔵"
-     ]
+     ],
+     "id": "dusk_legion_dreadnought",
+     "ref": "https://mutilar.github.io/png/card_art/dusk_legion_dreadnought/art.png"
     },
     {
      "type": "pair",
@@ -2222,7 +2660,9 @@
       "💎",
       "CMC 5",
       "🟡"
-     ]
+     ],
+     "id": "lifeline",
+     "ref": "https://mutilar.github.io/png/card_art/lifeline/art.png"
     },
     {
      "type": "pair",
@@ -2232,7 +2672,9 @@
       "⚫",
       "CMC 3",
       "🟡"
-     ]
+     ],
+     "id": "contamination",
+     "ref": "https://mutilar.github.io/png/card_art/contamination/art.png"
     },
     {
      "type": "pair",
@@ -2242,7 +2684,9 @@
       "⚫",
       "CMC 4",
       "🟡"
-     ]
+     ],
+     "id": "flare_of_malice",
+     "ref": "https://mutilar.github.io/png/card_art/flare_of_malice/art.png"
     },
     {
      "type": "pair",
@@ -2252,6 +2696,82 @@
       "⚫",
       "CMC 6",
       "🟡"
+     ],
+     "id": "bolass_citadel",
+     "ref": "https://mutilar.github.io/png/card_art/bolass_citadel/art.png"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "id": "types",
+   "columns": [
+    "TYPE",
+    "PLURAL"
+   ],
+   "items": [
+    {
+     "type": "pair",
+     "key": "🌟",
+     "values": [
+      "Planeswalker",
+      "Planeswalkers"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🧛",
+     "values": [
+      "Creature",
+      "Creatures"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "✨",
+     "values": [
+      "Artifact",
+      "Artifacts"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🌩️",
+     "values": [
+      "Enchantment",
+      "Enchantments"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⚡",
+     "values": [
+      "Instant",
+      "Instants"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🔮",
+     "values": [
+      "Sorcery",
+      "Sorceries"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "⛈️",
+     "values": [
+      "Land",
+      "Lands"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "🪙",
+     "values": [
+      "Token",
+      "Tokens"
      ]
     }
    ]
@@ -2261,6 +2781,316 @@
    "key": "NOT YET PAINTED",
    "values": [
     "SKILLTREE: the decks' graph, which needs a renderer in UI (VIZ)"
+   ]
+  },
+  {
+   "type": "text",
+   "id": "order.note",
+   "body": "Each deck's cards within a type, by id, in the ORIGINAL's rendered order: MODALS.js renderDeckModal sorts each type's cards (art first) by their NAME in the ORIGINAL's json/CARDS.json with String.prototype.localeCompare, the browser's ICU root collation. Taken once from that render (ICU 78.3) and kept here as data; nothing recomputes it."
+  },
+  {
+   "type": "group",
+   "id": "order",
+   "columns": [
+    "DECK TYPE",
+    "CARDS"
+   ],
+   "items": [
+    {
+     "type": "pair",
+     "key": "the-nobles 🧛",
+     "values": [
+      "legion_lieutenant",
+      "sanctum_seeker",
+      "bloodletter_of_aclazotz",
+      "elenda_saint_of_dusk",
+      "mavren_fein_dusk_apostle",
+      "champion_of_dusk",
+      "cordial_vampire",
+      "anje_maid_of_dishonor",
+      "blood_artist",
+      "baron_bertram_graywater",
+      "laurine_the_diversion",
+      "rakish_heir",
+      "ojer_taq_deepest_foundation",
+      "kamber_the_plunderer",
+      "charismatic_conqueror",
+      "olivia_crimson_bride",
+      "olivia_opulent_outlaw",
+      "edgar_charmed_groom",
+      "forerunner_of_the_legion",
+      "florian_voldaren_scion",
+      "master_of_dark_rites",
+      "drana_liberator_of_malakir",
+      "knight_of_the_ebon_legion",
+      "welcoming_vampire",
+      "vito_thorn_of_the_dusk_rose",
+      "vampire_socialite",
+      "bloodthirsty_conqueror",
+      "aclazotz_deepest_betrayal",
+      "vito_fanatic_of_aclazotz",
+      "markov_baron",
+      "edgar_markov",
+      "inherited_fiend",
+      "falkenrath_gorger",
+      "stromkirk_captain"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-nobles ✨",
+     "values": [
+      "edgar_markovs_coffin",
+      "vanquishers_banner",
+      "sol_ring",
+      "arcane_signet",
+      "tarrians_journal",
+      "heralds_horn",
+      "seal_of_the_guildpact",
+      "thought_vessel",
+      "roaming_throne",
+      "heirloom_mirror",
+      "white_lotus_tile",
+      "patchwork_banner",
+      "honeymoon_hearse"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-nobles 🌩️",
+     "values": [
+      "phyrexian_reclamation",
+      "all_out_assault",
+      "exquisite_blood",
+      "wedding_festivity",
+      "prop_room",
+      "dazzling_theater",
+      "sidequest_catch_a_fish",
+      "we_ride_at_dawn",
+      "anointed_procession",
+      "wedding_announcement",
+      "smothering_tithe",
+      "life_insurance",
+      "march_of_the_canonized",
+      "black_market_connections",
+      "the_meathook_massacre"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-nobles ⚡",
+     "values": [
+      "crackling_doom",
+      "enlightened_tutor",
+      "anguished_unmaking",
+      "malakir_rebirth",
+      "vampiric_tutor",
+      "akromas_will"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-nobles 🔮",
+     "values": [
+      "victimize",
+      "reanimate",
+      "ruinous_ultimatum",
+      "demonic_tutor",
+      "imperial_seal",
+      "damn"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-nobles ⛈️",
+     "values": [
+      "brightclimb_pathway",
+      "temple_of_the_dead",
+      "temple_of_civilization",
+      "sundown_pass",
+      "blightstep_pathway",
+      "shadowy_backstreet",
+      "grimclimb_pathway",
+      "malakir_mire",
+      "secluded_courtyard",
+      "marsh_flats",
+      "raucous_theater",
+      "cooking_campsite",
+      "godless_shrine",
+      "arid_mesa",
+      "voldaren_estate",
+      "vault_of_champions",
+      "takenuma_abandoned_mire",
+      "command_tower",
+      "castle_locthwain",
+      "haunted_ridge",
+      "urborg_tomb_of_yawgmoth",
+      "needleverge_pathway",
+      "sacred_foundry",
+      "searstep_pathway",
+      "detection_tower",
+      "mazes_end",
+      "savai_triome",
+      "the_tomb_of_aclazotz",
+      "path_of_ancestry",
+      "bloodstained_mire",
+      "blood_crypt",
+      "elegant_parlor",
+      "shattered_sanctum",
+      "pillarverge_pathway",
+      "vault_of_the_archangel",
+      "boros_guildgate",
+      "orzhov_guildgate",
+      "rakdos_guildgate",
+      "luxury_suite"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-demons 🧛",
+     "values": [
+      "legion_lieutenant",
+      "ruthless_lawbringer",
+      "sanctum_seeker",
+      "bishop_of_rebirth",
+      "mavren_fein_dusk_apostle",
+      "twilight_prophet",
+      "vampire_of_the_dire_moon",
+      "elenda_the_dusk_rose",
+      "cordial_vampire",
+      "baron_bertram_graywater",
+      "indulgent_aristocrat",
+      "charismatic_conqueror",
+      "lord_of_lineage",
+      "bloodghast",
+      "necropolis_regent",
+      "erebos_god_of_the_dead",
+      "bloodvial_purveyor",
+      "edgar_charmed_groom",
+      "anowon_the_ruin_sage",
+      "preacher_of_the_schism",
+      "vampire_cutthroat",
+      "elendas_hierophant",
+      "master_of_dark_rites",
+      "knight_of_the_ebon_legion",
+      "vito_thorn_of_the_dusk_rose",
+      "carmen_cruel_skymarcher",
+      "nighthawk_scavenger",
+      "luminous_broodmoth",
+      "sorin_imperious_bloodlord",
+      "bloodline_keeper",
+      "butcher_of_malakir",
+      "vona_butcher_of_magan",
+      "clavileno_first_of_the_blessed",
+      "queens_bay_paladin"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-demons ✨",
+     "values": [
+      "edgar_markovs_coffin",
+      "helm_of_the_host",
+      "dusk_legion_dreadnought",
+      "glass_cast_heart",
+      "lifeline",
+      "bolass_citadel",
+      "whip_of_erebos",
+      "the_golden_throne",
+      "sol_ring",
+      "arcane_signet",
+      "tarrians_journal",
+      "alhammarrets_archive",
+      "pyre_of_heroes",
+      "shadowspear",
+      "jet_medallion",
+      "thought_vessel",
+      "pearl_medallion"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-demons 🌩️",
+     "values": [
+      "contamination",
+      "profane_procession",
+      "legions_landing",
+      "dictate_of_erebos",
+      "call_the_bloodline",
+      "march_of_the_canonized",
+      "meathook_massacre_ii"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-demons ⚡",
+     "values": [
+      "entomb",
+      "fell_the_profane",
+      "enlightened_tutor",
+      "anguished_unmaking",
+      "treacherous_greed",
+      "malakir_rebirth",
+      "flare_of_malice",
+      "dark_ritual",
+      "vampiric_tutor"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-demons 🔮",
+     "values": [
+      "victimize",
+      "reanimate",
+      "agadeems_awakening",
+      "grim_tutor",
+      "demonic_tutor",
+      "imperial_seal",
+      "thoughtseize",
+      "damn"
+     ]
+    },
+    {
+     "type": "pair",
+     "key": "the-demons ⛈️",
+     "values": [
+      "brightclimb_pathway",
+      "shizo_deaths_storehouse",
+      "isolated_chapel",
+      "caves_of_koilos",
+      "nykthos_shrine_to_nyx",
+      "sunlit_marsh",
+      "shadowy_backstreet",
+      "grimclimb_pathway",
+      "fell_mire",
+      "malakir_mire",
+      "three_tree_city",
+      "secluded_courtyard",
+      "tomb_of_the_dusk_rose",
+      "fetid_heath",
+      "tainted_field",
+      "concealed_courtyard",
+      "marsh_flats",
+      "thespians_stage",
+      "godless_shrine",
+      "scrubland",
+      "takenuma_abandoned_mire",
+      "adanto_the_first_fort",
+      "command_tower",
+      "castle_locthwain",
+      "urborg_tomb_of_yawgmoth",
+      "cavern_of_souls",
+      "urzas_cave",
+      "agadeem_the_undercrypt",
+      "phyrexian_tower",
+      "temple_of_silence",
+      "the_tomb_of_aclazotz",
+      "bleachbone_verge",
+      "path_of_ancestry",
+      "shattered_sanctum",
+      "vault_of_the_archangel"
+     ]
+    }
    ]
   }
  ],

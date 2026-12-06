@@ -1,0 +1,264 @@
+{
+ "_doc": "The embedded web surfaces the portfolio names, each bound in place of the item at `at` (a letter and its JSON pointer) by .github/embeds.py: its `embed` WEB's record (`web::embed::Embed`: an https `src`, the https origins it is `offer`ed, its declared `size` in CSS pixels, what it `allow`s to reach it, its `title`), admitted by WEB wherever a carrier shows it. `source` is the ORIGINAL's field it carries; `play` makes it a dialog of its own opened by a button so labelled, as the ORIGINAL's Play badge opens its game; `lineage` names the ORIGINAL's tree the page is built from. The games are referenced where the ORIGINAL serves them today (brianhungerman.com, which mutilar.github.io redirects to): when the personal domain moves to this variant, its build must carry those trees beside the page, or these sources stop resolving.",
+ "embeds": [
+  {
+   "at": "BITNAUGHTS.GESTALT.json#/DATA/8",
+   "source": "json/BITNAUGHTS.json#/header/headerItems/0",
+   "embed": {
+    "src": "https://www.youtube-nocookie.com/embed/V7oA7aGZlSE",
+    "offer": [
+     "https://www.youtube-nocookie.com"
+    ],
+    "size": [
+     560,
+     315
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🎥 Microsoft Hackathon (3:00)"
+   }
+  },
+  {
+   "at": "BITNAUGHTS.GESTALT.json#/DATA/11",
+   "source": "json/BITNAUGHTS.json#/header/headerItems/1",
+   "embed": {
+    "src": "https://www.youtube-nocookie.com/embed/0ftAfiPsyds",
+    "offer": [
+     "https://www.youtube-nocookie.com"
+    ],
+    "size": [
+     560,
+     315
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🎥 Microsoft Hackathon (1:33)"
+   }
+  },
+  {
+   "at": "BITNAUGHTS.GESTALT.json#/DATA/14",
+   "source": "json/BITNAUGHTS.json#/header/headerItems/2",
+   "embed": {
+    "src": "https://www.youtube-nocookie.com/embed/-gN4dHWMkSI",
+    "offer": [
+     "https://www.youtube-nocookie.com"
+    ],
+    "size": [
+     560,
+     315
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🎥 Microsoft Hackathon (2:18)"
+   }
+  },
+  {
+   "at": "BITNAUGHTS.GESTALT.json#/DATA/17",
+   "source": "json/BITNAUGHTS.json#/header/headerItems/3",
+   "embed": {
+    "src": "https://www.youtube-nocookie.com/embed/kQaZFAu65z4",
+    "offer": [
+     "https://www.youtube-nocookie.com"
+    ],
+    "size": [
+     560,
+     315
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🎥 Microsoft Hackathon (2:12)"
+   }
+  },
+  {
+   "at": "MTG.GESTALT.json#/DATA/8",
+   "source": "json/MTG.json#/header/headerItems/0",
+   "embed": {
+    "src": "https://www.youtube-nocookie.com/embed/0_k_snZ1DYk",
+    "offer": [
+     "https://www.youtube-nocookie.com"
+    ],
+    "size": [
+     560,
+     315
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🎥 Dusk Rose Codex (3:26)"
+   }
+  },
+  {
+   "at": "PROJECTS.GESTALT.json#/DATA/10",
+   "source": "json/PROJECTS.json#/header/headerItems/0",
+   "embed": {
+    "src": "https://www.youtube-nocookie.com/embed/5hGkIXoP2AI",
+    "offer": [
+     "https://www.youtube-nocookie.com"
+    ],
+    "size": [
+     560,
+     315
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🎥 AMAX ESD (2:55)"
+   }
+  },
+  {
+   "at": "HACKATHONS.GESTALT.json#/DATA/10",
+   "source": "json/HACKATHONS.json#/header/headerItems/0",
+   "embed": {
+    "src": "https://www.youtube-nocookie.com/embed/PapgFHyC6_k",
+    "offer": [
+     "https://www.youtube-nocookie.com"
+    ],
+    "size": [
+     560,
+     315
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🎥 Blindsight Demo (1:44)"
+   }
+  },
+  {
+   "at": "GAMES.GESTALT.json#/DATA/10",
+   "source": "json/GAMES.json#/header/headerItems/0",
+   "embed": {
+    "src": "https://www.youtube-nocookie.com/embed/CdIjw2bCvF0",
+    "offer": [
+     "https://www.youtube-nocookie.com"
+    ],
+    "size": [
+     560,
+     315
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🎥 Summer of Game Design"
+   }
+  },
+  {
+   "at": "GAMES.GESTALT.json#/DATA/20/DATA/9",
+   "source": "json/GAMES.json#/sections/0/items/4/PLAY",
+   "play": "▶ Play",
+   "lineage": "Mutilar/mutilar.github.io@7dcd172b8902fa29b7c80d2a254aa4e253c5c1b6:games/Graviton/",
+   "embed": {
+    "src": "https://brianhungerman.com/games/Graviton/index.html",
+    "offer": [
+     "https://brianhungerman.com"
+    ],
+    "size": [
+     1080,
+     1920
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🌸 Graviton"
+   }
+  },
+  {
+   "at": "GAMES.GESTALT.json#/DATA/21/DATA/9",
+   "source": "json/GAMES.json#/sections/0/items/5/PLAY",
+   "play": "▶ Play",
+   "lineage": "Mutilar/mutilar.github.io@7dcd172b8902fa29b7c80d2a254aa4e253c5c1b6:games/SpaceNinjas/",
+   "embed": {
+    "src": "https://brianhungerman.com/games/SpaceNinjas/index.html",
+    "offer": [
+     "https://brianhungerman.com"
+    ],
+    "size": [
+     960,
+     522
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "🥷 SpaceNinjas"
+   }
+  },
+  {
+   "at": "GAMES.GESTALT.json#/DATA/22/DATA/9",
+   "source": "json/GAMES.json#/sections/0/items/6/PLAY",
+   "play": "▶ Play",
+   "lineage": "Mutilar/mutilar.github.io@7dcd172b8902fa29b7c80d2a254aa4e253c5c1b6:games/Voodoo/",
+   "embed": {
+    "src": "https://brianhungerman.com/games/Voodoo/index.html",
+    "offer": [
+     "https://brianhungerman.com"
+    ],
+    "size": [
+     1024,
+     768
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "✨ VooDoo"
+   }
+  },
+  {
+   "at": "OPENSOURCE.GESTALT.json#/DATA/18",
+   "source": "json/OPENSOURCE.json#/header/headerItems/3",
+   "play": "⏻ Bootfile · 🔍 Style Guide",
+   "embed": {
+    "src": "https://bootfile.dev/",
+    "offer": [
+     "https://bootfile.dev"
+    ],
+    "size": [
+     1280,
+     800
+    ],
+    "allow": [
+     "pointer",
+     "keyboard",
+     "audio",
+     "fullscreen"
+    ],
+    "title": "⏻ Bootfile Style Guide"
+   }
+  }
+ ]
+}

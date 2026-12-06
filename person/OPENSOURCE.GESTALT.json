@@ -10,44 +10,45 @@
   },
   {
    "type": "text",
+   "id": "badge-0",
    "style": "caption",
-   "body": "↗ Mutilar.github.io",
-   "ref": "https://github.com/Mutilar/mutilar.github.io"
+   "body": "[Mutilar.github.io](https://github.com/Mutilar/mutilar.github.io)"
   },
   {
-   "type": "text",
-   "style": "caption",
-   "body": "🖼 Brian Hungerman",
+   "type": "image",
+   "id": "badge-0.icon",
+   "src": "fa-github.png",
+   "decorative": true
+  },
+  {
+   "type": "image",
+   "src": "brian-ghibli.png",
+   "alt": "Illustrated portrait of Brian Hungerman",
    "ref": "https://mutilar.github.io/png/brian-ghibli.png"
   },
   {
    "type": "text",
-   "body": "From a **Coprime parallax orb engine** working away in the background... ...to **Glassmorphic tiles** floating in the foreground... ...to **CSV-driven data** powering it all;"
+   "id": "intro-first",
+   "body": "From a **[Coprime](https://en.wikipedia.org/wiki/Coprime_integers) parallax orb engine** working away in the background..."
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ Coprime",
-   "ref": "https://en.wikipedia.org/wiki/Coprime_integers"
+   "id": "intro-second",
+   "body": "...to **[Glassmorphic](https://aesthetics.fandom.com/wiki/Glassmorphism) tiles** floating in the foreground..."
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ Glassmorphic",
-   "ref": "https://aesthetics.fandom.com/wiki/Glassmorphism"
+   "id": "intro-third",
+   "body": "...to **[CSV-driven](https://www.papaparse.com/) data** powering it all;"
   },
   {
    "type": "text",
-   "style": "caption",
-   "body": "↗ CSV-driven",
-   "ref": "https://www.papaparse.com/"
-  },
-  {
-   "type": "text",
-   "body": "**Mutilar.github.io** is yet another one of my 45 **open-source** projects on display here!"
+   "id": "intro-summary",
+   "body": "**[Mutilar.github.io](https://github.com/Mutilar/mutilar.github.io)** is yet another one of my 45 **open-source** projects on display here!"
   },
   {
    "type": "pair",
+   "id": "card-0.row-0",
    "key": "CSV-Driven Data",
    "values": [
     "Content lives in editable *.csv files parsed at runtime by PapaParse"
@@ -55,6 +56,7 @@
   },
   {
    "type": "pair",
+   "id": "card-0.row-1",
    "key": "Glass Morphism",
    "values": [
     "Frosted glass tiles & bands via backdrop-filter & subtle borders"
@@ -62,6 +64,7 @@
   },
   {
    "type": "pair",
+   "id": "card-0.row-2",
    "key": "Integrated Radio",
    "values": [
     "Open-sourced music with EQ visualizer & volume controls"
@@ -74,6 +77,7 @@
   },
   {
    "type": "pair",
+   "id": "card-1.row-0",
    "key": "File Structure",
    "values": [
     "INDEX.html · css/ · js/ · PORTFOLIO.json · CARDS.json · png/ · games/"
@@ -81,22 +85,69 @@
   },
   {
    "type": "pair",
+   "id": "card-1.row-1",
    "key": "JS Modules",
    "values": [
     "PARALLAX.JS · SCROLL.JS · MODALS.JS · DATA.JS · RADIO.JS"
    ]
   },
   {
-   "type": "text",
-   "style": "caption",
-   "body": "🖼 🧜 Mermaid",
+   "type": "image",
+   "id": "card-2",
+   "src": "mutilar-architecture-preview.png",
+   "alt": "The site's Mermaid architecture diagram preview",
    "ref": "https://mutilar.github.io/png/mutilar-architecture-preview.png"
   },
   {
    "type": "text",
+   "id": "card-2.label",
+   "style": "heading",
+   "body": "🧜‍♀️ Mermaid"
+  },
+  {
+   "type": "text",
+   "id": "card-2.year",
+   "style": "caption",
+   "body": "2026"
+  },
+  {
+   "type": "GESTALT",
+   "id": "card-2.open",
+   "VERB": "show",
+   "NOUN": "SURFACES.json",
+   "ARGUMENT": [
+    "diagram-arch"
+   ],
+   "DATA": [
+    {
+     "type": "text",
+     "body": "🔍 See More!"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "card-3",
    "style": "caption",
    "body": "↗ ⏻ Bootfile",
    "ref": "https://bootfile.dev"
+  },
+  {
+   "type": "text",
+   "id": "card-3.label",
+   "style": "heading",
+   "body": "⏻ Bootfile"
+  },
+  {
+   "type": "text",
+   "id": "card-3.year",
+   "style": "caption",
+   "body": "2025"
+  },
+  {
+   "type": "text",
+   "id": "card-3.open",
+   "body": "[🔍 Style Guide](https://bootfile.dev)"
   },
   {
    "type": "text",
@@ -114,6 +165,39 @@
    "style": "caption",
    "body": "↗ brianhungerman.com",
    "ref": "https://brianhungerman.com"
+  },
+  {
+   "type": "text",
+   "id": "card-1",
+   "style": "caption",
+   "body": "↗ 📂 Repository",
+   "ref": "https://github.com/Mutilar/mutilar.github.io"
+  },
+  {
+   "type": "text",
+   "id": "card-1.open",
+   "body": "[GitHub](https://github.com/Mutilar/mutilar.github.io)"
+  },
+  {
+   "type": "text",
+   "id": "card-0",
+   "style": "caption",
+   "body": "🏗️ Architecture"
+  },
+  {
+   "type": "GESTALT",
+   "id": "card-0.open",
+   "VERB": "show",
+   "NOUN": "SURFACES.json",
+   "ARGUMENT": [
+    "diagram-arch"
+   ],
+   "DATA": [
+    {
+     "type": "text",
+     "body": "Under the Hood"
+    }
+   ]
   }
  ],
  "POSTFIX": {
